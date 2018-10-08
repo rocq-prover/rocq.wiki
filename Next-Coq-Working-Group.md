@@ -1,13 +1,10 @@
 Organization
 ------------
 
-The next Coq Working Group will happen end of october. The date is being decided here:
+The next Coq Working Group will happen october 22nd and 23rd, 
+from 10am to 5pm each day. We will be using video-conference equipment. 
 
-   https://framadate.org/QzZVK3GatyWj15bS
-
-We will be using video-conference equipment.
-
-- In Paris, at Inria Paris, room ??? (ask Matthieu for more details)
+- In Paris, at Inria Paris, room A120 (ask Matthieu for more details)
 - In Sophia, at Inria room ??? (ask Maxime for more details)
 
 It is also possible to connect from H323-compatible clients. If you plan
@@ -18,7 +15,8 @@ Video streaming is available on the [YouTube channel](https://www.youtube.com/ch
 Schedule
 ------------------
 
-SProp integration
+- SProp integration
+- State-passing style CEP ?
 
 PRs that need to be discussed (possibly around a computer)
 ----------------------------------------------------------------
