@@ -17,6 +17,7 @@ Schedule
 
 - SProp integration
 - State-passing style CEP ?
+- Build system
 
 PRs that need to be discussed (possibly around a computer)
 ----------------------------------------------------------------
