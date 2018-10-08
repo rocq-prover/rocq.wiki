@@ -12,6 +12,13 @@ to do so, please contact Maxime.
 
 Video streaming is available on the [YouTube channel](https://www.youtube.com/channel/UCbJo6gYYr0OF18x01M4THdQ)
 
+If you plan to participate, please add your name to the participants list below (especially if from outside Inria). 
+
+Participants
+---------------
+Matthieu Sozeau
+
+
 Schedule
 ------------------
 
