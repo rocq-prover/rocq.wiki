@@ -1,7 +1,7 @@
 Organization
 ------------
 
-The next Coq Working Group will happen october 22nd and 23rd, 
+The next Coq Working Group will happen October 22nd and 23rd, 
 from 10am to 5pm each day. We will be using video-conference equipment. 
 
 - In Paris, at Inria Paris, room A120 (ask Matthieu for more details)
