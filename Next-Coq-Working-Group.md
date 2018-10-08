@@ -18,6 +18,8 @@ Video streaming is available on the [YouTube channel](https://www.youtube.com/ch
 Schedule
 ------------------
 
+SProp integration
+
 PRs that need to be discussed (possibly around a computer)
 ----------------------------------------------------------------
 
