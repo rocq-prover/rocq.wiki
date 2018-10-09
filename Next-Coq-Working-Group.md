@@ -6,6 +6,7 @@ from 10am to 5pm each day. We will be using video-conference equipment.
 
 - In Paris, at Inria Paris, room A120 (ask Matthieu for more details)
 - In Sophia, at Inria room ??? (ask Maxime for more details)
+- In Rennes, at Inria room Corsica on Monday (ask Vincent for more detail)
 
 It is also possible to connect from H323-compatible clients. If you plan
 to do so, please contact Maxime.
