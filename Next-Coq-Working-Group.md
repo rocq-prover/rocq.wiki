@@ -28,6 +28,7 @@ Schedule
 - Build system
 - Debrief 8.9 -> Release plan 8.10
 - Benchmarks (see [related issue](https://github.com/coq/coq-bench/issues/41))
+- Vendoring policy [for example #8667]
 
 PRs that need to be discussed (possibly around a computer)
 ----------------------------------------------------------------
