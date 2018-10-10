@@ -34,5 +34,7 @@ Schedule
 PRs that need to be discussed (possibly around a computer)
 ----------------------------------------------------------------
 
+- https://github.com/coq/coq/pull/8700 what is going on in the definition save path, why do we have inversion of control there?
+
 Issues that need to be discussed (possibly around a computer)
 ------------------------------------------------------------------
