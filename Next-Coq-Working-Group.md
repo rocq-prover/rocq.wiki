@@ -18,7 +18,7 @@ If you plan to participate, please add your name to the participants list below 
 Participants
 ---------------
 Matthieu Sozeau
-
+Théo Zimmermann
 
 Schedule
 ------------------
@@ -30,6 +30,7 @@ Schedule
 - Benchmarks (see [related issue](https://github.com/coq/coq-bench/issues/41))
 - Vendoring policy [for example #8667]
 - coqc vs coqtop
+- Coq's CI and external projects' requirements (with the case of CompCert as an example, cf https://github.com/AbsInt/CompCert/pull/257). Théo Zimmermann
 
 PRs that need to be discussed (possibly around a computer)
 ----------------------------------------------------------------
