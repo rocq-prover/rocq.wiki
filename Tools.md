@@ -19,28 +19,39 @@ Interface for Editing Proofs
 
     > Jedit (proof of concept) plugin for Coq development by Carst Tankink (also based on asynchronous PIDE framework).
 
--   [Papuq](http://www.mimuw.edu.pl/~chrzaszc/Papuq/)
-
-    > Papuq is patched version of [CoqIde](CoqIde) with teaching oriented features.
-
--   [tmEgg](http://www.cs.ru.nl/~lionelm/tmEgg/)
-
-    > Coq plugin for TeXmacs
-
 -   [ProofWeb](http://prover.cs.ru.nl)
 
     > An online web interface for Coq (and other proof assistants), with a focus on teaching.
-
--   [ProverEditor](http://provereditor.gforge.inria.fr)
-
-    > An experimental Eclipse plugin with support for Coq.
 
 -   [vscoq](https://github.com/siegebell/vscoq)
 
     > A Visual Studio based interface developed in 2016.
 
+-   [jscoq](https://github.com/ejgallego/jscoq)
+
+    > A port of Coq to the browser; runs standalone using `js_of_ocaml`.
+
+Language Servers
+----------------
+
+-   [coq-serapi](https://github.com/ejgalleg/coq-serapi)
+
+    > A language-server based in the STM protocol with full serialization capabilities [proofs, documents, terms].
+
 Discontinued interfaces
 -----------------------
+
+-   [ProverEditor](http://provereditor.gforge.inria.fr)
+
+    > An experimental Eclipse plugin with support for Coq.
+
+-   [tmEgg](http://www.cs.ru.nl/~lionelm/tmEgg/)
+
+    > Coq plugin for TeXmacs
+
+-   [Papuq](http://www.mimuw.edu.pl/~chrzaszc/Papuq/)
+
+    > Papuq is patched version of [CoqIde](CoqIde) with teaching oriented features.
 
 -   [GeoProof](http://home.gna.org/geoproof/)
 
