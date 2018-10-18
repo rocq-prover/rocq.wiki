@@ -15,10 +15,6 @@ Interface for Editing Proofs
 
     > Eclipse plugin for Coq development (based on Wenzel's asynchronous PIDE framework).
 
--   [Coq PIDE](http://coqpide.bitbucket.org)
-
-    > Jedit (proof of concept) plugin for Coq development by Carst Tankink (also based on asynchronous PIDE framework).
-
 -   [ProofWeb](http://prover.cs.ru.nl)
 
     > An online web interface for Coq (and other proof assistants), with a focus on teaching.
@@ -34,12 +30,16 @@ Interface for Editing Proofs
 Language Servers
 ----------------
 
--   [coq-serapi](https://github.com/ejgalleg/coq-serapi)
+-   [coq-serapi](https://github.com/ejgallego/coq-serapi)
 
     > A language-server based in the STM protocol with full serialization capabilities [proofs, documents, terms].
 
 Discontinued interfaces
 -----------------------
+
+-   [Coq PIDE](http://coqpide.bitbucket.org)
+
+    > Jedit (proof of concept) plugin for Coq development by Carst Tankink (also based on asynchronous PIDE framework).
 
 -   [ProverEditor](http://provereditor.gforge.inria.fr)
 
