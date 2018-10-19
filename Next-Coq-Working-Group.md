@@ -32,6 +32,8 @@ Schedule
 - coqc vs coqtop
 - Coq's CI and external projects' requirements (with the case of CompCert as an example, cf https://github.com/AbsInt/CompCert/pull/257). Théo Zimmermann
 - Documentation Licensing https://github.com/coq/coq/issues/8774
+- Serialization / Printers / Instrumentation
+- Integration of the components in the proof save path.
 
 PRs that need to be discussed (possibly around a computer)
 ----------------------------------------------------------------
