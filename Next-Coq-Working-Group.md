@@ -31,8 +31,8 @@ Monday:
 - 11.30-12: Release plan for 8.10 and round-table on current projects (everyone, led by Matthieu)
 - 12-14: lunch
 - 14-17: Discussion of current PRs and work on PRs
- - Attributes in 8.9 ?
- - unifall status (Matthieu)
+  - Attributes in 8.9 ?
+  - unifall status (Matthieu)
 
 Tuesday:
 
@@ -46,7 +46,7 @@ Tuesday:
 - 12-14: lunch
 
 - 14-17: PRs
- - Integration of the components in the proof save path.
+  - Integration of the components in the proof save path.
 
 PRs that need to be discussed (possibly around a computer)
 ----------------------------------------------------------------
