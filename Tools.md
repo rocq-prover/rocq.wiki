@@ -27,6 +27,10 @@ Interface for Editing Proofs
 
     > A port of Coq to the browser; runs standalone using `js_of_ocaml`.
 
+-   [CoqTail](https://github.com/whonore/Coqtail)
+
+    > CoqTail is a vim plugin aiming to bring the interactivity of CoqIDE into your favorite editor.
+
 Language Servers
 ----------------
 
