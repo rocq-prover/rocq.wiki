@@ -22,6 +22,8 @@ Participants
 Matthieu Sozeau
 Théo Zimmermann
 
+Arthur Charguéraud will try to join on Tuesday afternoon for PR discussions.
+
 Schedule
 ------------------
 
@@ -48,6 +50,8 @@ Tuesday:
 
 - 14-17: PRs
   - Integration of the components in the proof save path.
+  - Validating design choices for Arthur's PR #8642 for compiled interfaces
+  - Validating design choices for Arthur's PR #8560 for coqide unicode bindings
 
 PRs that need to be discussed (possibly around a computer)
 ----------------------------------------------------------------
