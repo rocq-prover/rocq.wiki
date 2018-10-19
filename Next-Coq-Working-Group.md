@@ -31,6 +31,7 @@ Schedule
 - Vendoring policy [for example #8667]
 - coqc vs coqtop
 - Coq's CI and external projects' requirements (with the case of CompCert as an example, cf https://github.com/AbsInt/CompCert/pull/257). Théo Zimmermann
+- Documentation Licensing https://github.com/coq/coq/issues/8774
 
 PRs that need to be discussed (possibly around a computer)
 ----------------------------------------------------------------
