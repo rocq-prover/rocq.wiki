@@ -2,7 +2,8 @@ Organization
 ------------
 
 The next Coq Working Group will happen October 22nd and 23rd, 
-from 10am to 5pm each day. We will be using video-conference equipment. 
+from 10am to 5pm each day. We will be using video-conference equipment,
+we booked Visioconférence 11 (311#9137, 128.93.162.102) for the two days.
 
 - In Paris, at Inria Paris, room A120 (ask Matthieu for more details)
 - In Sophia, at Inria room ??? (ask Maxime for more details)
