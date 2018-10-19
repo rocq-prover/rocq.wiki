@@ -8,6 +8,7 @@ we booked Visioconférence 11 (311#9137, 128.93.162.102) for the two days.
 - In Paris, at Inria Paris, room A120 (ask Matthieu for more details)
 - In Sophia, at Inria room ??? (ask Maxime for more details)
 - In Rennes, at Inria room Corsica on Monday, Bréhat on Tuesday morning, Aix on Tuesday afternoon (ask Vincent for more detail)
+- In Nantes, at Inria "salle immersive" (ask Gaetan or Pierre-Marie for details)
 
 It is also possible to connect from H323-compatible clients. If you plan
 to do so, please contact Maxime.
