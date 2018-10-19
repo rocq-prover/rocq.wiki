@@ -40,7 +40,7 @@ Tuesday:
 - 10.10-10.20: Vendoring policy [for example #8667] (Emilio, Pierre-Marie?)
 - 10.20-10.30: coqc vs coqtop (??)
 - 10.30-11: Coq's CI and external projects' requirements (with the case of CompCert as an example, cf https://github.com/AbsInt/CompCert/pull/257). Théo Zimmermann
-- 11-11.30: Documentation Licensing https://github.com/coq/coq/issues/8774 (Théo ?)
+- 11-11.30: Documentation Licensing https://github.com/coq/coq/issues/8774 (~~Théo ?~~ Emilio)
 - 11.30-12: Serialization / Printers / Instrumentation (Emilio ?)
 
 - 12-14: lunch
