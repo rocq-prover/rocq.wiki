@@ -24,17 +24,29 @@ Théo Zimmermann
 Schedule
 ------------------
 
-- SProp integration
-- State-passing style CEP ?
-- Build system
-- Debrief 8.9 -> Release plan 8.10
-- Benchmarks (see [related issue](https://github.com/coq/coq-bench/issues/41))
-- Vendoring policy [for example #8667]
-- coqc vs coqtop
-- Coq's CI and external projects' requirements (with the case of CompCert as an example, cf https://github.com/AbsInt/CompCert/pull/257). Théo Zimmermann
-- Documentation Licensing https://github.com/coq/coq/issues/8774
-- Serialization / Printers / Instrumentation
-- Integration of the components in the proof save path.
+Monday:
+- 10-10.30: SProp integration (Gaëtan)
+- 10.30-11: Build system (Emilio)
+- 11-11.30: Coq 8.9 status (Guillaume)
+- 11.30-12: Release plan for 8.10 and round-table on current projects (everyone, led by Matthieu)
+- 12-14: lunch
+- 14-17: Discussion of current PRs and work on PRs
+ - Attributes in 8.9 ?
+ - unifall status (Matthieu)
+
+Tuesday:
+
+- 10-10.10: Benchmarks (see [related issue](https://github.com/coq/coq-bench/issues/41)) (Emilio?)
+- 10.10-10.20: Vendoring policy [for example #8667] (Emilio, Pierre-Marie?)
+- 10.20-10.30: coqc vs coqtop (??)
+- 10.30-11: Coq's CI and external projects' requirements (with the case of CompCert as an example, cf https://github.com/AbsInt/CompCert/pull/257). Théo Zimmermann
+- 11-11.30: Documentation Licensing https://github.com/coq/coq/issues/8774 (Théo ?)
+- 11.30-12: Serialization / Printers / Instrumentation (Emilio ?)
+
+- 12-14: lunch
+
+- 14-17: PRs
+ - Integration of the components in the proof save path.
 
 PRs that need to be discussed (possibly around a computer)
 ----------------------------------------------------------------
