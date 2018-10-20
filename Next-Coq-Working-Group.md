@@ -40,6 +40,7 @@ Monday:
 Tuesday:
 
 - 10-10.10: Benchmarks (see [related issue](https://github.com/coq/coq-bench/issues/41)) (Emilio?)
+  [Emilio has a doctor appointment I may be a bit late]
 - 10.10-10.20: Vendoring policy [for example #8667] (Emilio, Pierre-Marie?)
 - 10.20-10.30: coqc vs coqtop (??)
 - 10.30-11: Coq's CI and external projects' requirements (with the case of CompCert as an example, cf https://github.com/AbsInt/CompCert/pull/257). Théo Zimmermann
@@ -51,6 +52,7 @@ Tuesday:
 - 14-17: PRs
   - Integration of the components in the proof save path.
   - Validating design choices for Arthur's PR #8642 for compiled interfaces
+    I suggest we also discuss general plans for vo / vio as hinted in https://github.com/coq/coq/issues/8767
   - Validating design choices for Arthur's PR #8560 for coqide unicode bindings
 
 PRs that need to be discussed (possibly around a computer)
