@@ -64,6 +64,9 @@ PRs that need to be discussed (possibly around a computer)
 Issues that need to be discussed (possibly around a computer)
 ------------------------------------------------------------------
 
+
+# Notes (by MS)
+
 SProp integration
 -----------------
 
