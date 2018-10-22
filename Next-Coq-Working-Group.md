@@ -42,7 +42,7 @@ Tuesday:
 - 10.00-10.30: Discussion/discuss. Théo Zimmermann
 - 10.30-10.40: Benchmarks (see [related issue](https://github.com/coq/coq-bench/issues/41)) (Emilio?)
   [Emilio has a doctor appointment I may be a bit late]
-- 10.40-10.50: Vendoring policy [for example https://github.com/coq/pull/8667] (Emilio, Pierre-Marie?)
+- 10.40-10.50: Vendoring policy [for example https://github.com/coq/pull/8667 ] (Emilio, Pierre-Marie?)
 - 10.50-11: coqc vs coqtop (https://github.com/coq/coq/pull/8690)
 - 11-11.30: Documentation Licensing https://github.com/coq/coq/issues/8774 (~~Théo ?~~ Emilio)
 - 11.11.30: Coq's CI and external projects' requirements (with the case of CompCert as an example, cf https://github.com/AbsInt/CompCert/pull/257).
