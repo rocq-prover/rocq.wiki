@@ -67,7 +67,7 @@ Issues that need to be discussed (possibly around a computer)
 ------------------------------------------------------------------
 
 
-# Notes (by MS)
+# Notes for 22/10 (by MS)
 
 SProp integration
 -----------------
@@ -162,4 +162,39 @@ Roundtable on current projects, potential 8.10 features
   - Refactorings/coqlib/generic tactics based on variable constants (e.g. rewrite, congruence, ...)
   - Website / Coq package index. Need for more meta-data than what is available in opam files?
     Brainstorming session on the question.
+
+# Notes for 23/10 (by MS)
+
+Coq-Community and discourse
+---------------------------
+
+- open an instance?
+- level of moderation work? Ask Gabriel.
+- How to fund it? One-time Coq consortium funds?
+  Discussion with InriaSoft needed.
+- Proposal to moderate collectively (discuss would be closed by default).
+
+Consortium News
+---------------
+
+- Migration period between Inria Foundation back to Inria for employees
+  of the Coq consortium...
+- Cannot accept funding easily right now, except maybe for gifts.
+- Yves is trying to clarify the situation with Inria. In the short term
+  Inria supports the consortium.
+
+Benchmarks
+----------
+
+- Emilio will take maintainership of the coq-bench script, with Maximes' help.
+  Plan is to rewrite it in ocaml/improve it and maybe move away from Jenkin's CI.
+
+"CI" issues
+-----------
+
+- Need a quick identifiable way to contact the RM
+- Make it clear that if we merge something in master then it _will_ be part
+  of the next release.
+- Emilio says there's no problem with the CI policy and CompCert meets the
+  requirements to stay in CI.
 
