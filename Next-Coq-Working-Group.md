@@ -39,7 +39,7 @@ Monday:
 
 Tuesday:
 
-- 10.00-10.30: Discussion/discuss. Théo Zimmermann
+- 10.00-10.30: Discourse (example: https://discuss.ocaml.org / https://discourse.nixos.org / https://discourse.elm-lang.org). Théo Zimmermann
 - 10.30-10.40: Benchmarks (see [related issue](https://github.com/coq/coq-bench/issues/41)) (Emilio?)
   [Emilio has a doctor appointment I may be a bit late]
 - 10.40-10.50: Vendoring policy [for example https://github.com/coq/pull/8667 ] (Emilio, Pierre-Marie?)
