@@ -198,3 +198,12 @@ Benchmarks
 - Emilio says there's no problem with the CI policy and CompCert meets the
   requirements to stay in CI.
 
+About vos/vok and vios
+----------------------
+
+The two solutions look subtly different to achieve similar goals. We'd need
+Enrico's expertise to know why store the entire state. PMP proposes adding
+a diffing notion to the state so that stored states are no longer quadratic.
+It seems this would help having finer-grained parallelism without blowing
+up the memory usage. We would need some larger user feedback on the use
+of vios. Functionalization of states would certainly be a prerequesite.
