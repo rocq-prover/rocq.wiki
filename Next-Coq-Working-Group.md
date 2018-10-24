@@ -165,8 +165,8 @@ Roundtable on current projects, potential 8.10 features
 
 # Notes for 23/10 (by MS)
 
-Coq-Community and discourse
----------------------------
+Discourse
+---------
 
 - open an instance?
 - level of moderation work? Ask Gabriel.
