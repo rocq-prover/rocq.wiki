@@ -21,6 +21,11 @@ Missing backtracking/postponing on failing too complex problem
 
 [Bug \#1214](../issues/1214) shows a failure in unifying `(if ?b then true else false) = ?b) ≡ (true = true)`. Contrastingly, `?b = if ?b then true else false)) ≡ (true = true)` works.
 
+Backtracking points lost when using unification incrementally
+-------------------------------------------------------------
+
+Backtracking is local to a given call to unification. If it locally works but happens to be later incompatible with a later call to unification on another problem, ability to backtrack is lost. See the example of a non-recoverable wrongly resolved `f ?X ≡ f t` problem with `f` unfoldable in [PR #8357](https://github.com/coq/coq/pull/8357#issuecomment-435657705).
+
 Inverting tuples in instances of existential variables
 ======================================================
 
