@@ -1,5 +1,5 @@
 
-The information below are valid for developing in Coq 8.7 (2017)
+The information below are valid for developing in Coq 8.10 (2018)
 
 Developing Coq: A tutorial
 ==========================
@@ -9,7 +9,7 @@ Getting Coq sources
 
 Coq sources are hosted on [GitHub](https://github.com/coq/coq). The recommended way is to get them is:
 
-`git clone https://github.com/coq/coq.git`
+`git clone https://github.com/coq/coq`
 
 Compiling Coq sources
 ---------------------
@@ -25,12 +25,7 @@ Development process might be faster by working locally and not installing Coq in
 
 The `-local` option means that you will not need to install coq to `/usr/local` but instead that you will run Coq directly from the `bin` subdirectory.
 
-<!-- The `-debug` option will allow to use the debugger. -->
-
-Developer environment
----------------------
-
-For compilation shortcuts under Emacs, see [CoqDevelopmentRaccourcisPourDevelopperSousEmacs](CoqDevelopmentRaccourcisPourDevelopperSousEmacs).
+In fact, the recommended way of running configure for hacking Coq is `./configure -profile devel` (which includes `-local` among other developer settings). An alternative way of building Coq is by using dune (run `make -f Makefile.dune` to learn about available targets).
 
 Directory structure
 -------------------
@@ -63,11 +58,9 @@ The sources of Coq reside in the following directories
 
 - `library` global names, infrastructure for backtracking, reading/writing vo files, ...
 
-- `intf` declares various non-kernel types
-
 - `pretyping` unification, compilation of pattern-matching, type inference, coercions
 
-- `engine` low-level part of the proof engine (only from post-8.5 trunk)
+- `engine` low-level part of the proof engine
 
 - `proofs` high-level part of the proof engine
 
@@ -87,19 +80,10 @@ The sources of Coq reside in the following directories
 
 - `ide` source of the CoqIDE graphical interface
 
-- `grammar` camlp4/5 grammar extensions used in the sources (this defines e.g. the TACTIC EXTEND macro) The sources of the stand-alone Coq checker are in `checker`
-
-.ml4 files
+.mlp files
 ----------
 
-The Coq source contains the usual Objective Caml `.ml` and `.mli` files but it also contains `.ml4` files that need to be preprocessed by camlp4. The preprocessing is always done on the fly except when computing dependencies (`make depend`).
-
-<!-- The `.ml4` should usually contain a special comment :
-
-`(*i camlp4deps: \"parsing/grammar.cma\" i*)`
-
-This comment is used to tell camlp4 which preprocessing module should be used. These files contain grammar extensions, see for example `tactics/extratactics.ml4`.
--->
+The Coq source contains the usual OCaml `.ml` and `.mli` files but it also contains `.mlp` files that need to be preprocessed by coqpp. The preprocessing is always done on the fly except when computing dependencies (`make depend`).
 
 Main developer targets
 ----------------------
@@ -126,7 +110,7 @@ The compiling process require preprocessing, which requires some compiling, this
 -   `make clean` for binary compatibility
 -   `make world` to rebuild (or simply `make`)
 
-Another way to clean the archive from all non-registered files is to use `git clean -fxd .`.
+Another way to clean the archive from all non-registered files is to use `git clean -fxd`.
 
 Adding a new file
 -----------------
