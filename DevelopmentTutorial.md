@@ -83,7 +83,11 @@ The sources of Coq reside in the following directories
 .mlp files
 ----------
 
-The Coq source contains the usual OCaml `.ml` and `.mli` files but it also contains `.mlp` files that need to be preprocessed by coqpp. The preprocessing is always done on the fly except when computing dependencies (`make depend`).
+The Coq source contains the usual OCaml `.ml` and `.mli` files but it
+also contains `.mlg` files that need to be preprocessed by coqpp, and
+`.mlp` files preprocessed by camlp5 (the later will probably be
+removed between 8.9 and 8.10, they're only used for processing the
+deprecated `.ml4` files in external plugins).
 
 Main developer targets
 ----------------------
