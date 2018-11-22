@@ -7,3 +7,4 @@ Topics
 ------
 
 - A report on implementing an LSP server for Coq (Maxime, 30 min)
+- Changes in Coq since the last WG (Vincent)
