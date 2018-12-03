@@ -12,3 +12,5 @@ Topics
 - Experience report: type classes in Mathematical Components (Vincent)
 - Current status of II/IR (Matthieu)
 - Attribute syntax and roadmap
+- Additional extensions to ssr move and rewrite patterns (Arthur)
+- Drop of vio support and strategy for merging the PR that removes vio with the PR that implements vos (Arthur)
