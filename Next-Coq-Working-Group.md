@@ -15,6 +15,6 @@ Topics
 - Additional extensions to ssr move and rewrite patterns (Arthur)
 - Drop of vio support and strategy for merging the PR that removes vio with the PR that implements vos (Arthur)
 - Format of _CoqProject file which (ideally) should accept any valid coqc arguments without the need for "-arg" (Arthur)
-- Organize command line arguments (and maybe the state, in the future) using objects: coq/ceps#39 (Enrico, 30 minutes)
+- Organize command line arguments (and maybe the state, in the future) using objects: https://github.com/coq/ceps/pull/39 (Enrico, 30 minutes)
 
 <!-- END -->
