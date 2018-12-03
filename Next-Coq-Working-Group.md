@@ -14,3 +14,4 @@ Topics
 - Attribute syntax and roadmap
 - Additional extensions to ssr move and rewrite patterns (Arthur)
 - Drop of vio support and strategy for merging the PR that removes vio with the PR that implements vos (Arthur)
+- Format of _CoqProject file which (ideally) should accept any valid coqc arguments without the need for "-arg" (Arthur)
