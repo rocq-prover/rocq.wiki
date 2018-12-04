@@ -10,8 +10,8 @@ Topics
 - Changes in Coq since the last WG (Vincent)
 - decide whether to vendor plugin_tutorials
 - Experience report: type classes in Mathematical Components (Vincent)
-- Current status of II/IR (Matthieu)
-- Attribute syntax and roadmap
+- Current status of II/IR and call for help (Matthieu, 10 min)
+- Attributes syntax and roadmap (Matthieu, Théo, 30min).
 - Additional extensions to ssr move and rewrite patterns (Arthur)
 - Drop of vio support and strategy for merging the PR that removes vio with the PR that implements vos (Arthur)
 - Discussion about adding a flag to name ssr-introduced variables with conventional names, e.g., x instead of _x_, or to keep track of "non-named variables" using meta-information rather than by changing the names; also in the case of a pattern [^x], it is not clear whether [x_foo] should be considered as a generated name or not, since it is half-generated (Arthur)
