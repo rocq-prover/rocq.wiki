@@ -14,6 +14,7 @@ Topics
 - Attribute syntax and roadmap
 - Additional extensions to ssr move and rewrite patterns (Arthur)
 - Drop of vio support and strategy for merging the PR that removes vio with the PR that implements vos (Arthur)
+- Discussion about adding a flag to name ssr-introduced variables with conventional names, e.g., x instead of _x_, or to keep track of "non-named variables" using meta-information rather than by changing the names; also in the case of a pattern [^x], it is not clear whether [x_foo] should be considered as a generated name or not, since it is half-generated (Arthur)
 - Format of _CoqProject file which (ideally) should accept any valid coqc arguments without the need for "-arg" (Arthur)
 - Organize command line arguments (and maybe the state, in the future) using objects: https://github.com/coq/ceps/pull/39 (Enrico, 30 minutes)
 
