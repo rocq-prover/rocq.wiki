@@ -18,6 +18,6 @@ Topics
 - Format of _CoqProject file which (ideally) should accept any valid coqc arguments without the need for "-arg" (Arthur)
 - Organize command line arguments (and maybe the state, in the future) using objects: https://github.com/coq/ceps/pull/39 (Enrico, 30 minutes)
 - What about removing the opaque proofs from the safe_env: https://github.com/coq/ceps/pull/40 (Enrico, 30 minutes)
-- Status and future of the `abstract` tactic https://github.com/coq/coq/issues/9146
+- Status and future of the `abstract` tactic https://github.com/coq/coq/issues/9146 (@ejgallego)
 
 <!-- END -->
