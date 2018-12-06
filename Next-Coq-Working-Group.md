@@ -19,5 +19,6 @@ Topics
 - Organize command line arguments (and maybe the state, in the future) using objects: https://github.com/coq/ceps/pull/39 (Enrico, 30 minutes)
 - What about removing the opaque proofs from the safe_env: https://github.com/coq/ceps/pull/40 (Enrico, 30 minutes)
 - Status and future of the `abstract` tactic https://github.com/coq/coq/issues/9146 (@ejgallego)
+- Coq Users in Paris Meetup (@ejgallego @Zimmi48)
 
 <!-- END -->
