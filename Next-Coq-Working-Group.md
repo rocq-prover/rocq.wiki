@@ -20,6 +20,5 @@ Topics
 - What about removing the opaque proofs from the safe_env: https://github.com/coq/ceps/pull/40 (Enrico, 30 minutes)
 - Status and future of the `abstract` tactic https://github.com/coq/coq/issues/9146 (@ejgallego)
 - Coq Users in Paris Meetup (@ejgallego @Zimmi48)
-- the needs:rebase problem (a vote, 3 minutes)
 
 <!-- END -->
