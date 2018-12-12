@@ -1,8 +1,7 @@
 Installation from binaries
 --------------------------
 
-A binary installer for Windows is available at https://github.com/coq/coq/releases/latest.
-Since version 8.8, this installer also includes the possibility to install additional Coq packages (right now, only Bignums is provided).
+A binary installer for Windows is available at https://github.com/coq/coq/releases/latest. The installer also includes precompiled .vo files for the standard library. Since version 8.8, this installer also includes the possibility to install additional Coq packages. The installers for 8.8.2 and later includes these packages: aactactics, bignums, compcert, coquelicot, equations, extlib, ltac2, mathcomp, menhir, menhirlib, mtac2, quickchick, vst. If your favorite package is missing or you want a package you maintain to be included, please create an issue.
 
 Installation from sources
 -------------------------
