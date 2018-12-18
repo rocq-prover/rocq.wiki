@@ -9,8 +9,8 @@ Tentative schedule
 10h-12:00
 
 - Changes in Coq since the last WG (Vincent, 15mn?)
-- Organize command line arguments (and maybe the state, in the future) using objects: https://github.com/coq/ceps/pull/39 (Enrico, 30 minutes)
-- What about removing the opaque proofs from the safe_env: https://github.com/coq/ceps/pull/40 (Enrico, 30 minutes)
+- What about removing the opaque proofs from the safe_env: https://github.com/coq/ceps/pull/40 (Enrico, 40 minutes)
+- Organize command line arguments (and maybe the state, in the future) using objects: https://github.com/coq/ceps/pull/39 (Enrico, 20 minutes)
 - Current status of II/IR and call for help (Matthieu, 10 min)
 - Coq Users in Paris Meetup (@ejgallego @Zimmi48, 15mn?)
 - Decide whether to vendor plugin_tutorials (15mn?)
