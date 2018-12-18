@@ -6,6 +6,8 @@ The next Coq Working Group will happen on the 19th of December, from 10am to 5pm
 Rennes: Salle Berder (B107)
 Paris: Salle C235
 
+Visioconference settings: Inria room 306, PIN: 6802. On a local computer, visit visio.inria.fr and input the credentials to get access to the room.
+
 Tentative schedule
 ------------------
 
