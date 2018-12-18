@@ -25,7 +25,7 @@ Tentative schedule
 - Additional extensions to ssr move and rewrite patterns (Arthur, 15mn?)
 - Drop of vio support and strategy for merging the PR that removes vio with the PR that implements vos (Arthur, 30mn?)
 - Status and future of the abstract tactic https://github.com/coq/coq/issues/9146 (@ejgallego, 15mn?)
-- A report on implementing an LSP server for Coq (Maxime, 30 min)
+- A report on implementing an LSP server for Coq (Maxime, 10 min)
 - Attributes syntax and roadmap (Matthieu, Théo, 30min, probably closer to ∞).
 
 <!-- END -->
