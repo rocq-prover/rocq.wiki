@@ -42,7 +42,7 @@ Tentative schedule
     - https://github.com/coq/coq/pull/6705
     - https://github.com/coq/coq/issues/9130
     - TC introduction `>` was implemented.
-    - What about viewing `>` as a standalone pattern? Same for `+`?
+    - What about viewing `>` as a standalone pattern? Same for `+`? https://github.com/coq/coq/pull/9200
 - Drop of vio support and strategy for merging the PR that removes `.vio` checking with the PR that implements `vos` (Arthur, 30mn?)
    - Adding vos for compilation of interfaces without proofs: https://github.com/coq/coq/pull/8642
    - Removing vio support and vio to vo conversion: https://github.com/coq/coq/pull/8783
