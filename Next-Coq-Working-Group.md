@@ -37,6 +37,7 @@ Tentative schedule
       use-specified, and partially generated", so it is not clear whether they should be accessible or not.
     - Arthur suggests to make anonymously introduced variables accessible by default, and provide a optional flag for
       users who really want to prevent themselves from using generated names.
+    - Question by Cyril: is it especially for `=> *` and `=> >`?
 - 15:00 Additional extensions to ssr move and rewrite patterns (Arthur, 15mn?)
     - Abitity to refer to subgoals by label, e.g. `/n:{mytac}` or `/side:{omega}`: https://github.com/coq/coq/issues/9158
     - https://github.com/coq/coq/pull/6705
