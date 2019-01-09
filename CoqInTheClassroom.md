@@ -90,7 +90,7 @@ A [thread](http://pauillac.inria.fr/pipermail/coq-club/2007/002885.html) on usin
 
 The TYPES [Proof Assistants and Types in Education](http://www.lsv.ens-cachan.fr/rdp07/pate.html) (PATE 2007) workshop.
 
-The [GeoProof](http://www.activemath.org/workshops/MathUI/07/proceedings/Narboux-Geoproof-MathUI07.html) user interface for formal proofs in geometry.
+The [GeoProof](https://cermat.org/events/MathUI/07/proceedings/Narboux-Geoproof-MathUI07.html) user interface for formal proofs in geometry.
 
 Bibliography
 ============
