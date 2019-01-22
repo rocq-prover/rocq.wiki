@@ -31,5 +31,6 @@ sudo apt install liblablgtk2-ocaml     # needed for coq-ide
 sudo apt install liblablgtk2-ocaml-dev # needed for coq-ide?
 sudo apt install libgtk2.0             # needed for coq-ide?
 sudo apt install liblablgtk-extras-ocaml-dev  # needed for coq-ide
+sudo apt install libcanberra-gtk-dev   # needed for coq-ide
 ```
 
