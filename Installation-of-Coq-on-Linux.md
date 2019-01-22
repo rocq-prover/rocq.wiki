@@ -22,3 +22,12 @@ To install Proof-General, refer to the [official Proof-General website](https://
 ## Installation from sources
 
 This is documented in [`INSTALL`](https://github.com/coq/coq/blob/master/INSTALL).
+
+NOTE: On Ubuntu 18.04, these commands installed the required libraries:
+`sudo apt install build-essential   # gcc and more
+sudo apt install ocaml
+sudo apt install liblablgtk2-ocaml     # needed for coq-ide
+sudo apt install liblablgtk2-ocaml-dev # needed for coq-ide?
+sudo apt install libgtk2.0             # needed for coq-ide?
+sudo apt install liblablgtk-extras-ocaml-dev  # needed for coq-ide` 
+
