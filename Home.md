@@ -15,7 +15,6 @@ You need to install Coq and either CoqIDE (recommended for beginners) or Proof G
     -   [Installation of Coq on Mac](Installation%20of%20Coq%20on%20Mac)
 -   [Configuration of CoqIDE](Configuration%20of%20CoqIDE)
 -   [Configuration of Proof General](Configuration%20of%20Proof%20General) (to be completed)
--   [Installation of plugins](Installation%20of%20plugins) (to be completed)
 
 Coq official resources
 ======================
