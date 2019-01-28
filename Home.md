@@ -12,11 +12,10 @@ You need to install Coq and either CoqIDE (recommended for beginners) or Proof G
 -   Installation of the Coq system:
     -   [Installation of Coq on Linux](Installation%20of%20Coq%20on%20Linux)
     -   [Installation of Coq on Windows](Installation%20of%20Coq%20on%20Windows)
-    -   [Installation of Coq on Mac](Installation%20of%20Coq%20on%20Mac) (to be completed)
+    -   [Installation of Coq on Mac](Installation%20of%20Coq%20on%20Mac)
 -   [Configuration of CoqIDE](Configuration%20of%20CoqIDE)
 -   [Configuration of Proof General](Configuration%20of%20Proof%20General) (to be completed)
 -   [Installation of plugins](Installation%20of%20plugins) (to be completed)
--   [Tips on Makefiles for Coq](Tips%20on%20Makefiles%20for%20Coq) (to be completed)
 
 Coq official resources
 ======================
