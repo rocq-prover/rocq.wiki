@@ -19,7 +19,7 @@ without having to recompile it (which is an advantage over using opam for instan
 For instance, this two-line script will install Coq without rebuilding it:
 ```
 path=$(nix-prefetch-url --unpack 'https://github.com/coq/coq/tarball/master' --name source 2>&1 | tee /dev/stderr | grep -m1 '^path is' | cut -d\' -f2)
-nix-env -if "$path" --extra-substituters "https://coq.cachix.org" --trusted-public-keys "cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY= coq.cachix.org-1:Jgt0DwGAUo+wpxCM52k2V+E0hLoOzFPzvg94F65agtI="
+nix-env -if "$path" --extra-substituters "https://coq.cachix.org" --trusted-public-keys "cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY= coq.cachix.org-1:5QW/wwEnD+l2jvN6QRbRRsa4hBHG3QiQQ26cxu1F5tI="
 ```
 You may run the command with `--dry-run` first to make sure that it is going to fetch rather than to build
 the package.
@@ -29,7 +29,7 @@ or because the CI build has not finished (go to <https://gitlab.com/coq/coq/pipe
 
 You may want to test Coq without installing it. In this case, you can run the following command:
 ```
-nix-shell -p "import (fetchTarball https://github.com/coq/coq/tarball/master) {}" --extra-substituters "https://coq.cachix.org" --trusted-public-keys "cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY= coq.cachix.org-1:Jgt0DwGAUo+wpxCM52k2V+E0hLoOzFPzvg94F65agtI="
+nix-shell -p "import (fetchTarball https://github.com/coq/coq/tarball/master) {}" --extra-substituters "https://coq.cachix.org" --trusted-public-keys "cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY= coq.cachix.org-1:5QW/wwEnD+l2jvN6QRbRRsa4hBHG3QiQQ26cxu1F5tI="
 ```
 
 ### Understanding the two line script above
@@ -56,7 +56,7 @@ unpacking...
 path is '/nix/store/dc0dccxy1v3p72k1f1hk0ky6h1522bkm-master'
 09x8g81qhdi29j00c08p091q30rlzafhlard6ghl69dx7218hssl
 
-$ nix-env -if /nix/store/dc0dccxy1v3p72k1f1hk0ky6h1522bkm-master --dry-run --extra-substituters "https://coq.cachix.org" --trusted-public-keys "cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY= coq.cachix.org-1:Jgt0DwGAUo+wpxCM52k2V+E0hLoOzFPzvg94F65agtI="
+$ nix-env -if /nix/store/dc0dccxy1v3p72k1f1hk0ky6h1522bkm-master --dry-run --extra-substituters "https://coq.cachix.org" --trusted-public-keys "cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY= coq.cachix.org-1:5QW/wwEnD+l2jvN6QRbRRsa4hBHG3QiQQ26cxu1F5tI="
 these derivations will be built:
   /nix/store/7n54i9rhwzb6d4mh3wv7c1fmd05dyjh4-coq.drv
 ```
@@ -69,7 +69,7 @@ unpacking...
 path is '/nix/store/6zy1q2z9rm7n9p6g88yncgqp8g445lji-source'
 09x8g81qhdi29j00c08p091q30rlzafhlard6ghl69dx7218hssl
 
-$ nix-env -if /nix/store/6zy1q2z9rm7n9p6g88yncgqp8g445lji-source/ --dry-run --extra-substituters "https://coq.cachix.org" --trusted-public-keys "cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY= coq.cachix.org-1:Jgt0DwGAUo+wpxCM52k2V+E0hLoOzFPzvg94F65agtI="
+$ nix-env -if /nix/store/6zy1q2z9rm7n9p6g88yncgqp8g445lji-source/ --dry-run --extra-substituters "https://coq.cachix.org" --trusted-public-keys "cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY= coq.cachix.org-1:5QW/wwEnD+l2jvN6QRbRRsa4hBHG3QiQQ26cxu1F5tI="
 these paths will be fetched (116.54 MiB download, 622.85 MiB unpacked):
   /nix/store/nxm9falxf7v4bbikyvg87jhlhzii2vg5-coq
 ```
