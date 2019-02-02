@@ -34,6 +34,7 @@ Coq tutorials
       - Volume 1: Logical Foundations (by Benjamin C. Pierce et al.)
       - Volume 2: Programming Language Foundations (by Benjamin C. Pierce et al.)
       - Volume 3: Verified Functional Algorithms (by Andrew Appel)
+      - Volume 4: QuickChick (by Leonidas Lampropoulos and Benjamin C. Pierce)
 -   [Certified Programming with Dependent Types](http://adam.chlipala.net/cpdt/), by Adam Chlipala
 -   [CoqArt'](http://www.labri.fr/perso/casteran/CoqArt/index.html) (book), by Yves Bertot and Pierre Castéran
 -   [Other tutorials](Other%20Coq%20Resources)...
