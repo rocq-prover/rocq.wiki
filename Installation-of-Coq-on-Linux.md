@@ -5,7 +5,7 @@ You can install CoqIDE either as a package or by compiling it form sources.
 Some distributions, like ArchLinux, include up-to-date Coq packages. Other
 distributions, like Debian, include very outdated ones. In that case, it is
 not recommended to use the distribution's package manager but to use opam
-(<https://coq.inria.fr/opam/www/using.html>) or [[Nix]]
+(<https://coq.inria.fr/opam-using.html>) or [[Nix]]
 instead.
 
 To check that the installation is successful, run the command `coqc -v`.
