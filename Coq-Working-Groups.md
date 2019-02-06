@@ -5,8 +5,11 @@ Coq developers and users gather once every two months in Paris to discuss ongoin
 Latest Coq WG's (in inverse chronogical order)
 ----------------------------------------------
 
+-   [CoqWG 2019-02-06](CoqWG-2019-02-06)
 -   [CoqWG 2018-12-19](CoqWG-2018-12-19)
 -   [CoqWG 2018-10-22](CoqWG-2018-10-22)
+-   [CoqWG 2018-05-16](CoqWG20180516)
+-   [CoqWG 2018-02-26](CoqWG20180226)
 -   [CoqWG 2017-12-18](CoqWG20171218)
 -   [CoqWG 2017-10-03](CoqWG20171003)
 -   [CoqWG 2017-05-23](CoqWG20170523)
