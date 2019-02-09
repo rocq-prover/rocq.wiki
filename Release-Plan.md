@@ -1,9 +1,6 @@
-Vincent Laporte is the release manager (RM) for 8.10. I’ll be assisted in this task
-by a former RM. Not the one for the current version, who may be busy
-maintaining the 8.9 version, but the previous one, namely Maxime Dénès.
+Vincent Laporte is the release manager (RM) for 8.10. He’ll be assisted in this task by Maxime Dénès.
 
-So as to roughly follow the 6-month release cycle, here is the proposed
-schedule:
+As to roughly follow the 6-month release cycle, here is the proposed schedule:
 
  - 2019-04-02: creation of the 8.10 branch (aka feature freeze), six months after the creation of the 8.9 branch (see https://github.com/coq/coq/releases/tag/V8.10%2Balpha)
  - 2019-05-02: first β version
