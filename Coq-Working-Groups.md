@@ -1,4 +1,4 @@
-Coq developers and users gather once every two months in Paris to discuss ongoing developments.
+Coq developers and users gather once every month in Paris and through video-conference to discuss ongoing developments.
 
 [The next Coq Working Group](Next-Coq-Working-Group) info.
 
