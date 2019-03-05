@@ -13,7 +13,7 @@ or using MacPorts by running
 sudo port install coq
 ```
 
-or using the [nix package manager](https://nixos.org/nix/) running
+or using the [[Nix]] package manager running
 
 ```
 nix-env -iA nixpkgs.coq
