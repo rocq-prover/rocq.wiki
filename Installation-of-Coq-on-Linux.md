@@ -2,11 +2,18 @@ You can install CoqIDE either as a package or by compiling it form sources.
 
 ## Installation from packages
 
-Some distributions, like ArchLinux, include up-to-date Coq packages. Other
-distributions, like Debian, include very outdated ones. In that case, it is
-not recommended to use the distribution's package manager but to use opam
-(<https://coq.inria.fr/opam-using.html>) or [[Nix]]
-instead.
+[![latest packaged version(s)](https://repology.org/badge/latest-versions/coq.svg)](https://repology.org/metapackage/coq/versions)
+
+![Arch package](https://repology.org/badge/version-for-repo/arch/coq.svg) \
+![Debian testing package](https://repology.org/badge/version-for-repo/debian_testing/coq.svg)
+![Debian stable package](https://repology.org/badge/version-for-repo/debian_stable/coq.svg) \
+![Manjaro testing package](https://repology.org/badge/version-for-repo/manjaro_testing/coq.svg)
+![Manjaro stable package](https://repology.org/badge/version-for-repo/manjaro_stable/coq.svg) \
+![nixpkgs unstable package](https://repology.org/badge/version-for-repo/nix_unstable/coq.svg)
+![nixpkgs stable package](https://repology.org/badge/version-for-repo/nix_stable/coq.svg)
+
+Depending on your distribution, your package manager may include an up-to-date Coq package, or a very outdated one.
+In any case, you can resort to opam (<https://coq.inria.fr/opam-using.html>) or [[Nix]] to get the latest stable version (or even the development version).
 
 To check that the installation is successful, run the command `coqc -v`.
 
@@ -23,7 +30,7 @@ To install Proof-General, refer to the [official Proof-General website](https://
 
 This is documented in [`INSTALL`](https://github.com/coq/coq/blob/master/INSTALL).
 
-NOTE: On Ubuntu 18.04, these commands installed the required libraries:
+NOTE: On Ubuntu 18.04, these commands install the required libraries:
 ```
 sudo apt install build-essential   # gcc and more
 sudo apt install ocaml
