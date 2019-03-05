@@ -1,4 +1,4 @@
-You can install CoqIDE either as a package or by compiling it form sources.
+You can install Coq and CoqIDE either as a package or by compiling it from sources.
 
 ## Installation from packages
 
