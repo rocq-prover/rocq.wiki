@@ -7,10 +7,22 @@ The nixpkgs collection includes packages for the latest releases but also some o
 package binary will be fetched from Nix's official binary cache.
 The collection also includes Coq libraries and plugins but these are not pre-built.
 
+The following command will install Coq 8.9 from nixpkgs:
+
+```
+nix-env -f '<nixpkgs>' -iA coq_8_9
+```
+
+The following command will open a shell where Coq 8.8 and the Bignums package are available (and `$COQPATH` has been set properly):
+
+```
+nix-shell -p coq_8_8 coqPackages_8_8.bignums
+```
+
 ## Development package
 
-In addition, Coq's sources include a [`default.nix`] file which allow using Nix to install Coq's development version.
-This can be useful in particular to setup CI ([read more about this on the coq-community wiki][CI]).
+In addition, Coq's sources include a [`default.nix`] file which allows using Nix to install Coq's development version.
+This can be useful in particular to set up CI ([read more about this on the coq-community wiki][CI]).
 
 Coq's development Nix package is built on CI and uploaded to the https://coq.cachix.org binary cache.
 If you tell Nix to use this binary cache, then you will be able to install Coq's development version
@@ -18,21 +30,21 @@ without having to recompile it (which is an advantage over using opam for instan
 
 For instance, this two-line script will install Coq without rebuilding it:
 ```
-path=$(nix-prefetch-url --unpack 'https://github.com/coq/coq/tarball/master' --name source 2>&1 | tee /dev/stderr | grep -m1 '^path is' | cut -d\' -f2)
+path=$(nix-prefetch-url --unpack 'https://github.com/coq/coq-on-cachix/tarball/master' --name source 2>&1 | tee /dev/stderr | grep -m1 '^path is' | cut -d\' -f2)
 nix-env -if "$path" --extra-substituters "https://coq.cachix.org" --trusted-public-keys "cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY= coq.cachix.org-1:5QW/wwEnD+l2jvN6QRbRRsa4hBHG3QiQQ26cxu1F5tI="
 ```
-You may run the command with `--dry-run` first to make sure that it is going to fetch rather than to build
-the package.
-If it is not the case, it might be because your user has not the permissions to trust and extra binary cache,
-or because the CI build has not finished (go to <https://gitlab.com/coq/coq/pipelines> and try to check if the
-"pkg:nix" job of the latest pipeline on master has passed —unfortunately there is no direct permalink to check this).
 
 You may want to test Coq without installing it. In this case, you can run the following command:
 ```
-nix-shell -p "import (fetchTarball https://github.com/coq/coq/tarball/master) {}" --extra-substituters "https://coq.cachix.org" --trusted-public-keys "cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY= coq.cachix.org-1:5QW/wwEnD+l2jvN6QRbRRsa4hBHG3QiQQ26cxu1F5tI="
+nix-shell -p "import (fetchTarball https://github.com/coq/coq-on-cachix/tarball/master) {}" --extra-substituters "https://coq.cachix.org" --trusted-public-keys "cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY= coq.cachix.org-1:5QW/wwEnD+l2jvN6QRbRRsa4hBHG3QiQQ26cxu1F5tI="
 ```
 
-### Understanding the two line script above
+In both cases, you may run the command with `--dry-run` first to make sure that it is going to fetch rather than to build the package.
+If it is not the case, it means that your user has not the permissions to trust an extra binary cache.
+
+The repository https://github.com/coq/coq-on-cachix is a mirror of the main Coq repository that can lag a few commits behind because it is only updated once the corresponding commit has been built and uploaded to Cachix. Thus, if you replace this URL by https://github.com/coq/coq, you may get a fresher development version of Coq but you may have to rebuild it locally.
+
+### Explaining the complex install command-lines
 
 Basically the problem is that you can only benefit from the cached build if you try to build
 the exact same derivation as was built on CI. You can check this by running
@@ -51,7 +63,7 @@ and this name component is very unstable because it depends where the source is 
 To see better what is happening let's decompose the above `nix-env` command into the fetching of the tarball
 and the building of the derivation:
 ```
-$ nix-prefetch-url --unpack "https://github.com/coq/coq/tarball/master"
+$ nix-prefetch-url --unpack "https://github.com/coq/coq-on-cachix/tarball/master"
 unpacking...
 path is '/nix/store/dc0dccxy1v3p72k1f1hk0ky6h1522bkm-master'
 09x8g81qhdi29j00c08p091q30rlzafhlard6ghl69dx7218hssl
@@ -64,7 +76,7 @@ As you can see the hash is the same as before. But you can also notice that the 
 derivation is "master" whereas on CI it is "source" (which is a more stable name).
 Now let's run it with an additional argument to change the name of the source derivation:
 ```
-$ nix-prefetch-url --unpack "https://github.com/coq/coq/tarball/master" --name source
+$ nix-prefetch-url --unpack "https://github.com/coq/coq-on-cachix/tarball/master" --name source
 unpacking...
 path is '/nix/store/6zy1q2z9rm7n9p6g88yncgqp8g445lji-source'
 09x8g81qhdi29j00c08p091q30rlzafhlard6ghl69dx7218hssl
