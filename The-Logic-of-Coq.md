@@ -18,7 +18,7 @@ Non-terminating programs can be simulated by passing around a bound on how long 
 
 ### How is equational reasoning working in Coq?
 
-Coq comes with an internal notion of computation called conversion (e.g. `(x+1)+y` is internally equivalent to `(x+y)+1`; similarly applying argument `a` to a function mapping `x` to some expression `t` converts to the expression `t` where `x` is replaced by `a`). This notion of conversion (which is decidable because Coq programs are terminating) covers a certain part of equational reasoning but is limited to sequential evaluation of expressions of (not necessarily closed) programs. Besides conversion, equations have to be treated by hand or using specialised tactics.
+Coq comes with an internal notion of computation called conversion (e.g. `(1+x)+y` is internally equivalent to `1+(x+y)`; similarly applying argument `a` to a function mapping `x` to some expression `t` converts to the expression `t` where `x` is replaced by `a`). This notion of conversion (which is decidable because Coq programs are terminating) covers a certain part of equational reasoning but is limited to sequential evaluation of expressions of (not necessarily closed) programs. Besides conversion, equations have to be treated by hand or using specialised tactics.
 
 ## Axioms
 
