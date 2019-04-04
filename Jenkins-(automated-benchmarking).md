@@ -25,17 +25,10 @@ The following sections describe how you can use your Jenkins account
 -   either to test whether your branch does not break some of the tracked developments
 -   or to run benchmarks (i.e. observe changes in compilation times of tracked developments).
 
-Check if a given branch breaks some of the tracked developments
----------------------------------------------------------------
-
-E.g. in case of [this pull request](https://github.com/coq/coq/pull/434) it means we have to "build" the [opam-install](https://ci.inria.fr/coq/view/opam/job/opam-install) job with the following parameters:
-
-![opam-install.3.png](files/ci/opam-install.3.png)
-
 Benchmarking (without "overlays")
 ---------------------------------
 
-E.g. in case of [this pull request](https://github.com/coq/coq/pull/155) it means we have to "build" the [benchmark-part-of-the-branch](https://ci.inria.fr/coq/view/opam/job/benchmark-part-of-the-branch) job with the following parameters:
+E.g. in case of [this commit](https://github.com/gmalecha/coq/commit/a0fc4cc) it means we have to "build" the [benchmark-part-of-the-branch](https://ci.inria.fr/coq/view/opam/job/benchmark-part-of-the-branch) job with the following parameters:
 
 ![benchmark-part-of-the-branch.5.png](files/ci/benchmark-part-of-the-branch.5.png)
 
