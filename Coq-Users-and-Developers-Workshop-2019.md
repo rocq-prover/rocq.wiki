@@ -1,0 +1,53 @@
+Fifth Coq Users and Developers Workshop, June 3rd - June 7th, 2019, Sophia-Antipolis (Nice, France)
+===================================================================================================
+
+This page collects useful infos for the participants to the 5th Coq Users and Developers Workshop.
+
+The Coq Users and Developers Workshop is an event that brings together the core developers of Coq and people interested in understanding, improving or extending the system.
+
+Location
+--------
+
+The Workshop takes place at the Inria Sophia-Antipolis ([how to reach the Inria center](https://team.inria.fr/marelle/venue/), [accommodation infos](https://team.inria.fr/marelle/accomodation-information/)).
+
+Sponsors
+--------
+This workshop is sponsored by Inria.
+
+Program (TBA)
+-------------
+
+The schedule will run from Monday afternoon (1pm) to Friday after lunch (~ 2pm).
+We will have lunch at the Inria cafeteria.
+
+Gitter room
+-----------
+
+https://gitter.im/coq/CUDW2019
+
+This is the preferred channel for public discussion with other participants and with the organizers. Feel also free to contact the organizers directly by e-mail.
+
+Registration
+------------
+
+Registration to this event is free but *mandatory* for organization purposes. To register you should simply add your name in the list of participants below.
+
+Please include your e-mail address (in a human readable form).
+
+Organizers
+----------
+
+-   Maxime Dénès (maxime.denes at inria.fr)
+
+If you need additional funding, please contact the organizers.
+
+List of participants [alphabetical]
+--------------------
+
+-   Maxime Dénès
+
+
+<!--- End of the list of participants -->
+
+Proposed Projects and Ideas
+---------------------------
