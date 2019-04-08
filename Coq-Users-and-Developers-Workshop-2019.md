@@ -34,6 +34,8 @@ Registration to this event is free but *mandatory* for organization purposes. To
 
 Please include your e-mail address (in a human readable form).
 
+- Théo Zimmermann (theo at irif.fr)
+
 Organizers
 ----------
 
