@@ -34,22 +34,15 @@ Registration to this event is free but *mandatory* for organization purposes. To
 
 Please include your e-mail address (in a human readable form).
 
+- Maxime Dénès (maxime.denes at inria.fr)
 - Théo Zimmermann (theo at irif.fr)
 
 Organizers
 ----------
 
--   Maxime Dénès (maxime.denes at inria.fr)
+- Maxime Dénès (maxime.denes at inria.fr)
 
 If you need additional funding, please contact the organizers.
-
-List of participants [alphabetical]
---------------------
-
--   Maxime Dénès
-
-
-<!--- End of the list of participants -->
 
 Proposed Projects and Ideas
 ---------------------------
