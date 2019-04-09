@@ -38,6 +38,7 @@ Please include your e-mail address (in a human readable form).
 - Maxime Dénès (maxime.denes at inria.fr)
 - Michael Soegtrop (michael dot soegtrop at intel.com)
 - Théo Zimmermann (theo at irif.fr)
+- Claude Stolze (claude.stolze at inria.fr)
 
 Organizers
 ----------
