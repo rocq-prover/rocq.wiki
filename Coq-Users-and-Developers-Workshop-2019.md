@@ -34,10 +34,10 @@ Registration to this event is free but *mandatory* for organization purposes. To
 
 Please include your e-mail address (in a human readable form).
 
-- Maxime Dénès (maxime.denes at inria.fr)
-- Théo Zimmermann (theo at irif.fr)
-- Michael Soegtrop (michael dot soegtrop at intel.com)
 - Frédéric Dabrowski (frederic.dabrowski at univ-orleans.fr)
+- Maxime Dénès (maxime.denes at inria.fr)
+- Michael Soegtrop (michael dot soegtrop at intel.com)
+- Théo Zimmermann (theo at irif.fr)
 
 Organizers
 ----------
