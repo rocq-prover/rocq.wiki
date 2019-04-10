@@ -50,3 +50,6 @@ If you need additional funding, please contact the organizers.
 
 Proposed Projects and Ideas
 ---------------------------
+
+- @ejgallego: I'd like to a recreation of my current dev setup from scratch, and record it so it can be watched in Youtube. This setup includes a fully composed build, mu-repo, and some other goodies.
+- @ejgallego: I'd like to see a demo of Octobox and other ideas / tools people use in managing their Github/Gitlab workflows.
