@@ -39,6 +39,7 @@ Please include your e-mail address (in a human readable form).
 - Michael Soegtrop (michael dot soegtrop at intel.com)
 - Théo Zimmermann (theo at irif.fr)
 - Claude Stolze (claude.stolze at inria.fr)
+- Gaëtan Gilbert (gaetan.gilbert@inria.fr)
 
 Organizers
 ----------
