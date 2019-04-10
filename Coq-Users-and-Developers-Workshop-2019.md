@@ -40,6 +40,7 @@ Please include your e-mail address (in a human readable form).
 - Théo Zimmermann (theo at irif.fr)
 - Claude Stolze (claude.stolze at inria.fr)
 - Gaëtan Gilbert (gaetan.gilbert@inria.fr)
+- Kazuhiko Sakaguchi (sakaguchi@coins.tsukuba.ac.jp)
 
 Organizers
 ----------
