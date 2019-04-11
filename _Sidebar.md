@@ -9,4 +9,4 @@
 
 ## Events
 - [Coq Working Groups](Coq-Working-Groups)
-- [Coq Implementor Workshops](CoqImplementorsWorkshop)
+- [Coq Users and Developers Workshops](CoqImplementorsWorkshop)
