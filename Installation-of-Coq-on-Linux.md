@@ -32,12 +32,19 @@ This is documented in [`INSTALL`](https://github.com/coq/coq/blob/master/INSTALL
 
 NOTE: On Ubuntu 18.04, these commands install the required libraries:
 ```
-sudo apt install build-essential   # gcc and more
-sudo apt install ocaml
-sudo apt install liblablgtk2-ocaml     # needed for coq-ide
-sudo apt install liblablgtk2-ocaml-dev # needed for coq-ide?
-sudo apt install libgtk2.0             # needed for coq-ide?
-sudo apt install liblablgtk-extras-ocaml-dev  # needed for coq-ide
-sudo apt install libcanberra-gtk-dev   # needed for coq-ide
-```
+sudo apt-get install build-essential   # gcc and more
+sudo apt-get install ocaml
 
+# only for Coq <8.10
+sudo apt-get install camlp5
+
+# needed for coqide (Coq <8.10)
+sudo apt-get install liblablgtk2-ocaml
+sudo apt-get install liblablgtk2-ocaml-dev
+sudo apt-get install libgtk2.0
+sudo apt-get install liblablgtk-extras-ocaml-dev
+sudo apt-get install libcanberra-gtk-dev
+
+# needed for coqide (Coq >=8.10) (NB cairo might not be packaged at the right version, needs testing)
+sudo apt-get install liblablgtksourceview3-ocaml-dev libcairo-ocaml-dev
+```
