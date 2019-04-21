@@ -41,6 +41,7 @@ Please include your e-mail address (in a human readable form).
 - Claude Stolze (claude.stolze at inria.fr)
 - Gaëtan Gilbert (gaetan.gilbert@inria.fr)
 - Kazuhiko Sakaguchi (sakaguchi@coins.tsukuba.ac.jp)
+- Jim Fehrle (jim.fehrle at gmail.com)
 
 Organizers
 ----------
@@ -54,5 +55,7 @@ Proposed Projects and Ideas
 
 - @ejgallego: I'd like to a recreation of my current dev setup from scratch, and record it so it can be watched in Youtube. This setup includes a fully composed build, mu-repo, and some other goodies.
 - @ejgallego: I'd like to see a demo of Octobox and other ideas / tools people use in managing their Github/Gitlab workflows. @Zimmi48: I'd be happy to do such a demo.
+
+- @jfehrle: I'd like to investigate/discuss: 1) what it would take to get Coq to accurately report the series of tactics applied by `auto` or Ltac and 2) given a proof term, how difficult it would be to produce a list of tactics that generates the proof term.  I think these could be useful both to beginners and experienced users and would make Coq tactics somewhat less of a black box.
 
 <!--- EOF --->
