@@ -45,6 +45,6 @@ sudo apt-get install libgtk2.0
 sudo apt-get install liblablgtk-extras-ocaml-dev
 sudo apt-get install libcanberra-gtk-dev
 
-# needed for coqide (Coq >=8.10) (NB cairo might not be packaged at the right version, needs testing)
-sudo apt-get install liblablgtksourceview3-ocaml-dev libcairo-ocaml-dev
+# needed for coqide (Coq >=8.10)
+sudo apt-get install liblablgtksourceview3-ocaml-dev
 ```
