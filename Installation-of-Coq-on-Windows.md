@@ -1,4 +1,11 @@
-Installation from binaries
+Installation from Chocolatey
+--------------------------
+
+`cinst coq -y`
+
+With [Chocolatey](https://chocolatey.org), a package manager for Windows, Coq can be installed with the command above. Internally, it will defer installation to the binaries from the GitHub release page. Hence, the information below also applies to the Chocolatey package.
+
+Installation from binaries (GitHub releases)
 --------------------------
 
 A binary installer for Windows is available at https://github.com/coq/coq/releases/latest. The installer also includes precompiled .vo files for the standard library. Since version 8.8, this installer also includes the possibility to install additional Coq packages. The installers for 8.8.2 and later includes these packages: aactactics, bignums, compcert, coquelicot, equations, extlib, ltac2, mathcomp, menhir, menhirlib, mtac2, quickchick, vst. If your favorite package is missing or you want a package you maintain to be included, please create an issue.
