@@ -43,6 +43,7 @@ Please include your e-mail address (in a human readable form).
 - Kazuhiko Sakaguchi (sakaguchi@coins.tsukuba.ac.jp)
 - Jim Fehrle (jim.fehrle at gmail.com)
 - Frédéric Besson (fbesson@inria.fr)
+- Enrico Tassi (enrico.tassi@inria.fr)
 
 Organizers
 ----------
