@@ -44,6 +44,7 @@ Please include your e-mail address (in a human readable form).
 - Jim Fehrle (jim.fehrle at gmail.com)
 - Frédéric Besson (fbesson@inria.fr)
 - Enrico Tassi (enrico.tassi@inria.fr)
+- Ahmed Alharbi (akaalharbi@protonmail.com)
 
 Organizers
 ----------
