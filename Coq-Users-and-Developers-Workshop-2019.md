@@ -46,6 +46,7 @@ Please include your e-mail address (in a human readable form).
 - Enrico Tassi (enrico.tassi@inria.fr)
 - Ahmed Alharbi (akaalharbi@protonmail.com)
 - Pierre-Marie Pédrot (pierre-marie.pedrot@inria.fr)
+- Sorin Stratulat (sorin.stratulat@univ-lorraine.fr)
 
 Organizers
 ----------
@@ -63,5 +64,7 @@ Proposed Projects and Ideas
 - @jfehrle: I'd like to investigate/discuss: 1) what it would take to get Coq to accurately report the series of tactics applied by `auto` or Ltac and 2) given a proof term, how difficult it would be to produce a list of tactics that generates the proof term.  I think these could be useful both to beginners and experienced users and would make Coq tactics somewhat less of a black box.
 
 - @fajb: I'd like to discuss what could be done to help debugging a failure of the CI. Currently, I find it very painful and time consuming. In my dreams, the CI would generate a minimal repro case which I could run on my local machine. Another dream would be to get the exact instant where the failing proof and a succeeding proof diverge. 
+
+- @sorinica: I would like to know the technical details that allow to integrate cyclic induction reasoning in Coq.
 
 <!--- EOF --->
