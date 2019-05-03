@@ -45,6 +45,7 @@ Please include your e-mail address (in a human readable form).
 - Frédéric Besson (fbesson@inria.fr)
 - Enrico Tassi (enrico.tassi@inria.fr)
 - Ahmed Alharbi (akaalharbi@protonmail.com)
+- Pierre-Marie Pédrot (pierre-marie.pedrot@inria.fr)
 
 Organizers
 ----------
