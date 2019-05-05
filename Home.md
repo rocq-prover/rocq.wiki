@@ -79,11 +79,12 @@ Coq libraries
 
 A non-exhaustive list of Coq libraries that are being used by other people than the developers.
 
--   [Mathematical Components](http://www.msr-inria.fr/projects/mathematical-components/): formalization of mathematical theories, focusing in particular on group theory.
--   [Flocq](http://flocq.gforge.inria.fr/): formalization of floating-point computations.
--   [TLC: a non-constructive library for Coq](http://www.chargueraud.org/softs/tlc/): an alternative to Coq's standard library.
--   [Coq ExtLib](https://github.com/coq-ext-lib/coq-ext-lib): A collection of theories and plugins that may be useful in other Coq developments.
--   [CoLoR](http://color.inria.fr/): a library on rewriting theory, lambda-calculus and termination, with sub-libraries on common data structures extending the Coq standard library (especially on vectors)
+-   [Mathematical Components](http://math-comp.github.io/math-comp/): formalization of mathematical theories, focusing in particular on group theory.
+-   [Flocq](http://flocq.gforge.inria.fr): formalization of floating-point computations.
+-   [TLC](http://www.chargueraud.org/softs/tlc/): a non-constructive alternative to Coq's standard library.
+-   [ExtLib](https://github.com/coq-ext-lib/coq-ext-lib): a collection of theories and plugins that may be useful in other Coq developments.
+-   [CoLoR](http://color.inria.fr): a library on rewriting theory, lambda-calculus and termination, with sub-libraries on common data structures extending the Coq standard library (especially on vectors)
+-   [Coq-std++](https://gitlab.mpi-sws.org/iris/stdpp): an extended "Standard Library" for Coq
 
 (to be completed)
 
