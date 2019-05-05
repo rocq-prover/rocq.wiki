@@ -21,23 +21,28 @@ Coq official resources
 
 -   [The Coq Reference Manual](https://coq.inria.fr/refman)
 -   [The Coq Standard Library](https://coq.inria.fr/library/)
+-   [The Coq Discourse Forum](https://coq.discourse.group)
 -   [The Coq-Club mailing list](https://sympa.inria.fr/sympa/info/coq-club)
 -   [The Coq bug tracker](https://github.com/coq/coq/issues)
 -   [The Coq gitter (web chat)](https://gitter.im/coq/coq)
 -   [The Coq FAQ](The-Coq-FAQ)
 -   The Coq IRC channel: `irc://irc.freenode.net/#coq`
 
-Coq tutorials
-=============
+Coq books and tutorials
+=======================
 
--   [Software Foundations](http://www.cis.upenn.edu/~bcpierce/sf/)
+-   [Software Foundations](https://softwarefoundations.cis.upenn.edu)
       - Volume 1: Logical Foundations (by Benjamin C. Pierce et al.)
       - Volume 2: Programming Language Foundations (by Benjamin C. Pierce et al.)
-      - Volume 3: Verified Functional Algorithms (by Andrew Appel)
+      - Volume 3: Verified Functional Algorithms (by Andrew W. Appel)
       - Volume 4: QuickChick (by Leonidas Lampropoulos and Benjamin C. Pierce)
 -   [Certified Programming with Dependent Types](http://adam.chlipala.net/cpdt/), by Adam Chlipala
--   [CoqArt'](http://www.labri.fr/perso/casteran/CoqArt/index.html) (book), by Yves Bertot and Pierre Castéran
--   [Other tutorials](Other%20Coq%20Resources)...
+-   [Coq'Art](http://www.labri.fr/perso/casteran/CoqArt/index.html), by Yves Bertot and Pierre Castéran
+-   [Mathematical Components book](https://math-comp.github.io/mcb/), by Assia Mahboubi and Enrico Tassi
+-   [Formal Reasoning About Programs](http://adam.chlipala.net/frap/), by Adam Chlipala
+-   [Programs and Proofs](https://ilyasergey.net/pnp/), by Ilya Sergey
+-   [Computer Arithmetic and Formal Proofs](http://iste.co.uk/book.php?id=1238), by Sylvie Boldo and Guillaume Melquiond
+-   [Program Logics for Certified Compilers](https://www.cambridge.org/us/academic/subjects/computer-science/programming-languages-and-applied-logic/program-logics-certified-compilers), by Andrew W. Appel et al.
 -   [Teaching Coq and teaching with Coq](CoqInTheClassroom)
 
 Coq development
