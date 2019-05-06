@@ -47,6 +47,7 @@ Please include your e-mail address (in a human readable form).
 - Ahmed Alharbi (akaalharbi@protonmail.com)
 - Pierre-Marie Pédrot (pierre-marie.pedrot@inria.fr)
 - Sorin Stratulat (sorin.stratulat@univ-lorraine.fr)
+- Lasse Blaauwbroek (lasse at blaauwbroek dot eu)
 
 Organizers
 ----------
