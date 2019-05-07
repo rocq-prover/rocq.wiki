@@ -48,6 +48,7 @@ Please include your e-mail address (in a human readable form).
 - Pierre-Marie Pédrot (pierre-marie.pedrot@inria.fr)
 - Sorin Stratulat (sorin.stratulat@univ-lorraine.fr)
 - Lasse Blaauwbroek (lasse at blaauwbroek dot eu)
+- Simon Boulier (simon.boulier@inria.fr)
 
 Organizers
 ----------
