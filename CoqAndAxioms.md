@@ -27,7 +27,7 @@ Functional extensionality
 Functional extensionality asserts that two functions that produce equal results on all arguments are equal. For dependently-typed functions, the axiom is as follows.
 
 ```coq
-Axiom func_ext_dep : forall (A:Type) (B:A->Type) (f g : forall x, B x),
+Axiom func_ext_dep : forall (A : Type) (B : A -> Type) (f g : forall x, B x),
   (forall x, f x = g x) -> f = g.
 ```
 
@@ -89,15 +89,15 @@ Axiom of choice
 The axiom of choice is required for proving certain mathematical results. The axiom of choice can take many different forms. The functional choice is one of the most common.
 
 ```coq
-Axiom func_choice : forall A B (R:A->B->Prop),
+Axiom func_choice : forall A B (R : A -> B -> Prop),
   (forall x, exists y, R x y) ->
-  (exists f, forall x, R x (f x)).
+  exists f, forall x, R x (f x).
 ```
 
 A useful strengthened version is the omniscient choice axiom, which involves a pre-condition and delays the need for exhibiting the proof of functionality. (Below, `{Inhab B}` asserts that B is inhabited.)
 
 ```coq
-Axiom omniscient_func_choice : forall A `{Inhab B} (R : A->B->Prop),
+Axiom omniscient_func_choice : forall A `{Inhab B} (R : A -> B -> Prop),
   exists f, forall x, (exists y, R x y) -> R x (f x).
 ```
 
@@ -109,7 +109,7 @@ Indefinite description / Hilbert's epsilon operator
 The indefinite description axiom asserts that from a proof of type `exists x, P x` one can construct a value of type `{x | P x}`. This axiom is non-constructive.
 
 ```coq
-Axiom indefinite_description : forall (A : Type) (P : A->Prop),
+Axiom indefinite_description : forall (A : Type) (P : A -> Prop),
    ex P -> sig P.
 ```
 
@@ -119,15 +119,15 @@ Equivalently, one can take as axiom Hilbert's epsilon operator which, given a pr
 
 ```coq
 Axiom epsilon : forall `{Inhab A} (P : A -> Prop), A.
-Axiom epsilon_spec : forall `{Inhab A} (P : A->Prop),
+Axiom epsilon_spec : forall `{Inhab A} (P : A -> Prop),
   (exists x, P x) -> P (epsilon P).
 ```
 
 Above `Inhab A` indicates that the type A is inhabited, but without specifying which inhabitant is considered. This notion can be defined using a type class as follows.
 
 ```coq
-Class Inhab (A:Type) : Prop :=
-  { inhabited : exists x:A, True }.
+Class Inhab (A : Type) : Prop :=
+  { inhabited : exists x : A, True }.
 ```
 
 Summary
@@ -135,7 +135,6 @@ Summary
 
 All the axioms listed above can be derived from the three following axioms:
 
--   dependent functional extensionality,
--   propositional extensionality,
--   indefinite description.
-
+- dependent functional extensionality,
+- propositional extensionality,
+- indefinite description.
