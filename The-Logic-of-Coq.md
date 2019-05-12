@@ -8,7 +8,7 @@ Coq is based on an axiom-free type theory called the Calculus of Inductive Const
 
 ### Is Coq's logic intuitionistic or classical?
 
-Coq's logic is modular. The core logic is intuitionistic (i.e. excluded-middle `A∨¬ A` is not granted by default). It can be extended to classical logic on demand by requiring an optional module stating `A∨¬ A`.
+Coq's logic is modular. The core logic is intuitionistic (i.e. excluded-middle `A ∨ ¬A` is not granted by default). It can be extended to classical logic on demand by requiring an optional module stating `A ∨ ¬A`.
 
 ### Can I define non-terminating programs in Coq?
 
@@ -23,15 +23,16 @@ Coq comes with an internal notion of computation called conversion (e.g. `(1+x)+
 ## Axioms
 
 ### What axioms can be safely added to Coq?
+
 There are a few typical useful axioms that are independent from the Calculus of Inductive Constructions and that can be safely added to Coq. These axioms are stated in the directory `Logic` of the standard library of Coq. The most interesting ones are:
 
-* Excluded-middle: `∀ A:Prop, A ∨ ¬ A`
-* Proof-irrelevance: `∀ A:Prop ∀ p1 p2:A, p1=p2`
-* Unicity of equality proofs (or equivalently Streicher's axiom K): `∀ A ∀ x y:A ∀ p1 p2:x=y, p1=p2`
-* The axiom of unique choice: `∀ x ∃! y R(x,y) → ∃ f ∀ x R(x,f(x))`
-* The functional axiom of choice: `∀ x ∃ y R(x,y) → ∃ f ∀ x R(x,f(x))`
-* Extensionality of predicates: `∀ P Q:A→ Prop, (∀ x, P(x) ↔ Q(x)) → P=Q`
-* Extensionality of functions: `∀ f g:A→ B, (∀ x, f(x)=g(x)) → f=g`
+- Proof-irrelevance: `∀ A : Prop, ∀ p1 p2 : A, p1 = p2`
+- Excluded-middle: `∀ A : Prop, A ∨ ¬A`
+- Unicity of equality proofs (or equivalently Streicher's axiom K): `∀ A, ∀ x y : A, ∀ p1 p2 : x = y, p1 = p2`
+- The axiom of unique choice: `∀ x, ∃! y R(x, y) → ∃ f, ∀ x R(x, f(x))`
+- The functional axiom of choice: `∀ x, ∃ y R(x, y) → ∃ f, ∀ x R(x, f(x))`
+- Extensionality of predicates: `∀ P Q : A → Prop, (∀ x, P(x) ↔ Q(x)) → P = Q`
+- Extensionality of functions: `∀ f g : A → B, (∀ x, f(x) = g(x)) → f = g`
 
 Here is a visual summary of the relative strength of these axioms, most proofs can be found in directory `Logic` of the standard library. (Statements in boldface are the most "interesting" ones for Coq.) The justification of their validity relies on the interpretability in set theory.
 
@@ -50,43 +51,44 @@ The main purpose of the `Set`-predicative restriction of the Calculus of Inducti
 The `Set`-predicative system is commonly considered consistent by interpreting it in a standard set-theoretic boolean model, even with classical logic, axiom of choice and predicate extensionality added.
 
 ### What is Streicher's axiom _K_?
+
 Streicher's axiom _K_ [4] is an axiom that asserts dependent elimination of reflexive equality proofs.
 
 ```coq
 Axiom Streicher_K :
-  forall (A:Type) (x:A) (P: x=x -> Prop),
-    P (eq_refl x) -> forall p: x=x, P p.
+  forall (A : Type) (x : A) (P : x = x -> Prop),
+    P (eq_refl x) -> forall p : x = x, P p.
 ```
 
 Axiom _K_ is equivalent to Uniqueness of Identity Proofs [4]:
 
 ```coq
-Axiom UIP : forall (A:Set) (x y:A) (p1 p2: x=y), p1 = p2.
+Axiom UIP : forall (A : Set) (x y : A) (p1 p2: x = y), p1 = p2.
 ```
 
 Axiom _K_ is also equivalent to Uniqueness of Reflexive Identity Proofs [4]:
 
 ```coq
-Axiom UIP_refl : forall (A:Set) (x:A) (p: x=x), p = eq_refl x.
+Axiom UIP_refl : forall (A : Set) (x : A) (p : x = x), p = eq_refl x.
 ```
 
 Axiom _K_ is also equivalent to:
 
 ```coq
 Axiom eq_rec_eq :
-  forall (A:Set) (x:A) (P: A->Set) (p:P x) (h: x=x),
+  forall (A : Set) (x : A) (P : A -> Set) (p : P x) (h : x = x),
     p = eq_rect x P p x h.
 ```
 
 It is also equivalent to the injectivity of dependent equality (dependent equality is itself equivalent to equality of dependent pairs):
 
 ```coq
-Inductive eq_dep (U:Set) (P:U -> Set) (p:U) (x:P p) :
-  forall q:U, P q -> Prop :=
+Inductive eq_dep (U : Set) (P : U -> Set) (p : U) (x : P p) :
+  forall q : U, P q -> Prop :=
     eq_dep_intro : eq_dep U P p x p x.
 
 Axiom eq_dep_eq :
-  forall (U:Set) (u:U) (P:U -> Set) (p1 p2:P u),
+  forall (U : Set) (u : U) (P : U -> Set) (p1 p2 : P u),
     eq_dep U P u p1 u p2 -> p1 = p2.
 ```
 
@@ -96,13 +98,13 @@ In the general case, axiom _K_ is an independent statement of the Calculus of In
 
 A specificity of the Calculus of Inductive Constructions is to permit statements about proofs. This leads to the question of comparing two proofs of the same proposition. Identifying all proofs of the same proposition is called proof-irrelevance:
 
-```
-∀ A: Prop , ∀ p q:A, p=q
+```coq
+∀ A : Prop, ∀ p q : A, p = q
 ```
 
 Proof-irrelevance (in `Prop`) can be assumed without contradiction in Coq. It expresses that only provability matters, whatever the exact form of the proof is. This is in harmony with the common purely logical interpretation of `Prop`. Contrastingly, proof-irrelevance is inconsistent in `Set` since there are types in `Set`, such as the type of booleans, that are provably more than 2 elements.
 
-Proof-irrelevance (in `Prop`) is a consequence of classical logic (see proofs in file [Classical.v](https://coq.inria.fr/stdlib/Coq.Logic.Classical.html) and [Berardi.v](https://coq.inria.fr/stdlib/Coq.Logic.Berardi.html)). Proof-irrelevance is also a consequence of propositional extensionality (i.e. `(A <-> B) -> A=B`, see the proof in file [ClassicalFacts.v](https://coq.inria.fr/stdlib/Coq.Logic.ClassicalFacts.html)).
+Proof-irrelevance (in `Prop`) is a consequence of classical logic (see proofs in file [Classical.v](https://coq.inria.fr/stdlib/Coq.Logic.Classical.html) and [Berardi.v](https://coq.inria.fr/stdlib/Coq.Logic.Berardi.html)). Proof-irrelevance is also a consequence of propositional extensionality (i.e. `(A ↔ B) → A = B`, see the proof in file [ClassicalFacts.v](https://coq.inria.fr/stdlib/Coq.Logic.ClassicalFacts.html)).
 
 Proof-irrelevance directly implies Streicher's axiom _K_.
 
@@ -110,23 +112,22 @@ Proof-irrelevance directly implies Streicher's axiom _K_.
 
 Extensionality of functions is admittedly consistent with the `Set`-predicative Calculus of Inductive Constructions.
 
-Let `A `, `B` be types. To deal with extensionality on `A->B` without relying on a general extensionality axiom, a possible approach is to define one's own extensional equality on `A->B`.
+Let `A`, `B` be types. To deal with extensionality on `A → B` without relying on a general extensionality axiom, a possible approach is to define one's own extensional equality on `A → B`.
 
 ```coq
-Definition ext_eq (f g: A->B) := forall x:A, f x = g x.
+Definition ext_eq (f g : A -> B) := forall x : A, f x = g x.
 ```
 
-and to reason on `A->B` as a setoid (see the Chapter on Setoids in the Reference Manual).
+and to reason on `A -> B` as a setoid (see the Chapter on Setoids in the Reference Manual).
 
 ### Is `Prop` impredicative?
 
-Yes, the sort `Prop` of propositions is _impredicative_. Otherwise said, a statement of the form `∀A :
-Prop, P (A)` can be instantiated by itself: if `∀A : Prop, P (A)` is provable, then `P (∀A : Prop, P (A))` is.
+Yes, the sort `Prop` of propositions is _impredicative_. Otherwise said, a statement of the form `∀ A : Prop, P A` can be instantiated by itself: if `∀ A : Prop, P A` is provable, then `P (∀ A : Prop, P A)` is.
 
 ### Is `Set` impredicative?
 
 No, the sort `Set` lying at the bottom of the hierarchy of computational types is _predicative_ in the basic
-Coq system. This means that a family of types in `Set`, e.g. `∀A : Set, A → A`, is not a type in `Set` and
+Coq system. This means that a family of types in `Set`, e.g. `∀ A : Set, A → A`, is not a type in `Set` and
 it cannot be applied on itself.
 
 However, the sort `Set` was impredicative in the original versions of Coq. For backward compatibility,
@@ -137,7 +138,7 @@ Set has been made predicative from version 8.0 of Coq. The main reason is to int
 with a classical mathematical world where both excluded-middle and the axiom of description are valid
 (see file [ClassicalDescription.v](https://coq.inria.fr/stdlib/Coq.Logic.ClassicalDescription.html) for a proof that excluded-middle and description implies the double
 negation of excluded-middle in `Set` and file [Hurkens_Set.v](https://github.com/coq-contribs/paradoxes/blob/master/Hurkens_Set.v) from the user contribution Paradoxes at
-http://coq.inria.fr/contribs for a proof that impredicativity of `Set` implies the simple negation of
+<http://coq.inria.fr/contribs> for a proof that impredicativity of `Set` implies the simple negation of
 excluded-middle in `Set`).
 
 ### Is `Type` impredicative?
@@ -146,9 +147,9 @@ No, `Type` is stratified. This is hidden for the user, but Coq internally mainta
 
 If `Type` were impredicative then it would be possible to encode Girard's systems `U−` and `U` in Coq and it is known from Girard, Coquand, Hurkens and Miquel that systems `U−` and `U` are inconsistent [Girard 1972, Coquand 1991, Hurkens 1993, Miquel 2001]. This encoding can be found in file `Logic/Hurkens.v` of the Coq standard library.
 
-For instance, when the user see `∀ X:Type, X->X : Type`, each occurrence of `Type` is implicitly bound to a different level, say `α` and `β` and the actual statement is `forall X:Type(α), X->X : Type(β)` with the constraint `α < β`.
+For instance, when the user see `∀ X : Type, X → X : Type`, each occurrence of `Type` is implicitly bound to a different level, say `α` and `β` and the actual statement is `∀ X : Type(α), X → X : Type(β)` with the constraint `α < β`.
 
-When a statement violates a constraint, the message `Universe inconsistency` appears. Example: `fun (x:Type) (y:∀ X:Type, X -> X) => y x x`.
+When a statement violates a constraint, the message `Universe inconsistency` appears. Example: `fun (x : Type) (y : forall X : Type, X -> X) => y x x`.
 
 ### I have two proofs of the same proposition. Can I prove they are equal?
 
@@ -174,10 +175,10 @@ E.g. in this case (this occurs only in the `Set`-impredicative variant of Coq):
 
 ```coq
 Inductive I : Type :=
-  intro : forall k:Set, k -> I.
+  intro : forall k : Set, k -> I.
 
-Lemma eq_jdef : 
-  forall x y:nat, intro _ x = intro _ y -> x = y.
+Lemma eq_jdef :
+  forall x y : nat, intro _ x = intro _ y -> x = y.
 
 Proof.
   intros x y H; injection H.
@@ -189,8 +190,8 @@ Injectivity of constructors is restricted to predicative types. If injectivity o
 An inductive definition in `Prop` or `Set` is called large if its constructors embed sets or propositions. As an example, here is a large inductive type:
 
 ```coq
-Inductive sigST (P:Set -> Set) : Type :=
-  existST : forall X:Set, P X -> sigST P.
+Inductive sigST (P : Set -> Set) : Type :=
+  existST : forall X : Set, P X -> sigST P.
 ```
 
 In the `Set` impredicative variant of Coq, large inductive definitions in `Set` have restricted elimination schemes to prevent inconsistencies. Especially, projecting the set or the proposition content of a large inductive definition is forbidden. If it were allowed, it would be possible to encode e.g. Burali-Forti paradox [5, 6].
@@ -201,8 +202,8 @@ Although these inductive types are in `Prop`, their values can be eliminated whi
 
 This applies to all inductive types of type `Prop` that are:
 
--   empty: without constructors (e.g. `False`)
--   singleton: having one single constructor, whose arguments (if any) are all of type `Prop`
+- empty: without constructors (e.g. `False`)
+- singleton: having one single constructor, whose arguments (if any) are all of type `Prop`
 
 See also the reference manual chapter on the Calculus of Inductive Constructions.
 
@@ -220,14 +221,15 @@ equality and falsity, we can prove the following CC statement DISCR in CIC which
 CC, as CC has a “term-irrelevant” model.
 
 ```coq
-Definition BOOL := forall X:Set, X -> X -> X.
+Definition BOOL := forall X : Set, X -> X -> X.
 Definition TRUE : BOOL := fun X x1 x2 => x1.
 Definition FALSE : BOOL := fun X x1 x2 => x2.
-Definition EQBOOL (x1 x2:BOOL) := forall P:BOOL->Set, P x1 -> P x2.
-Definition BOT := forall X:Set, X.
+Definition EQBOOL (x1 x2 : BOOL) := forall P : BOOL -> Set, P x1 -> P x2.
+Definition BOT := forall X : Set, X.
 Definition BOOL2bool : BOOL -> bool := fun b => b bool true false.
 
 Theorem DISCR : EQBOOL TRUE FALSE -> BOT.
+Proof.
   intro X.
   assert (H : BOOL2bool TRUE = BOOL2bool FALSE).
   { apply X. trivial. }
