@@ -4,21 +4,21 @@ This FAQ is the sum of the questions that came to mind as we developed proofs in
 2. [Documentation](Documentation)
 3. [Installation](Installation)
 4. [The Logic of Coq](The-Logic-of-Coq)
-    * [General](The-Logic-of-Coq#general)
-    * [Axioms](The-Logic-of-Coq#axioms)
-    * [Impredicativity](The-Logic-of-Coq#impredicativity)
+    - [General](The-Logic-of-Coq#general)
+    - [Axioms](The-Logic-of-Coq#axioms)
+    - [Impredicativity](The-Logic-of-Coq#impredicativity)
 5. [Talkin' with the Rooster](Talkin'-with-the-Rooster)
-    * [My goal is ..., how can I prove it?](Talkin'-with-the-Rooster#my-goal-is--how-can-i-prove-it)
-    * [Tactics Usage](Talkin'-with-the-Rooster#tactics-usage)
-    * [Proof Management](Talkin'-with-the-Rooster#proof-management)
+    - [My goal is ..., how can I prove it?](Talkin'-with-the-Rooster#my-goal-is--how-can-i-prove-it)
+    - [Tactics Usage](Talkin'-with-the-Rooster#tactics-usage)
+    - [Proof Management](Talkin'-with-the-Rooster#proof-management)
 6. [Inductive and Co-Inductive Types](Inductive-and-Co-Inductive-Types)
-    * [General](Inductive-and-Co-Inductive-Types#general)
-    * [Recursion](Inductive-and-Co-Inductive-Types#recursion)
-    * [Co-Inductive Types](Inductive-and-Co-Inductive-Types#co-inductive-types)
+    - [General](Inductive-and-Co-Inductive-Types#general)
+    - [Recursion](Inductive-and-Co-Inductive-Types#recursion)
+    - [Co-Inductive Types](Inductive-and-Co-Inductive-Types#co-inductive-types)
 7. [Syntax and Notations](Syntax-and-Notations)
 8. [Ltac](Ltac)
 9. [Tactics Written in OCaml](Tactics-Written-in-OCaml)
-10. [Typeclasses and Canonical Structures](Typeclasses-and-Canonical-Structures) 
+10. [Typeclasses and Canonical Structures](Typeclasses-and-Canonical-Structures)
 11. [Case Studies](Case-Studies)
 12. [Publishing Tools](Publishing-Tools)
 13. [CoqIde](CoqIde)
@@ -35,12 +35,12 @@ Use the [dpdusage](https://github.com/Karmaki/coq-dpdgraph#dpdusage-find-unused-
 
 ## Questions to move to the section they belong to
 
-1.  Should I put my type in [[Prop_or_Set]]?
-2.  How does the [[MatchAsInReturn]] syntax work?
-3.  Why can't I prove (forall x, f x = g x) -&gt; f = g? (see [[extensional_equality]])
-4.  Isn't [[IntensionalEquality]] useless?
-5.  How do I get [[DependentInversion]] to work in my case?
-6.  Why not [[WTypeInsteadOfInductiveTypes]]?
-9.  Do objects living in `Prop` ever need to be evaluated? See [[PropsGuardingIotaReduction]].
-10. When using `eapply`, how can I instantiate the question marks i.e. the [[ExistentialVariablesInEapply]]?
-11. [[CoqNewbieQuestions]]
+1. Should I put my type in [[Prop_or_Set]]?
+2. How does the [[MatchAsInReturn]] syntax work?
+3. Why can't I prove `(forall x, f x = g x) -> f = g`? See [[extensional_equality]].
+4. Isn't [[IntensionalEquality]] useless?
+5. How do I get [[DependentInversion]] to work in my case?
+6. Why not [[WTypeInsteadOfInductiveTypes]]?
+7. Do objects living in `Prop` ever need to be evaluated? See [[PropsGuardingIotaReduction]].
+8. When using `eapply`, how can I instantiate the question marks i.e. the [[ExistentialVariablesInEapply]]?
+9. [[CoqNewbieQuestions]]
