@@ -26,8 +26,8 @@ Coq comes with an internal notion of computation called conversion (e.g. `(1+x)+
 
 There are a few typical useful axioms that are independent from the Calculus of Inductive Constructions and that can be safely added to Coq. These axioms are stated in the directory `Logic` of the standard library of Coq. The most interesting ones are:
 
-- Proof-irrelevance: `∀ A : Prop, ∀ p1 p2 : A, p1 = p2`
 - Excluded-middle: `∀ A : Prop, A ∨ ¬A`
+- Proof-irrelevance: `∀ A : Prop, ∀ p1 p2 : A, p1 = p2`
 - Unicity of equality proofs (or equivalently Streicher's axiom K): `∀ A, ∀ x y : A, ∀ p1 p2 : x = y, p1 = p2`
 - The axiom of unique choice: `∀ x, ∃! y R(x, y) → ∃ f, ∀ x R(x, f(x))`
 - The functional axiom of choice: `∀ x, ∃ y R(x, y) → ∃ f, ∀ x R(x, f(x))`
