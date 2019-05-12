@@ -2,108 +2,108 @@
 
 :warning: **Note**: this wiki has been converted in October 2017 from
 an earlier wiki based on MoinMoin. [Some help on this Wiki](HelpOnGithubWiki).
-[More about this migration](WikiMigration). 
+[More about this migration](WikiMigration).
 
 Coq installation
 ================
 
 You need to install Coq and either CoqIDE (recommended for beginners) or Proof General (recommended for emacs users).
 
--   Installation of the Coq system:
-    -   [Installation of Coq on Linux](Installation%20of%20Coq%20on%20Linux)
-    -   [Installation of Coq on Windows](Installation%20of%20Coq%20on%20Windows)
-    -   [Installation of Coq on Mac](Installation%20of%20Coq%20on%20Mac)
--   [Configuration of CoqIDE](Configuration%20of%20CoqIDE)
--   [Configuration of Proof General](Configuration%20of%20Proof%20General) (to be completed)
+- Installation of the Coq system:
+  - [Installation of Coq on Linux](Installation%20of%20Coq%20on%20Linux)
+  - [Installation of Coq on Windows](Installation%20of%20Coq%20on%20Windows)
+  - [Installation of Coq on Mac](Installation%20of%20Coq%20on%20Mac)
+- [Configuration of CoqIDE](Configuration%20of%20CoqIDE)
+- [Configuration of Proof General](Configuration%20of%20Proof%20General) (to be completed)
 
 Coq official resources
 ======================
 
--   [The Coq Reference Manual](https://coq.inria.fr/refman)
--   [The Coq Standard Library](https://coq.inria.fr/library/)
--   [The Coq Discourse Forum](https://coq.discourse.group)
--   [The Coq-Club mailing list](https://sympa.inria.fr/sympa/info/coq-club)
--   [The Coq bug tracker](https://github.com/coq/coq/issues)
--   [The Coq gitter (web chat)](https://gitter.im/coq/coq)
--   [The Coq FAQ](The-Coq-FAQ)
--   The Coq IRC channel: `irc://irc.freenode.net/#coq`
+- [The Coq Reference Manual](https://coq.inria.fr/refman)
+- [The Coq Standard Library](https://coq.inria.fr/library/)
+- [The Coq Discourse Forum](https://coq.discourse.group)
+- [The Coq-Club mailing list](https://sympa.inria.fr/sympa/info/coq-club)
+- [The Coq bug tracker](https://github.com/coq/coq/issues)
+- [The Coq gitter (web chat)](https://gitter.im/coq/coq)
+- [The Coq FAQ](The-Coq-FAQ)
+- The Coq IRC channel: `irc://irc.freenode.net/#coq`
 
 Coq books and tutorials
 =======================
 
--   [Software Foundations](https://softwarefoundations.cis.upenn.edu)
-      - Volume 1: Logical Foundations (by Benjamin C. Pierce et al.)
-      - Volume 2: Programming Language Foundations (by Benjamin C. Pierce et al.)
-      - Volume 3: Verified Functional Algorithms (by Andrew W. Appel)
-      - Volume 4: QuickChick (by Leonidas Lampropoulos and Benjamin C. Pierce)
--   [Certified Programming with Dependent Types](http://adam.chlipala.net/cpdt/), by Adam Chlipala
--   [Coq'Art](http://www.labri.fr/perso/casteran/CoqArt/index.html), by Yves Bertot and Pierre Castéran
--   [Mathematical Components book](https://math-comp.github.io/mcb/), by Assia Mahboubi and Enrico Tassi
--   [Formal Reasoning About Programs](http://adam.chlipala.net/frap/), by Adam Chlipala
--   [Programs and Proofs](https://ilyasergey.net/pnp/), by Ilya Sergey
--   [Computer Arithmetic and Formal Proofs](http://iste.co.uk/book.php?id=1238), by Sylvie Boldo and Guillaume Melquiond
--   [Program Logics for Certified Compilers](https://www.cambridge.org/us/academic/subjects/computer-science/programming-languages-and-applied-logic/program-logics-certified-compilers), by Andrew W. Appel et al.
--   [Teaching Coq and teaching with Coq](CoqInTheClassroom)
+- [Software Foundations](https://softwarefoundations.cis.upenn.edu)
+  - Volume 1: Logical Foundations (by Benjamin C. Pierce et al.)
+  - Volume 2: Programming Language Foundations (by Benjamin C. Pierce et al.)
+  - Volume 3: Verified Functional Algorithms (by Andrew W. Appel)
+  - Volume 4: QuickChick (by Leonidas Lampropoulos and Benjamin C. Pierce)
+- [Certified Programming with Dependent Types](http://adam.chlipala.net/cpdt/), by Adam Chlipala
+- [Coq'Art](http://www.labri.fr/perso/casteran/CoqArt/index.html), by Yves Bertot and Pierre Castéran
+- [Mathematical Components book](https://math-comp.github.io/mcb/), by Assia Mahboubi and Enrico Tassi
+- [Formal Reasoning About Programs](http://adam.chlipala.net/frap/), by Adam Chlipala
+- [Programs and Proofs](https://ilyasergey.net/pnp/), by Ilya Sergey
+- [Computer Arithmetic and Formal Proofs](http://iste.co.uk/book.php?id=1238), by Sylvie Boldo and Guillaume Melquiond
+- [Program Logics for Certified Compilers](https://www.cambridge.org/us/academic/subjects/computer-science/programming-languages-and-applied-logic/program-logics-certified-compilers), by Andrew W. Appel et al.
+- [Teaching Coq and teaching with Coq](CoqInTheClassroom)
 
 Coq development
 ===============
 
--   [The Contributing Guide](https://github.com/coq/coq/blob/master/CONTRIBUTING.md#contributing-to-coq)
--   [Coq Working Groups](Coq-Working-Groups)
--   [The next Coq Working Group](Next-Coq-Working-Group)
--   [Ideas for the Google Summer of Code 2016](GoogleSummerOfCode)
--   [Wishes for Coq](Wishes) (and a specific page of [wishes for unification](UnificationProblems))
--   [Wishes for Graphical User Interfaces](GUIWishes) (and a specific page for [CoqIDE wishes](CoqIDEWishes))
--   [A development tutorial](DevelopmentTutorial)
--   [Development frequently asked questions](Development-questions)
--   [List of maintainers](https://github.com/coq/coq/blob/master/.github/CODEOWNERS)
--   [Archive of discussions](DevelopmentArchive)
--   [Setting up your development environment](DevelSetup)
+- [The Contributing Guide](https://github.com/coq/coq/blob/master/CONTRIBUTING.md#contributing-to-coq)
+- [Coq Working Groups](Coq-Working-Groups)
+- [The next Coq Working Group](Next-Coq-Working-Group)
+- [Ideas for the Google Summer of Code 2016](GoogleSummerOfCode)
+- [Wishes for Coq](Wishes) (and a specific page of [wishes for unification](UnificationProblems))
+- [Wishes for Graphical User Interfaces](GUIWishes) (and a specific page for [CoqIDE wishes](CoqIDEWishes))
+- [A development tutorial](DevelopmentTutorial)
+- [Development frequently asked questions](Development-questions)
+- [List of maintainers](https://github.com/coq/coq/blob/master/.github/CODEOWNERS)
+- [Archive of discussions](DevelopmentArchive)
+- [Setting up your development environment](DevelSetup)
 
 Coq community
 =============
 
 Coq implementor Workshops
 
--   [2018 Coq Implementor Workshop](Coq-Implementors-Workshop-2018)
--   [Older Implementor Workshops](CoqImplementorsWorkshop)
+- [2018 Coq Implementor Workshop](Coq-Implementors-Workshop-2018)
+- [Older Implementor Workshops](CoqImplementorsWorkshop)
 
 Pointers to existing projects involving Coq.
 
--   [Formal programming language research in Coq](List%20of%20Coq%20PL%20Projects)
--   [Formal mathematics in Coq](List%20of%20Coq%20Math%20Projects)
--   [Published works](Published-Works)
+- [Formal programming language research in Coq](List%20of%20Coq%20PL%20Projects)
+- [Formal mathematics in Coq](List%20of%20Coq%20Math%20Projects)
+- [Published works](Published-Works)
 
 Coq libraries
 =============
 
 A non-exhaustive list of Coq libraries that are being used by other people than the developers.
 
--   [Mathematical Components](http://math-comp.github.io/math-comp/): formalization of mathematical theories, focusing in particular on group theory.
--   [Flocq](http://flocq.gforge.inria.fr): formalization of floating-point computations.
--   [TLC](http://www.chargueraud.org/softs/tlc/): a non-constructive alternative to Coq's standard library.
--   [ExtLib](https://github.com/coq-ext-lib/coq-ext-lib): a collection of theories and plugins that may be useful in other Coq developments.
--   [CoLoR](http://color.inria.fr): a library on rewriting theory, lambda-calculus and termination, with sub-libraries on common data structures extending the Coq standard library (especially on vectors)
--   [Coq-std++](https://gitlab.mpi-sws.org/iris/stdpp): an extended "Standard Library" for Coq
+- [Mathematical Components](http://math-comp.github.io/math-comp/): formalization of mathematical theories, focusing in particular on group theory.
+- [Flocq](http://flocq.gforge.inria.fr): formalization of floating-point computations.
+- [TLC](http://www.chargueraud.org/softs/tlc/): a non-constructive alternative to Coq's standard library.
+- [ExtLib](https://github.com/coq-ext-lib/coq-ext-lib): a collection of theories and plugins that may be useful in other Coq developments.
+- [CoLoR](http://color.inria.fr): a library on rewriting theory, lambda-calculus and termination, with sub-libraries on common data structures extending the Coq standard library (especially on vectors)
+- [Coq-std++](https://gitlab.mpi-sws.org/iris/stdpp): an extended "Standard Library" for Coq
 
 (to be completed)
 
 Coq plugins and tools
 =====================
 
--   [Plugins and tools for Coq](Tools)
+- [Plugins and tools for Coq](Tools)
 
 (section to be updated)
 
 Coq's logic
 ===========
 
--   [Axioms that you might consider adding to Coq](CoqAndAxioms)
--   [Papers about Coq's theoretical foundations](TheoryBehindCoq)
+- [Axioms that you might consider adding to Coq](CoqAndAxioms)
+- [Papers about Coq's theoretical foundations](TheoryBehindCoq)
 
 Coq Wiki
 ========
 
--   [Some help on this Wiki](HelpOnGithubWiki).
--   [More content](OtherContents)
--   [List of recent changes](https://github.com/coq/coq/wiki/_history) (compare two revisions by selecting them then clicking on "Compare Revisions")
+- [Some help on this Wiki](HelpOnGithubWiki).
+- [More content](OtherContents)
+- [List of recent changes](https://github.com/coq/coq/wiki/_history) (compare two revisions by selecting them then clicking on "Compare Revisions")
