@@ -41,7 +41,7 @@ Coq Session
 -----------
 
 ```coq
-Goal well_founded gt->False.
+Goal well_founded gt -> False.
 intros H.
 set (F := fun (x : nat)
               (f : forall y : nat, y > x -> nat) =>
