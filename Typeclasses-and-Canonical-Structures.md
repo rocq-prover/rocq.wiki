@@ -18,12 +18,12 @@ There is varied opinion about when to use Typeclasses versus when to use Canonic
 
 - [Hints in Unification](https://www.cs.unibo.it/~sacerdot/PAPERS/tphol09.pdf) argues for a generalization of both mechanisms.
 
-The `mathcomp` (Mathematical Components) library uses Canonical Structures, as described in the [`mathcomp` book](https://math-comp.github.io/mcb/book.pdf).
+The `mathcomp` (Mathematical Components) library uses Canonical Structures, as described in [the `mathcomp` book](https://math-comp.github.io/mcb/book.pdf).
 
 The general opinion seems to be that:
 
 - Coq typeclasses allow multiple instances, unlike Haskell Typeclasses.
-- The typeclass resolution mechanism uses more powerful unification rules and can be heavily controlled (`Hint Mode`, `Typeclasses Opaque`), but is also harder to predict. 
+- The typeclass resolution mechanism uses more powerful unification rules and can be heavily controlled (`Hint Mode`, `Typeclasses Opaque`), but is also harder to predict.
 - Debugging typeclasses is harder due to their greater power (in particular, `Hint Extern`). On the other hand, there is `Set Typeclasses Debug` (and `Set Typeclasses Debug Verbosity 2`); no similar mechanism exists for canonical structures.
 - Typeclass resolution can be slow in large developments, and typeclasses can lead to *huge* terms because of redundancy in class indices.
 - Canonical structures are simple and their unification rule is easy to reason about. However, the way they are triggered by projections can be hard to understand, whereas typeclasses can be explained as "just" an inference mechanism that fills holes.
