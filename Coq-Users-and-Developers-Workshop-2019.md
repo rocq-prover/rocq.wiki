@@ -50,6 +50,7 @@ Please include your e-mail address (in a human readable form).
 - Lasse Blaauwbroek (lasse at blaauwbroek dot eu)
 - Simon Boulier (simon.boulier@inria.fr)
 - Talia Ringer (tringer@cs.washington.edu)
+- Matthieu Sozeau (matthieu.sozeau at inria.fr)
 
 Organizers
 ----------
@@ -71,5 +72,7 @@ Proposed Projects and Ideas
 - @sorinica: I would like to know the technical details that allow to integrate cyclic induction reasoning in Coq.
 
 - @ppedrot: I am willing to work on https://github.com/coq/ceps/pull/40
+
+- @mattam82: I'd like to reorganize the reference manual. 
 
 <!--- EOF --->
