@@ -1,4 +1,4 @@
-This page is for collecting unification problems which Coq (or [UniCoq](https://github.com/unicoq/unicoq)) are not able to solve (yet, i.e. July 2016).
+This page is for collecting unification problems which Coq (or [UniCoq](https://github.com/unicoq/unicoq)) are not able to solve (yet).
 
 Missing backtracking
 ====================
@@ -20,6 +20,8 @@ Missing backtracking/postponing on failing too complex problem
 --------------------------------------------------------------
 
 [Bug \#1214](../issues/1214) shows a failure in unifying `(if ?b then true else false) = ?b) ≡ (true = true)`. Contrastingly, `?b = if ?b then true else false)) ≡ (true = true)` works.
+
+[Bug \#8357](../issues/#8357) also shows a missing ability to backtrack/postpone in heuristically reducing `cst args1` ≡ `cst args2` into `args1` ≡ `args2` when `cst` is unfoldable (e.g. a projection). See this [comment](https://github.com/coq/coq/pull/8357#issuecomment-435657705).
 
 Backtracking points lost when using unification incrementally
 -------------------------------------------------------------
@@ -164,4 +166,4 @@ Check fun x (a : S x = 0) (b : S (S x) = 0) => rew a in b.
 See also
 ========
 
-[A raw list of bugs mentioning unification](https://coq.inria.fr/bugs/buglist.cgi?quicksearch=unification&list_id=150125).
+[A raw list of bugs mentioning unification](https://github.com/coq/coq/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+unification).
