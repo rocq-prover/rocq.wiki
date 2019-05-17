@@ -51,6 +51,7 @@ Please include your e-mail address (in a human readable form).
 - Simon Boulier (simon.boulier@inria.fr)
 - Talia Ringer (tringer@cs.washington.edu)
 - Matthieu Sozeau (matthieu.sozeau at inria.fr) (staying at "Le Pré Catalan" in Antibes/Juan-les-Pins)
+- Yannick Forster (forster@ps.uni-saarland.de)
 
 Organizers
 ----------
