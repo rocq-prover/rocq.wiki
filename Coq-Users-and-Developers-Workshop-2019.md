@@ -49,7 +49,7 @@ Please include your e-mail address (in a human readable form).
 - Sorin Stratulat (sorin.stratulat@univ-lorraine.fr)
 - Lasse Blaauwbroek (lasse at blaauwbroek dot eu)
 - Simon Boulier (simon.boulier@inria.fr)
-- Talia Ringer (tringer@cs.washington.edu)
+- Talia Ringer (tringer@cs.washington.edu) (staying at "Le Pré Catalan" in Antibes/Juan-les-Pins)
 - Matthieu Sozeau (matthieu.sozeau at inria.fr) (staying at "Le Pré Catalan" in Antibes/Juan-les-Pins)
 - Yannick Forster (forster@ps.uni-saarland.de)
 
