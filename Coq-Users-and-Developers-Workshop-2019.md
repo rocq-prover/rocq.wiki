@@ -76,4 +76,10 @@ Proposed Projects and Ideas
 
 - @mattam82: I'd like to reorganize the reference manual. 
 
+- @tlringer: I would like to work with @ejgallego and @gares to make the changes necessary to get the [hooks](https://github.com/coq/coq/pull/8768) that allow plugins to intercept the REPL merged into master. This will enable the deployment of an already developed plugin to collect data on the changes proof engineers make in development, which will help with the development of future tooling for Coq.
+
+- @tlringer: I am also interested in proof optimization. I have some work in progress on this, and would love to complete it and run it on the standard library to find more efficient proofs. I would also love to talk to anyone who is interested in proof optimization.
+
+- @tlringer: I have a lot of completed work on automatically searching for and proving certain kinds of equivalences between types. If any of this is interesting, I am willing to contribute it back to Coq instead of keeping it in a plugin only, and I think that would be fun. I would also enjoy extending it to discover and prove new equivalences and relations between types that I do not currently support.
+
 <!--- EOF --->
