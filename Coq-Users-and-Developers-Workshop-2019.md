@@ -52,7 +52,7 @@ Please include your e-mail address (in a human readable form).
 - Talia Ringer (tringer@cs.washington.edu) (staying at "Le Pré Catalan" in Antibes/Juan-les-Pins)
 - Matthieu Sozeau (matthieu.sozeau at inria.fr) (staying at "Le Pré Catalan" in Antibes/Juan-les-Pins)
 - Yannick Forster (forster@ps.uni-saarland.de)
-- Cyril Cohen (cyril.cohen@inria.fr)
+- Cyril Cohen (cyril.cohen at inria.fr)
 
 Organizers
 ----------
