@@ -53,6 +53,7 @@ Please include your e-mail address (in a human readable form).
 - Matthieu Sozeau (matthieu.sozeau at inria.fr) (staying at "Le Pré Catalan" in Antibes/Juan-les-Pins)
 - Yannick Forster (forster@ps.uni-saarland.de)
 - Cyril Cohen (cyril.cohen at inria.fr)
+- Hugo Herbelin (Hugo.Herbelin at inria.fr)
 
 Organizers
 ----------
