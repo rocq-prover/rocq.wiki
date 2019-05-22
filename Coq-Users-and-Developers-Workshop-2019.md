@@ -54,6 +54,7 @@ Please include your e-mail address (in a human readable form).
 - Yannick Forster (forster@ps.uni-saarland.de)
 - Cyril Cohen (cyril.cohen at inria.fr)
 - Hugo Herbelin (Hugo.Herbelin at inria.fr)
+- Karl Palmskog (palmskog at utexas.edu)
 
 Organizers
 ----------
