@@ -63,10 +63,10 @@ Coq development
 Coq community
 =============
 
-Coq implementor Workshops
+Coq Users and Developers Workshops
 
-- [2018 Coq Implementor Workshop](Coq-Implementors-Workshop-2018)
-- [Older Implementor Workshops](CoqImplementorsWorkshop)
+- [2019 Coq Users and Developers Workshop](Coq-Users-and-Developers-Workshop-2019)
+- [Older Implementors Workshops](CoqImplementorsWorkshop)
 
 Pointers to existing projects involving Coq.
 
