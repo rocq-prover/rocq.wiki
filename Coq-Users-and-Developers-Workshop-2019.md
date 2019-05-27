@@ -55,6 +55,7 @@ Please include your e-mail address (in a human readable form).
 - Cyril Cohen (cyril.cohen at inria.fr)
 - Hugo Herbelin (Hugo.Herbelin at inria.fr)
 - Karl Palmskog (palmskog at utexas.edu)
+- Yves Bertot (Yves.Bertot at inria.fr)
 
 Organizers
 ----------
