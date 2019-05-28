@@ -36,9 +36,9 @@ Please include your e-mail address (in a human readable form).
 
 - Ahmed Alharbi (akaalharbi@protonmail.com)
 - Yves Bertot (Yves.Bertot at inria.fr)
+- Frédéric Besson (fbesson@inria.fr)
 - Lasse Blaauwbroek (lasse at blaauwbroek dot eu)
 - Simon Boulier (simon.boulier@inria.fr)
-- Frédéric Besson (fbesson@inria.fr)
 - Cyril Cohen (cyril.cohen at inria.fr)
 - Frédéric Dabrowski (frederic.dabrowski at univ-orleans.fr)
 - Maxime Dénès (maxime.denes at inria.fr)
