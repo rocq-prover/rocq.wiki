@@ -14,8 +14,8 @@ Sponsors
 --------
 This workshop is sponsored by Inria.
 
-Program (TBA)
--------------
+Program
+-------
 
 The schedule will run from Monday afternoon (1pm) to Friday after lunch (~ 2pm).
 We will have lunch at the Inria cafeteria.
