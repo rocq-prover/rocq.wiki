@@ -111,6 +111,7 @@ Proposed Projects and Ideas
   - Catching and modifying the execution of tactics
   - I would like to know how to register new datatypes that can be used for tactic arguments (this is already possible, I just don't know how).
   - Is is possible for a plugin to not need to be loaded?
+  - Hook into the Require command
 
 - @LasseBlaauwbroek: If people are interested I can give a demonstration of my Machine Learning system that tries to learn from user-written tactics
     
