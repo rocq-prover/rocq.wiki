@@ -95,4 +95,12 @@ Proposed Projects and Ideas
 
 - @Zimmi48: will be happy to talk to people and give a hand on various projects (@fabj on CI, @mattam82 on the manual, @gares on Nix, @palmskog on automation for coq-community).
 
+- @SimonBouier: rebase #9004 to have commands and attributes to have type-in-type, unsafe (co)fixpoints and non positive (co)inductives
+
+- @SimonBoulier: print implicit argumentss in curly braces {}
+
+- @SimonBoulier: I can do a small talk about formalization of universes in MetaCoq
+
+- @SimonBoulier: look at extraction of native integers / string (with use in MetaCoq in mind)
+
 <!--- EOF --->
