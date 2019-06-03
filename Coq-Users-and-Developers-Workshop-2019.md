@@ -124,6 +124,6 @@ Wednesday afternoon. Matthieu is in charge.
 Dinner Monday
 -------------
 
-Meet at Place Général de Gaulle in Antibes at 20:30. Bus 100 from Sophia.
+Meet at Place Général de Gaulle in Antibes at 20:30. Bus 1 & 100 from Sophia.
 
 <!--- EOF --->
