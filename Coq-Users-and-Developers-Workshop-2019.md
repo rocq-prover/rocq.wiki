@@ -104,17 +104,12 @@ Proposed Projects and Ideas
 - @SimonBoulier: look at extraction of native integers / string (with use in MetaCoq in mind)
 
 - @LasseBlaauwroek: I would like to see about adding a number of plugin extension points into coq:
--- Letting plugins receive command line options
-
--- Hooking into the end of a batch compilation
-
--- Integrating with the internal version control system of coq
-
--- Hooking into the start end end of proof modes
-
--- Catching and modifying the execution of tactics
-
--- I would like to know how to register new datatypes that can be used for tactic arguments (this is already possible, I just don't know how).
+* Letting plugins receive command line options
+* Hooking into the end of a batch compilation
+* Integrating with the internal version control system of coq
+* Hooking into the start end end of proof modes
+* Catching and modifying the execution of tactics
+* I would like to know how to register new datatypes that can be used for tactic arguments (this is already possible, I just don't know how).
 
 - @LasseBlaauwbroek: If people are interested I can give a demonstration of my Machine Learning system that tries to learn from user-written tactics
     
