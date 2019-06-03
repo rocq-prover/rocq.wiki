@@ -71,37 +71,17 @@ Proposed Projects and Ideas
 - @ejgallego: I'd like to a recreation of my current dev setup from scratch, and record it so it can be watched in Youtube. This setup includes a fully composed build, mu-repo, and some other goodies.
 - @ejgallego: I'd like to see a demo of Octobox and other ideas / tools people use in managing their Github/Gitlab workflows. @Zimmi48: I'd be happy to do such a demo.
 
-- @jfehrle: I'd like to investigate/discuss: 1) what it would take to get Coq to accurately report the series of tactics applied by `auto` or Ltac and 2) given a proof term, how difficult it would be to produce a list of tactics that generates the proof term.  I think these could be useful both to beginners and experienced users and would make Coq tactics somewhat less of a black box.
+- @jfehrle: I'd like to investigate/discuss: 1) what it would take to get Coq to accurately report the series of tactics applied by `auto` or Ltac and 2) given a proof term, how difficult it would be to produce a list of tactics that generates the proof term.  I think these could be useful both to beginners and experienced users and would make Coq tactics somewhat less of a black box. (Hugo, Théo)
 
-- @fajb: I'd like to discuss what could be done to help debugging a failure of the CI. Currently, I find it very painful and time consuming. In my dreams, the CI would generate a minimal repro case which I could run on my local machine. Another dream would be to get the exact instant where the failing proof and a succeeding proof diverge. 
+- @fajb: Zify (Maxime)
 
-- @sorinica: I would like to know the technical details that allow to integrate cyclic induction reasoning in Coq.
+- @sorinica: I would like to know the technical details that allow to integrate cyclic induction reasoning in Coq (Pierre-Marie, Matthieu)
 
-- @ppedrot: I am willing to work on https://github.com/coq/ceps/pull/40
+- @ppedrot: I am willing to work on https://github.com/coq/ceps/pull/40 (Enrico)
 
-- @mattam82: I'd like to reorganize the reference manual. 
+- @mattam82: I'd like to reorganize the reference manual. (Théo, Jim)
 
-- @tlringer: I have a lot of Coq plugins that are not on the latest Coq version and are not in the CI. I would love to spend a day or two actually doing the work to get them all into the CI.
-
-- @tlringer: Can we please talk about good evar hygiene, even if briefly? I lack the basic understanding of that part of the API, and as a result I often end up ignoring universe inconsistency errors. I would like to figure out the best way to manage evar maps as I thread them throughout my code. I likewise don't understand the econstr interface and how to use it effectively; I just convert everything to constr.
-
-- @tlringer: I am also interested in proof optimization. I have some work in progress on this, and would love to complete it and run it on the standard library to find more efficient proofs. I would also love to talk to anyone who is interested in proof optimization.
-
-- @tlringer: I am also interested in developing versions of rewrite and simpl that are more powerful and offer more control. I have a lot of rewriting and refolding machinery in my plugins that can help with this. I can also work on consolidating some of the existing rewrite tactics so that there is less confusion.
-
-- @tlringer: I have a lot of completed work on automatically searching for and proving certain kinds of equivalences between types. If any of this is interesting, I am willing to contribute it back to Coq instead of keeping it in a plugin only, and I think that would be fun. I would also enjoy extending it to discover and prove new equivalences and relations between types that I do not currently support.
-
-- @gares: problems with OPAM, user experience with nix (with @CyrilCohen). Wondering about having the opam-coq-archive automatically translated to nix, published and have instructions on using nix.
-
-- @Zimmi48: will be happy to talk to people and give a hand on various projects (@fabj on CI, @mattam82 on the manual, @gares on Nix, @palmskog on automation for coq-community).
-
-- @SimonBouier: rebase #9004 to have commands and attributes to have type-in-type, unsafe (co)fixpoints and non positive (co)inductives
-
-- @SimonBoulier: print implicit arguments in curly braces {}
-
-- @SimonBoulier: I can do a small talk about formalization of universes in MetaCoq
-
-- @SimonBoulier: look at extraction of native integers / string (with use in MetaCoq in mind)
+- @tlringer: I have a lot of Coq plugins that are not on the latest Coq version and are not in the CI. I would love to spend a day or two actually doing the work to get them all into the CI. (Enrico)
 
 - @LasseBlaauwroek: I would like to see about adding a number of plugin extension points into coq:
   - Letting plugins receive command line options
@@ -113,6 +93,24 @@ Proposed Projects and Ideas
   - Is is possible for a plugin to not need to be loaded?
   - Hook into the Require command
 
-- @LasseBlaauwbroek: If people are interested I can give a demonstration of my Machine Learning system that tries to learn from user-written tactics
+- @tlringer: Can we please talk about good evar hygiene, even if briefly? I lack the basic understanding of that part of the API, and as a result I often end up ignoring universe inconsistency errors. I would like to figure out the best way to manage evar maps as I thread them throughout my code. I likewise don't understand the econstr interface and how to use it effectively; I just convert everything to constr (Yves)
+
+- @tlringer: I am also interested in proof optimization. I have some work in progress on this, and would love to complete it and run it on the standard library to find more efficient proofs. I would also love to talk to anyone who is interested in proof optimization (to be presented)
+
+- @tlringer: I am also interested in developing versions of rewrite and simpl that are more powerful and offer more control. I have a lot of rewriting and refolding machinery in my plugins that can help with this. I can also work on consolidating some of the existing rewrite tactics so that there is less confusion (Hugo, Matthieu, Enrico)
+
+- @tlringer: I have a lot of completed work on automatically searching for and proving certain kinds of equivalences between types. If any of this is interesting, I am willing to contribute it back to Coq instead of keeping it in a plugin only, and I think that would be fun. I would also enjoy extending it to discover and prove new equivalences and relations between types that I do not currently support (Cyril, to be presented)
+
+- @gares: problems with OPAM, user experience with nix (with @CyrilCohen). Wondering about having the opam-coq-archive automatically translated to nix, published and have instructions on using nix (Karl, Cyril, Théo, Maxime)
+
+- @SimonBoulier: rebase #9004 to have commands and attributes to have type-in-type, unsafe (co)fixpoints and non positive (co)inductives (Maxime, Gaëtan)
+
+- @SimonBoulier: print implicit arguments in curly braces {} (Hugo)
+
+- @SimonBoulier: I can do a small talk about formalization of universes in MetaCoq (to be presented)
+
+- @SimonBoulier: look at extraction of native integers / string (with use in MetaCoq in mind) (Maxime)
+
+- @LasseBlaauwbroek: If people are interested I can give a demonstration of my Machine Learning system that tries to learn from user-written tactics (to be presented)
     
 <!--- EOF --->
