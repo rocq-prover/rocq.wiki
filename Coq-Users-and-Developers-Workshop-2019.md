@@ -97,7 +97,7 @@ Proposed Projects and Ideas
 
 - @SimonBouier: rebase #9004 to have commands and attributes to have type-in-type, unsafe (co)fixpoints and non positive (co)inductives
 
-- @SimonBoulier: print implicit argumentss in curly braces {}
+- @SimonBoulier: print implicit arguments in curly braces {}
 
 - @SimonBoulier: I can do a small talk about formalization of universes in MetaCoq
 
