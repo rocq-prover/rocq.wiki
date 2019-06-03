@@ -116,4 +116,9 @@ Talks
 
 - @LasseBlaauwbroek: If people are interested I can give a demonstration of my Machine Learning system that tries to learn from user-written tactics (Thursday, 2pm)
 
+Social Event
+------------
+
+Wednesday afternoon. Matthieu is in charge.
+
 <!--- EOF --->
