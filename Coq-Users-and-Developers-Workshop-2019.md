@@ -119,7 +119,11 @@ Talks
 Social Event
 ------------
 
-Wednesday afternoon. Matthieu is in charge.
+Wednesday afternoon, we’re gonna leave around 3pm to go to plage de la Garoupe in Antibes, from where we can start a tour of the peninsula:
+
+https://randoxygene.departement06.fr/littoral/tour-du-cap-d-antibes-9360.html
+
+We can take bus Line 1 followed by 2 to get there from Inria in about 45min-1 hour. This easy walk takes about 2 hours, with many potential stops to get refreshed in the sea, so bring swimming suits, water and sunscreen!
 
 Dinner Monday
 -------------
