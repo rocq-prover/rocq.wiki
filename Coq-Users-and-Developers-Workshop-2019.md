@@ -142,7 +142,7 @@ Debriefing
 - Theo: chat + plan on improving refman
 - Gaetan: helped people, improve internal API
 - Simon: give talk about metacoq, type-in-type and unsafe fixpoint, printing implicit arguments surrounded by `{}`
-- Maxime:  progress on two bugs (universes + evars), with Enrico and Maxime about parsing `&ident`
+- Maxime:  progress on two bugs (universes + evars), with Enrico and Maxime about parsing `&ident` for Ltac2
 - Kazuhiko: improve warnings about ambiguous coercion path
 - Karl: chat about OPAM repo, Nix, coq package index website, metacoq build stuff, mathcomp ecosystem, package coqhammer, extraction of data out of vio files with Enrico
 - Lasse: give talk about ltacrecord, ported ltacrecord to master, talk to people in order to remove most of modifications to Coq, and to improve the code
