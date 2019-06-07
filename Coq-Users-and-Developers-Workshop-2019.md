@@ -130,4 +130,26 @@ Dinner Monday
 
 Meet at Place Général de Gaulle in Antibes at 20:30. Bus 1 & 100 from Sophia.
 
+Debriefing
+----------
+- Matthieu: fix to univ not finalized, metacoq + extraction
+- Yannick: proving substitution for extraction (metacoq), port metacoq to 8.9
+- Cyril: OPAM -> Nix is possible, use mathcomp for metacoq proofs (extraction of ssrbool is broken)
+- Frederick: PR for coqpp empty rules, ongoing PR for `apply t in H1, H2`
+- Sorin: learnt stuff for circular induction, possible paths for implementing it
+- Yves: chat, experiments/bedugging with the windows installer
+- Claude: 2 PR on CoqIDE
+- Theo: chat + plan on improving refman
+- Gaetan: helped people, improve internal API
+- Simon: give talk about metacoq, type-in-type and unsafe fixpoint, printing implicit arguments surrounded by `{}`
+- Maxime:  progress on two bugs (universes + evars), with Enrico and Maxime about parsing `&ident`
+- Kazuhiko: improve warnings about ambiguous coercion path
+- Karl: chat about OPAM repo, Nix, coq package index website, metacoq build stuff, mathcomp ecosystem, package coqhammer, extraction of data out of vio files with Enrico
+- Lasse: give talk about ltacrecord, ported ltacrecord to master, talk to people in order to remove most of modifications to Coq, and to improve the code
+- Enrico: random help, Elpi 1.3
+- Talia: give talk about pumpkin patch and devoid, PRs to improve plugin tutorial, learnt about state/sigma, chat with people about future projects
+- Pierre-Marie: talk, fixes at random, social engineering
+- Michael: chat with people, teaching Coq in the industrial context, CoqIDE on windows fixes
+- Jim: chat with people to get better `Info auto` also for ltac code in general, plan to encourage the move to `typeclasses_eauto` and have good `Info` for that one, plan to improve the doc, some work on mlg->refman
+
 <!--- EOF --->
