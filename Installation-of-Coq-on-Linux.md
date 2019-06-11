@@ -26,6 +26,65 @@ You may want to change the default [key bindings for CoqIDE](Configuration%20of%
 
 To install Proof-General, refer to the [official Proof-General website](https://proofgeneral.github.io/#quick-installation-instructions).
 
+## Installation from OPAM
+
+This section gives instructions on how to install Coq using
+OPAM. If you haven't done it already, start by initializing
+OPAM using:
+
+```
+opam init
+eval $(opam env)
+```
+
+You can then install Coq using the default OCaml compiler,
+or an optimized version (flambda).
+
+### Using the default OCaml compiler
+
+Create a new switch for the OCaml compiler:
+
+```
+opam switch create ocaml-system.4.07.1
+eval $(opam env)
+```
+
+Install Coq:
+
+```
+opam install coq
+```
+
+### Using the OCaml compiler with flambda optimizations
+
+Create a new switch for the OCaml compiler:
+
+```
+opam switch create 4.07.1+flambda
+eval $(opam env)
+```
+
+Then, add the correct options to compile Coq using flambda optimizations.
+
+```
+opam pin edit coq
+```
+
+After answering a question about pinning, this starts a text
+editor. In the `build` section, add the following line:
+
+```
+"-flambda-opts" "-O3 -unbox-closures"
+```
+
+Save and close the file. You might get errors and warnings
+that you can ignore. The installation process of Coq then
+starts. If it doesn't, you can start it manually by writing:
+
+```
+opam install coq
+```
+
 ## Installation from sources
 
 This is documented in [`INSTALL`](https://github.com/coq/coq/blob/master/INSTALL).
