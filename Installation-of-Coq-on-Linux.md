@@ -45,7 +45,7 @@ or an optimized version (flambda).
 Create a new switch for the OCaml compiler:
 
 ```
-opam switch create ocaml-system.4.07.1
+opam switch create 4.07.1
 eval $(opam env)
 ```
 
