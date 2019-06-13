@@ -37,6 +37,20 @@ opam init
 eval $(opam env)
 ```
 
+Add this Coq repository for releases:
+
+```
+opam repo add coq-released https://coq.inria.fr/opam/released
+```
+
+Or this one for the development version:
+
+```
+opam repo add coq-extra-dev https://coq.inria.fr/opam/extra-dev
+```
+
+
+
 You can then install Coq using the default OCaml compiler,
 or an optimized version (flambda).
 
