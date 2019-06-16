@@ -203,6 +203,7 @@ refine (match H in (list_eqv a1l1' a2l2') return
   trivial.
   split; assumption.
 Qed.
+
 End list_eqv.
 ```
 
@@ -233,8 +234,10 @@ This might seem like a mere curiosity, given that the current inversion tactic c
 Inductive vector (X:Type) : nat -> Type :=
 | vector_nil: vector X 0
 | vector_cons: X -> forall n:nat, vector X n -> vector X (S n).
+
 Implicit Arguments vector_nil [[X]].
 Implicit Arguments vector_cons [[X] [n]].
+
 Definition vector_hd {X:Type} {n:nat} (v:vector X (S n)) : X :=
 match v in (vector _ Sn) return
   (match Sn with
@@ -244,6 +247,7 @@ match v in (vector _ Sn) return
 | vector_nil => tt
 | vector_cons h _ _ => h
 end.
+
 Definition vector_tl {X:Type} {n:nat} (v:vector X (S n)) : vector X n :=
 match v in (vector _ Sn) return
   (match Sn with
@@ -259,6 +263,7 @@ And for a "dependent inversion" type of statement, you may need to use the "conv
 
 ```coq
 Require Import Program.  (* for the { (_, _) : _ * _ | _ } notation *)
+
 Definition vector_decomp {X:Type} {n:nat} (v:vector X (S n)) :
   { (h, t) : X * vector X n | vector_cons h t = v } :=
 match v as v' in (vector _ Sn) return
@@ -276,10 +281,11 @@ These definitions work beautifully with Coq-level computations. There's just one
 
 ```coq
 Extraction vector_hd.
+
 (** val vector_hd : nat -> 'a1 vector -> 'a1 **)
 let vector_hd n = function
-| Vector_nil -> Obj.magic Tt
-| Vector_cons (h, n0, v0) -> h
+  | Vector_nil -> Obj.magic Tt
+  | Vector_cons (h, n0, v0) -> h
 ```
 
 To fix the extraction, you can provide a context Prop which reduces to False in the unreachable case, so that it can "signal an exception" instead of returning a garbage value.
@@ -294,6 +300,7 @@ match v in (vector _ Sn) return
 | vector_nil => False_rect X
 | vector_cons h _ _ => fun _:True => h
 end I.
+
 Definition vector_tl' {X:Type} {n:nat} (v:vector X (S n)) : vector X n :=
 match v in (vector _ Sn) return
   (match Sn return Prop with
@@ -307,6 +314,7 @@ match v in (vector _ Sn) return
 | vector_nil => False_rect Empty_set
 | vector_cons _ _ t => fun _:True => t
 end I.
+
 Definition vector_decomp' {X:Type} {n:nat} (v:vector X (S n)) :
   { (h, t) : X * vector X n | vector_cons h t = v } :=
 match v as v' in (vector _ Sn) return
@@ -330,8 +338,8 @@ With these changes, reduction still works well within Coq; and now the extractio
 Extraction vector_hd'.
 (** val vector_hd' : nat -> 'a1 vector -> 'a1 **)
 let vector_hd' n = function
-| Vector_nil -> assert false (* absurd case *)
-| Vector_cons (h, n0, v0) -> h
+  | Vector_nil -> assert false (* absurd case *)
+  | Vector_cons (h, n0, v0) -> h
 ```
 
 As a closing note, there are a couple situations I can think of where an intermediate equality hypothesis could still be useful: one is when there's an application of a function (which is not a constructor) within the inverted hypothesis. (Example: im f (g x'), where im f : Y -&gt; Prop is the image subset of the codomain of f.) Another is when a single atomic argument to constructors shows up multiple times in the inverted hypothesis. (Example: list\_eqv (cons a l1) (cons a l2).)
