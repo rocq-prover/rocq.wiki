@@ -62,6 +62,7 @@ Inductive even : nat -> Prop :=
 | evenS : forall n:nat, odd n -> even (S n)
 with odd : nat -> Prop :=
 | oddS : forall n:nat, even n -> odd (S n).
+
 Definition evenS_inv : forall n:nat, even (S n) -> odd n :=
 fun n Heven => match Heven in (even Sn) return
   (match Sn return Prop with
@@ -71,6 +72,7 @@ fun n Heven => match Heven in (even Sn) return
 | evenO => I
 | evenS n' Hodd => Hodd
 end.
+
 Definition oddS_inv : forall n:nat, odd (S n) -> even n :=
 fun n Hodd => match Hodd in (odd Sn) return
   (match Sn return Prop with
@@ -79,6 +81,7 @@ fun n Hodd => match Hodd in (odd Sn) return
    end) with
 | oddS n' Heven => Heven
 end.
+
 Definition nodd0 : ~ odd 0 :=
 fun Hodd => match Hodd in (odd n) return
   (match n return Prop with
@@ -112,13 +115,17 @@ If some of the current hypotheses are dependent on the arguments of embedded con
 
 ```coq
 Section list_eqv.
+
 Require Import Morphisms.
 Require Import RelationClasses.
+
 Variable A:Type.
 Variable A_eqv: A -> A -> Prop.
+
 Inductive list_eqv : list A -> list A -> Prop :=
 | nil_proper: Proper list_eqv nil
 | cons_proper: Proper (A_eqv ==> list_eqv ==> list_eqv) (@cons A).
+
 Context `{!Equivalence A_eqv}.
 ```
 
@@ -130,6 +137,7 @@ Proof.
 intro l; induction l; constructor; trivial.
 reflexivity.
 Qed.
+
 Global Instance list_eqv_sym : Symmetric list_eqv.
 Proof.
 intros l1 l2 Hlisteqv; induction Hlisteqv; constructor; trivial.
