@@ -34,7 +34,7 @@ Registration to this event is free but *mandatory* for organization purposes. To
 
 Please include your e-mail address (in a human readable form).
 
-- Ahmed Alharbi (akaalharbi@protonmail.com)
+- Ahmed Alharbi (аkааlhаrьi ат рrоtоnmail)
 - Yves Bertot (Yves.Bertot at inria.fr)
 - Frédéric Besson (fbesson@inria.fr)
 - Lasse Blaauwbroek (lasse at blaauwbroek dot eu)
