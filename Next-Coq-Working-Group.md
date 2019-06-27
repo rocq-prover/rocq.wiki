@@ -5,7 +5,9 @@ The next Coq Working Group will (tentatively) happen in the early fall 2019.
 
 Some preliminary topics:
 
-- development process: ownership, PR processing, topic branches
+- development process: ownership, PR processing, topic branches`
+  + in particular how to improve merge speed? the assignee system is quite blocking in context of long-term efforts / refactoring
+  + some other large projects refuse to open the dev process due to these kind of issues
 - Coq OPAM vs OCaml's OPAM
 - UI WG updates
 - coq and OCaml multi-core
