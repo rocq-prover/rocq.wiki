@@ -1,8 +1,14 @@
 Organization
 ------------
 
-The next Coq Working Group will (tentatively) happen on February 6/7th 2019.
+The next Coq Working Group will (tentatively) happen in the early fall 2019.
 
-See the [[WG Page|CoqWG 2019 02 06]] for more information and schedule.
+Some preliminary topics:
+
+- development process: ownership, PR processing, topic branches
+- Coq OPAM vs OCaml's OPAM
+- UI WG updates
+
+See the [[WG Page|Coq-Working-Groups]] for information on all Coq Working Groups
 
 <!-- END -->
