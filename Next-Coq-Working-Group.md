@@ -10,7 +10,10 @@ Some preliminary topics:
   + some other large projects refuse to open the dev process due to these kind of issues
 - Coq OPAM vs OCaml's OPAM
 - UI WG updates
-- coq and OCaml multi-core
+- features with implementation problems:
+  + `Let`
+  + `abstract`
+- Coq and OCaml multi-core
 
 See the [[WG Page|Coq-Working-Groups]] for information on all Coq Working Groups
 
