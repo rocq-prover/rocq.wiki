@@ -1,4 +1,5 @@
 This page is for collecting wishes and features requests for coqdoc.
+Coqdoc output can be improved by [coqdocJS](https://github.com/tebbi/coqdocjs)
 
 Use cases for Coqdoc
 ====================
