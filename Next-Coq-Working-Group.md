@@ -14,6 +14,8 @@ Some preliminary topics:
   + `Let`
   + `abstract`
 - Coq and OCaml multi-core
+- what commit of upstream to test in the CI https://github.com/coq/coq/issues/6724
+- proof handling refactoring (part 2)
 
 See the [[WG Page|Coq-Working-Groups]] for information on all Coq Working Groups
 
