@@ -20,8 +20,10 @@ available, set `GDK_USE_XFT` to `0`.
 Thanks to the notation features in Coq, you just need to insert these lines in your Coq buffer:
 
 ```coq
-Notation "∀ x : t, P" := (forall x:t, P) (at level 200, x ident).
-Notation "∃ x : t, P" := (exists x:t, P) (at level 200, x ident).
+Notation "∀ x .. y , p" := (forall x, .. (forall y, p) ..)
+ (at level 200, x binder) : type_scope.
+Notation "∃ x .. y , p" := (ex (fun x => .. (ex (fun y => p)) ..))
+ (at level 200, x binder) : type_scope.
 ```
 
 Copy/Paste of these lines from this file will not work outside of CoqIde. You need to load a file containing these lines or to enter the ∀ using an input method (see [below](#how-to-define-an-input-method-for-non-ascii-symbols)). To try it, just use `Require Import utf8` inside CoqIde. To enable these notations automatically start CoqIde with `coqide -l utf8`.
