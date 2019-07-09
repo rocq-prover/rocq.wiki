@@ -29,14 +29,14 @@ You have to trust:
 
 - **The theory behind Coq**: The theory of Coq version 8.0 is generally admitted to be consistent wrt Zermelo-Fraenkel set theory + inaccessible cardinals. Proofs of consistency of subsystems of the theory of Coq can be found in the literature.
 - **The Coq kernel implementation**: You have to trust that the implementation of the Coq kernel mirrors the theory behind Coq. The kernel is intentionally small to limit the risk of conceptual or accidental implementation bugs.
-- **The Objective Caml compiler**: The Coq kernel is written using the Objective Caml language but it uses only the most standard features (no object, no label ...), so that it is highly improbable that an Objective Caml bug breaks the consistency of Coq without breaking all other kinds of features of Coq or of other software compiled with Objective Caml.
+- **The OCaml compiler**: The Coq kernel is written using the OCaml language but it uses only the most standard features (no object, no label ...), so that it is highly improbable that an OCaml bug breaks the consistency of Coq without breaking all other kinds of features of Coq or of other software compiled with OCaml.
 - **Your hardware**: In theory, if your hardware does not work properly, it can accidentally be the case that False becomes provable. But it is more likely the case that the whole Coq system will be unusable. You can check your proof using different computers if you feel the need to.
 - **Your axioms**: Your axioms must be consistent with the theory behind Coq.
 
 ### Where can I find information about the theory behind Coq?
 
 * The Calculus of Inductive Constructions
-  * [Chapter 4](https://coq.inria.fr/refman/cic.html) and [Chapter 5](https://coq.inria.fr/refman/modules.html) of the Coq Reference Manual.
+  * [Chapter 4](https://coq.inria.fr/refman/language/cic.html) and [Chapter 5](https://coq.inria.fr/refman/language/module-system.html) of the Coq Reference Manual.
 * Type theory
   * _Jean-Yves Girard, Yves Lafont, and Paul Taylor. Proofs and Types. Cambrige Tracts in Theoretical Computer Science, Cambridge University Press, 1989._
   * _Gilles Dowek. Théorie des types. Lecture notes, 2002._
@@ -45,7 +45,7 @@ You have to trust:
 * Co-Inductive types
   * _Eduardo Giménez. Un Calcul de Constructions Infinies et son application a la vérification de systèmes communicants. thèse d'université, Ecole Normale Supérieure de Lyon, December 1996._
 * Miscellaneous
-  * The [Bibliography](https://coq.inria.fr/refman/biblio.html) of the Coq Reference Manual.
+  * The [Bibliography](https://coq.inria.fr/refman/zebibliography.html) of the Coq Reference Manual.
 
 ### How can I use Coq to prove programs?
 
