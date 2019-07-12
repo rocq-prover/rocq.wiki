@@ -44,6 +44,8 @@ Model Construction
 -   [Groupoid model of intensional Martin-Lof type theory, Martin Hofmann and Thomas Streicher](http://www.tcs.informatik.uni-muenchen.de/~mhofmann/venedig.dvi.gz): This shows the independence of Axiom `K`, which states that there is only one proof of reflexivity statement.
 -   [Excluded Middle in impredicative Set and extensionality of functions are refuted by Miquel's realizability model of CC\_{omega}, Alexandre Miquel](http://www.pps.jussieu.fr/~miquel/publis/these.pdf)
 -   [Excluded Middle in Prop and Axiom of Choice in Type are inconsistent with impredicative Set, Laurent Chicli and Loïc Pottier and Carlos Simpson](http://www-sop.inria.fr/lemme/Loic.Pottier/chicli_pottier_simpson.ps)
+- [Unprovability of many extensionality principles](https://www.pédrot.fr/articles/cpp2017.pdf)
+- [Unprovability of Markov's principle and negation of function extensionality](https://www.pédrot.fr/articles/exceptional.pdf)
 
 Others
 ======
