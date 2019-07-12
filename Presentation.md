@@ -27,7 +27,7 @@ Many other theorem provers are available for use nowadays. Isabelle, HOL, HOL Li
 
 You have to trust:
 
-- **The theory behind Coq**: The theory of Coq version 8.0 is generally admitted to be consistent wrt Zermelo-Fraenkel set theory + inaccessible cardinals. Proofs of consistency of subsystems of the theory of Coq can be found in the literature.
+- **The theory behind Coq**: The theory of Coq version 8.9 is generally admitted to be consistent wrt Zermelo-Fraenkel set theory + inaccessible cardinals. Proofs of consistency of subsystems of the theory of Coq can be found in the literature.
 - **The Coq kernel implementation**: You have to trust that the implementation of the Coq kernel mirrors the theory behind Coq. The kernel is intentionally small to limit the risk of conceptual or accidental implementation bugs.
 - **The OCaml compiler**: The Coq kernel is written using the OCaml language but it uses only the most standard features (no object, no label ...), so that it is highly improbable that an OCaml bug breaks the consistency of Coq without breaking all other kinds of features of Coq or of other software compiled with OCaml.
 - **Your hardware**: In theory, if your hardware does not work properly, it can accidentally be the case that False becomes provable. But it is more likely the case that the whole Coq system will be unusable. You can check your proof using different computers if you feel the need to.
