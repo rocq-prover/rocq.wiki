@@ -40,15 +40,9 @@ Here is a visual summary of the relative strength of these axioms, most proofs c
 
 [XFig sources](files/axioms.fig) of the previous diagram.
 
-### What standard axioms are inconsistent with Coq?
+### What is the standard model of Coq?
 
-The axiom of unique choice together with classical logic (e.g. excluded-middle) are inconsistent in the variant of the Calculus of Inductive Constructions where `Set` is impredicative.
-
-As a consequence, the functional form of the axiom of choice and excluded-middle, or any form of the axiom of choice together with predicate extensionality are inconsistent in the `Set`-impredicative version of the Calculus of Inductive Constructions.
-
-The main purpose of the `Set`-predicative restriction of the Calculus of Inductive Constructions is precisely to accommodate these axioms which are quite standard in mathematical usage.
-
-The `Set`-predicative system is commonly considered consistent by interpreting it in a standard set-theoretic boolean model, even with classical logic, axiom of choice and predicate extensionality added.
+CIC is commonly considered consistent by interpreting it in a standard set-theoretic boolean model, even with classical logic, axiom of choice and predicate extensionality added.
 
 ### What is Streicher's axiom _K_?
 
@@ -130,16 +124,7 @@ No, the sort `Set` lying at the bottom of the hierarchy of computational types i
 Coq system. This means that a family of types in `Set`, e.g. `∀ A : Set, A → A`, is not a type in `Set` and
 it cannot be applied on itself.
 
-However, the sort `Set` was impredicative in the original versions of Coq. For backward compatibility,
-or for experiments by knowledgeable users, the logic of Coq can be set impredicative for `Set` by calling
-Coq with the option `-impredicative-set`.
-
-Set has been made predicative from version 8.0 of Coq. The main reason is to interact smoothly
-with a classical mathematical world where both excluded-middle and the axiom of description are valid
-(see file [ClassicalDescription.v](https://coq.inria.fr/stdlib/Coq.Logic.ClassicalDescription.html) for a proof that excluded-middle and description implies the double
-negation of excluded-middle in `Set` and file [Hurkens_Set.v](https://github.com/coq-contribs/paradoxes/blob/master/Hurkens_Set.v) from the user contribution Paradoxes at
-<http://coq.inria.fr/contribs> for a proof that impredicativity of `Set` implies the simple negation of
-excluded-middle in `Set`).
+However, the sort `Set` was impredicative in the original versions of Coq. See [the corresponding wiki page](https://github.com/coq/coq/wiki/Impredicative-Set) for more information.
 
 ### Is `Type` impredicative?
 
@@ -169,33 +154,6 @@ The answer is the same as for proofs of equality statements. It is provable if e
 
 ## Impredicativity
 
-### Why does `injection` not work on impredicative `Set`?
-
-E.g. in this case (this occurs only in the `Set`-impredicative variant of Coq):
-
-```coq
-Inductive I : Type :=
-  intro : forall k : Set, k -> I.
-
-Lemma eq_jdef :
-  forall x y : nat, intro _ x = intro _ y -> x = y.
-
-Proof.
-  intros x y H; injection H.
-```
-
-Injectivity of constructors is restricted to predicative types. If injectivity on large inductive types were not restricted, we would be allowed to derive an inconsistency (e.g. following the lines of Burali-Forti paradox). The question remains open whether injectivity is consistent on some large inductive types not expressive enough to encode known paradoxes (such as type I above).
-
-### What is a “large inductive definition”?
-An inductive definition in `Prop` or `Set` is called large if its constructors embed sets or propositions. As an example, here is a large inductive type:
-
-```coq
-Inductive sigST (P : Set -> Set) : Type :=
-  existST : forall X : Set, P X -> sigST P.
-```
-
-In the `Set` impredicative variant of Coq, large inductive definitions in `Set` have restricted elimination schemes to prevent inconsistencies. Especially, projecting the set or the proposition content of a large inductive definition is forbidden. If it were allowed, it would be possible to encode e.g. Burali-Forti paradox [5, 6].
-
 ### Do `False`, `eq`, and `Acc` have a special status?
 
 Although these inductive types are in `Prop`, their values can be eliminated while constructing objects of type `Set`.
@@ -209,35 +167,8 @@ See also the reference manual chapter on the Calculus of Inductive Constructions
 
 ### Is Coq’s logic conservative over Coquand’s Calculus of Constructions?
 
-In the `Set`-impredicative version of the Calculus of Inductive Constructions (CIC), there are two ways to
-interpret the Calculus of Constructions (CC) since the impredicative sort of CC can be interpreted either
-as `Prop` or as `Set`. In the `Set`-predicative CIC, the impredicative sort of CC can only be interpreted as
-`Prop`.
-
-If the impredicative sort of CC is interpreted as `Set`, there is no conservativity of CIC over CC as the
-discrimination of constructors of inductive types in `Set` transports to a discrimination of constructors of
-inductive types encoded impredicatively. Concretely, considering the impredicative encoding of Boolean,
-equality and falsity, we can prove the following CC statement DISCR in CIC which is not provable in
-CC, as CC has a “term-irrelevant” model.
-
-```coq
-Definition BOOL := forall X : Set, X -> X -> X.
-Definition TRUE : BOOL := fun X x1 x2 => x1.
-Definition FALSE : BOOL := fun X x1 x2 => x2.
-Definition EQBOOL (x1 x2 : BOOL) := forall P : BOOL -> Set, P x1 -> P x2.
-Definition BOT := forall X : Set, X.
-Definition BOOL2bool : BOOL -> bool := fun b => b bool true false.
-
-Theorem DISCR : EQBOOL TRUE FALSE -> BOT.
-Proof.
-  intro X.
-  assert (H : BOOL2bool TRUE = BOOL2bool FALSE).
-  { apply X. trivial. }
-  discriminate H.
-Qed.
-```
-
-If the impredicative sort of CC is interpreted as `Prop`, CIC is presumably conservative over CC. The
+In CIC, the impredicative sort of CC can be interpreted as `Prop`.
+Through this interpretation, CIC is presumably conservative over CC. The
 general idea is that no proof-relevant information can flow from `Prop` to `Set`, even though singleton
 elimination can be used. Hence types in `Set` should be smashable to the unit type and `Set` and `Type`
 themselves be mapped to `Prop`.
