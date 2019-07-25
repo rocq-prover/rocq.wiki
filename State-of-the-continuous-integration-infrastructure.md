@@ -1,5 +1,9 @@
 _This page gathers known issues about the CI infrastructure._
 
+You can use the label [`kind: ci-failure`](https://github.com/coq/coq/issues?q=is%3Aopen+is%3Aissue+label%3A%22kind%3A+ci-failure%22) to filter issues about unwanted / unexpected failures in the CI.
+
+You can use the label [`kind: infrastructure`](https://github.com/coq/coq/issues?q=is%3Aopen+is%3Aissue+label%3A%22kind%3A+infrastructure%22) for more generic issues about the infrastructure, CI included.
+
 # 2019-07-25
 
 ## Roquableu runner is down
@@ -13,3 +17,7 @@ Windows runners could not fetch the sources and raised an error similar to the o
 ## Jobs failing by lack of memory
 
 Jobs `library:ci-fiat-crypto` and `library:ci-unimath` (branch 8.10 only) often fail after running out of memory. They work well when scheduled on Inria machines rather than shared runners from gitlab.com.
+
+Relevant issues:
+- <https://github.com/coq/coq/issues/10566>
+- <https://github.com/coq/coq/issues/10437>
