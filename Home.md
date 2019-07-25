@@ -59,6 +59,7 @@ Coq development
 - [List of maintainers](https://github.com/coq/coq/blob/master/.github/CODEOWNERS)
 - [Archive of discussions](DevelopmentArchive)
 - [Setting up your development environment](DevelSetup)
+- [State of the continuous integration infrastructure](State-of-the-continuous-integration-infrastructure)
 
 Coq community
 =============
