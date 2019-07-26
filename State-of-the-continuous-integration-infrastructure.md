@@ -21,3 +21,8 @@ Jobs `library:ci-fiat-crypto` and `library:ci-unimath` (branch 8.10 only) often 
 Relevant issues:
 - <https://github.com/coq/coq/issues/10566>
 - <https://github.com/coq/coq/issues/10437>
+
+## macOS job on Azure sometimes fails
+
+The strategy for pinning the homebrew repository is not reliable: sometimes it fails with
+> fatal: reference is not a tree:
