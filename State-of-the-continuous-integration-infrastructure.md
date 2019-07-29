@@ -26,3 +26,5 @@ Relevant issues:
 
 The strategy for pinning the homebrew repository is not reliable: sometimes it fails with
 > fatal: reference is not a tree:
+
+Relevant issue: <https://github.com/coq/coq/issues/10544>
