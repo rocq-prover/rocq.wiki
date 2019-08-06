@@ -1,4 +1,4 @@
-This page lists the key axioms that one may consider using in her Coq development.
+This page lists the key axioms that one may consider using in their Coq development.
 
 Proof irrelevance / Axiom K
 ===========================
