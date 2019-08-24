@@ -147,7 +147,7 @@ Prune the proof terms produced by tauto/intuition/omega (by removal of unnecessa
 Unification
 -----------
 
-See [CoqDevelopment/UnificationProblems](CoqDevelopment/UnificationProblems).
+See [UnificationProblems](../UnificationProblems).
 
 Inversion combined with recursion
 ---------------------------------
@@ -326,6 +326,8 @@ Inductive Tree : bool -> Type :=
 Why not to provide it natively? (Agda does for instance)
 
 See also [Coq club](http://news.gmane.org/find-root.php?message_id=%3calpine.LRH.2.00.0910161427500.28930%40theorem.ca%3e) (16 Oct 2009).
+
+See also a [proposal](../Flexible-status-of-parameters-in-mutual-inductive-types) for a more flexible handling of parameters and indices in mutual inductive types
 
 Generalizing positivity condition
 ---------------------------------
