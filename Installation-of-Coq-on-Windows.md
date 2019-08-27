@@ -40,3 +40,53 @@ Some features of Coq are not yet supported under Windows. This includes the nati
 6.  Activate either "Full-screen Mode" or "Seamless Mode" for obtaining a larger display.
 7.  Install Coq following the [Installation of Coq on Linux](Installation%20of%20Coq%20on%20Linux) tutorial.
 
+Installation of Coq in WSL + (VcXsrv or wsl-alias)
+--------------------------------------------------
+
+The *Windows Subsystem for Linux* approach is not the officially supported method, and as such, you should be ready to jump through hoops if this is the approach you choose.
+
+1. Enable WSL and install a Linux distribution (e.g., Ubuntu or Debian) from the [official WSL page](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
+1. Open a WSL terminal and make sure that you are logged in as a regular Linux user (**i.e., not root**).
+1. Install OPAM's dependencies, e.g. for Ubuntu/Debian:
+    ```
+    sudo apt-get update
+    sudo apt-get install aspcud bubblewrap build-essential curl git m4 tar unzip
+    ```
+1. Install OPAM 2.0 in WSL, using for instance the [official installation script](https://github.com/ocaml/opam/raw/master/shell/install.sh).
+1. Configure OPAM **using the `--disable-sandboxing` flag**:
+    ```
+    opam init --disable-sandboxing --auto-setup --yes --compiler=ocaml-base-compiler.4.05.0
+    eval $(opam env)
+    ```
+1. Install Coq in WSL using OPAM.
+
+You now have four different strategies to setup a prover front-end such as CoqIDE or Emacs+[ProofGeneral](https://proofgeneral.github.io/#quick-installation-instructions):
+
+* (A) **Install CoqIDE in WSL + some X server for Windows**:
+    * Beforehand, install the required Linux package(s) for the GTK library mentioned in [Installation of Coq on Linux](https://github.com/coq/coq/wiki/Installation%20of%20Coq%20on%20Linux#installation-from-sources).
+    * Install a Windows port of X server, such as [VcXsrv](https://sourceforge.net/projects/vcxsrv/).
+    * Run CoqIDE from WSL after properly setting the `DISPLAY` variable (`DISPLAY=:0 coqide &`).
+* (B) **Install a graphical Emacs in WSL + some X server for Windows**:
+    * Install GNU Emacs (`sudo apt-get install emacs25`) and ProofGeneral.
+    * Install a Windows port of X server such as [VcXsrv](https://sourceforge.net/projects/vcxsrv/).
+    * Run Emacs from WSL after properly setting the `DISPLAY` variable (`DISPLAY=:0 emacs &`).
+* (C) **Install some TTY-only Emacs in WSL** (no X server required):
+    * This more lightweight solution just amounts to: `sudo apt-get install emacs25-nox`
+* (D) **Install a (native) graphical Emacs in Windows** (no X server required):
+    * For instance, use Vincent Goulet's [Emacs 26 installer](https://vigou3.gitlab.io/emacs-modified-windows/).
+    * To handle Windows/WSL path translations, install [wsl-alias](https://github.com/leongrdic/wsl-alias) in WSL.
+    * Add this pattern to your *Windows PATH*: `%userprofile%\wsl-alias`
+    * Open a Windows terminal (**e.g., `cmd.exe`, but not WSL**) and type the following commands:
+        ```
+        b wsl-alias add opam opam
+        b wsl-alias add ocaml "opam exec -- ocaml"
+        b wsl-alias add ocamlc "opam exec -- ocamlc"
+        b wsl-alias add ocamlmerlin "opam exec -- ocamlmerlin"
+        b wsl-alias add coqtop "opam exec -- coqtop"
+        b wsl-alias add coqc "opam exec -- coqc"
+        b wsl-alias add coqidetop "opam exec -- coqidetop"
+        b wsl-alias list  # to proofread the list
+        b                 # with no argument, to enter in WSL mode again
+        ```
+    * You should now be in the folder `/mnt/c/Users/YOURLOGIN` (Windows personal folder).
+    * If you already have a working Emacs configuration (an example is available [here](https://github.com/erikmd/tapfa-init-win64.el/blob/master/.emacs)), put your `.emacs` file in this folder, then launch Emacs from Windows icon.
