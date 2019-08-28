@@ -30,7 +30,7 @@ It is far from an easy task to compile Coq on Windows. Effort is currently under
 Installation of Coq in a virtualized Linux
 ------------------------------------------
 
-Some features of Coq are not yet supported under Windows. This includes the native compiler and parallel proof processing in CoqIDE. If you want to take advantage of these features, you are advised to install GNU/Linux in a virtual machine and run CoqIDE from there.
+Some features of Coq are not yet supported under Windows. This includes the native compiler and parallel proof processing in CoqIDE. If you want to take advantage of these features, you are advised to install GNU/Linux in a virtual machine and run CoqIDE from there. Alternatively, you may also try the more recent solution of using Coq under WSL (Windows subsystem for Linux), as described in the next section.
 
 1.  Install VirtualBox for Windows (open source edition).
 2.  Allocate a virtual hard disk in VirtualBox (at least 4 GB).
