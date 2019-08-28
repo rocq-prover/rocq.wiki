@@ -4,6 +4,12 @@ You can use the label [`kind: ci-failure`](https://github.com/coq/coq/issues?q=i
 
 You can use the label [`kind: infrastructure`](https://github.com/coq/coq/issues?q=is%3Aopen+is%3Aissue+label%3A%22kind%3A+infrastructure%22) for more generic issues about the infrastructure, CI included.
 
+# 2019-08-28
+
+## Windows builds are broken
+
+The Cygwin mirror lacks a file (setup.xz.sig)
+
 # 2019-07-25
 
 ## Roquableu runner is down
