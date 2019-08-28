@@ -21,6 +21,7 @@ Some preliminary topics:
 
 - Update on the MetaCoq project (Matthieu)
 - Thinking about full sort polymorphism (Matthieu, Pierre-Marie, ...)
+- Brief overview of plans for each developer?
 
 See the [[WG Page|Coq-Working-Groups]] for information on all Coq Working Groups
 
