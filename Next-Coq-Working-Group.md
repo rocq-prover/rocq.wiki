@@ -9,6 +9,7 @@ Some preliminary topics:
 - development process: ownership, PR processing, topic branches`
   + in particular how to improve merge speed? the assignee system is quite blocking in context of long-term efforts / refactoring
   + some other large projects refuse to open the dev process due to these kind of issues
+- 8.10 update?
 - Coq OPAM vs OCaml's OPAM
 - UI WG updates
 - features with implementation problems:
