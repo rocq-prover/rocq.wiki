@@ -119,5 +119,5 @@ sudo apt-get install liblablgtk-extras-ocaml-dev
 sudo apt-get install libcanberra-gtk-dev
 
 # needed for coqide (Coq >=8.10)
-sudo apt-get install liblablgtksourceview3-ocaml-dev
+sudo apt-get install libgtksourceview-3.0-dev
 ```
