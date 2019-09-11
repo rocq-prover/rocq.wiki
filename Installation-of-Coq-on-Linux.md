@@ -111,7 +111,7 @@ sudo apt-get install ocaml
 # only for Coq < 8.10
 sudo apt-get install camlp5
 ```                                                                                        
-Still on Ubuntu 18.04, for CoqIDE <8.10, lablgtk2 is also needed:                                                 
+Still on Ubuntu 18.04, for CoqIDE < 8.10, lablgtk2 is also needed:                                                 
 ```                                                                                        
 sudo apt-get install liblablgtk2-ocaml                                                     
 sudo apt-get install liblablgtk2-ocaml-dev                                                 
