@@ -108,16 +108,31 @@ NOTE: On Ubuntu 18.04, these commands install the required libraries:
 sudo apt-get install build-essential   # gcc and more
 sudo apt-get install ocaml
 
-# only for Coq <8.10
+# only for Coq < 8.10
 sudo apt-get install camlp5
-
-# needed for coqide (Coq <8.10)
-sudo apt-get install liblablgtk2-ocaml
-sudo apt-get install liblablgtk2-ocaml-dev
-sudo apt-get install libgtk2.0
-sudo apt-get install liblablgtk-extras-ocaml-dev
-sudo apt-get install libcanberra-gtk-dev
-
-# needed for coqide (Coq >=8.10)
-sudo apt-get install libgtksourceview-3.0-dev
+```                                                                                        
+Still on Ubuntu 18.04, for CoqIDE <8.10, lablgtk2 is also needed:                                                 
+```                                                                                        
+sudo apt-get install liblablgtk2-ocaml                                                     
+sudo apt-get install liblablgtk2-ocaml-dev                                                 
+sudo apt-get install libgtk2.0                                                             
+sudo apt-get install liblablgtk-extras-ocaml-dev                                           
+sudo apt-get install libcanberra-gtk-dev                                                   
 ```
+For CoqIDE ≥ 8.10, lablgtk3 is needed which can be installed via opam:
+```
+# To first install gtk3 and gtksourceview3
+sudo apt-get install libgtksourceview-3.0-dev
+
+# To install opam
+sudo add-apt-repository ppa:avsm/ppa
+sudo apt update
+sudo apt install opam
+
+# To install lablgtk3
+opam init
+opam switch create 4.05.0
+opam install ocamlfind lablgtk3 lablgtk3-sourceview3
+eval $(opam env) # If bash, otherwise, see what opam recommends
+```
+Compilation from the coq source repository should then work.
