@@ -129,11 +129,10 @@ sudo add-apt-repository ppa:avsm/ppa
 sudo apt update
 sudo apt install opam
 opam init
-# Use 4.05.0 or later version of OCaml
-opam switch create 4.05.0
+opam switch create 4.05.0     # Use 4.05.0 or later version of OCaml
 
 # To install lablgtk3
 opam install ocamlfind lablgtk3 lablgtk3-sourceview3
-eval $(opam env) # If bash, otherwise, see what opam recommends
+eval $(opam env)    # If bash, otherwise, see what opam recommends
 ```
 Compilation from the coq source repository should then work.
