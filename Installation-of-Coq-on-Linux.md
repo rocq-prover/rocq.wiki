@@ -124,14 +124,15 @@ For CoqIDE ≥ 8.10, lablgtk3 is needed which can be installed via opam:
 # To first install gtk3 and gtksourceview3
 sudo apt-get install libgtksourceview-3.0-dev
 
-# To install opam
+# To install/setup opam
 sudo add-apt-repository ppa:avsm/ppa
 sudo apt update
 sudo apt install opam
+opam init
+# Use 4.05.0 or later version of OCaml
+opam switch create 4.05.0
 
 # To install lablgtk3
-opam init
-opam switch create 4.05.0
 opam install ocamlfind lablgtk3 lablgtk3-sourceview3
 eval $(opam env) # If bash, otherwise, see what opam recommends
 ```
