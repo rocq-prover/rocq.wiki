@@ -13,7 +13,7 @@ WSL provides code that emulates most but not all Linux system calls and features
 
 Some features of Coq are not yet supported under Windows that should work under a Linux setup. This includes the native compiler and parallel proof processing in CoqIDE.
 
-The most common interfaces to Coq are CoqIDE or emacs with ProofGeneral.  With a Linux setup, you’ll need to use X-Windows to use these.  (For WSL, you will need to install X-Windows separately if you want to use CoqIDE and sometimes for emacs/Proof General.)
+The most common interfaces to Coq are CoqIDE or Emacs with ProofGeneral.  With a Linux setup, you’ll need to use X-Windows to use these.  (For WSL, you will need to install X-Windows separately if you want to use CoqIDE and sometimes for Emacs/Proof General.)
 
 Compiling Coq from source code on Windows is somewhat complex and not recommended for beginners.  (OPAM, by the way, generally downloads source code for packages and compiles it as part of the package installation process.)  If you want to modify Coq, you will be much happier with a Linux setup.
 
@@ -29,6 +29,13 @@ The installer also includes precompiled .vo files for the standard library. Sinc
 
 If your favorite package is missing or you want a package you maintain to be included, please create an issue.
 
+### Chocolatey [![Chocolatey package](https://repology.org/badge/version-for-repo/chocolatey/coq.svg)](https://chocolatey.org/packages/Coq)
+
+[Chocolatey](https://chocolatey.org), is a Linux-style package manager for Windows.  If you are a Chocolatey user, the following command will install Coq by fetching the binaries from the GitHub release page so the end result will be the same as if you download and run the installer manually:
+
+```
+chocolatey install coq -y
+```
 
 Installation of Coq in a Linux virtual machine
 ------------------------------------------
@@ -93,17 +100,3 @@ Here are three ways to setup a prover front-end such as CoqIDE or Emacs+[ProofGe
         ```
     * You should now be in the folder `/mnt/c/Users/YOURLOGIN` (Windows personal folder).
     * If you already have a working Emacs configuration (an example is available [here](https://github.com/erikmd/tapfa-init-win64.el/blob/master/.emacs)), put your `.emacs` file in this folder, then launch Emacs from Windows icon.
-
-
-Installation from Chocolatey
---------------------------
-
-[![Chocolatey package](https://repology.org/badge/version-for-repo/chocolatey/coq.svg)](https://chocolatey.org/packages/Coq)
-
-[Chocolatey](https://chocolatey.org), is a package manager for Windows.  After installing Chocolatey, Coq and CoqIDE can be installed as follows:
-
-```
-chocolatey install coq -y
-```
-
-Internally, the Chocolatey package defers installation to the binaries from the GitHub release page, so it's equivalent to "Installation from binaries" above.
