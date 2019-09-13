@@ -1,3 +1,25 @@
+Installation alternatives
+-------------------------
+
+There are two alternatives for installing Coq on Windows:
+
+The simplest is to install the Windows binary directly.
+
+Alternatively, you can run a version of Linux on top of Windows and install Coq inside that environment.  Linux can be installed as a virtual machine in Windows or under WSL (Windows Subsystem for Linux).  A Linux setup may be preferable if you already use one of those environments.
+
+You should consider whether you will want to use OPAM.  The OPAM package manager makes a large number of Coq-related packages available for download.  It will automatically download the dependencies of packages you request.  In most cases beginners won’t need OPAM or additional packages.  OPAM works fine in the Linux setup.  While OPAM is available under Windows, where it relies on the Cygwin package to provide Linux commands, the current 2.x version of OPAM is almost unusable on Windows because of a Cygwin bug.  (https://github.com/ocaml/opam/issues/3785 is an example of the issues.)  If you want to use OPAM then a Linux setup may be easier for you.
+
+WSL provides code that emulates most but not all Linux system calls and features.  In contrast, a Linux virtual machine runs the Linux kernel, so it should be closer in behavior to running Linux standalone (i.e. without Windows).  Running the virtual machine may require more resources than WSL, such as reserving part of DRAM for the virtual machine and sufficient disk space for a complete Linux installation.
+
+Some features of Coq are not yet supported under Windows that should work under a Linux setup. This includes the native compiler and parallel proof processing in CoqIDE.
+
+The most common interfaces to Coq are CoqIDE or emacs with ProofGeneral.  With a Linux setup, you’ll need to use X-Windows to use these.
+
+Compiling Coq from source code on Windows is somewhat complex and not recommended for beginners.  (OPAM, by the way, generally downloads source code for packages and compiles it as part of the package installation process.)  If you want to modify Coq, you will be much happier with a Linux setup.
+
+
+
+
 Installation from Chocolatey
 --------------------------
 
