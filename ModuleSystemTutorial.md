@@ -109,6 +109,7 @@ it should go into a different file.
 Require Import utf8.
 Require Export Qpositive_order.
 Require DecidableOrder.
+
 Module QDecidableOrderSig <: DecidableOrder.Sig.
   Definition A := Qpositive.
   Definition le := Qpositive_le.
@@ -217,7 +218,9 @@ Module Max (Ord : Sig).
   Module DualOrd := Dual Ord.
   Module Max := Min DualOrd.
   Definition max := Max.min.
-  Definition case_max : ∀ P : A ⇒ Type, ∀ x y, (y ≤ x ⇒ P x) ⇒ (x ≤ y ⇒ P y) ⇒ P (max x y) := Max.case_min.
+  Definition case_max
+    : ∀ P : A ⇒ Type, ∀ x y, (y ≤ x ⇒ P x) ⇒ (x ≤ y ⇒ P y) ⇒ P (max x y)
+    := Max.case_min.
   Definition max_lub : ∀ x y z, x ≤ z ⇒ y ≤ z ⇒ max x y ≤ z := Max.min_glb.
   Definition max_sym : ∀ x y, max x y = max y x := Max.min_sym.
   Definition max_left : ∀ x y, x ≤ (max x y) := Max.min_left.
@@ -280,7 +283,9 @@ Module DistributivityB (Ord : Sig).
   Module DualOrd := Dual Ord.
   Module DualDistrib := DistributivityA DualOrd.
 
-  Definition max_min_distr : ∀ x y z, (max x (min y z))=(min (max x y) (max x z)) := DualDistrib.min_max_distr.
+  Definition max_min_distr
+    : ∀ x y z, (max x (min y z)) = (min (max x y) (max x z))
+    := DualDistrib.min_max_distr.
 End DistributivityB.
 
 Module Distributivity  (Ord : Sig).
