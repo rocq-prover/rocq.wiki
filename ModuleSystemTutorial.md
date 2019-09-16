@@ -193,8 +193,9 @@ Module Dual (Ord : Sig) <: Sig.
     unfold le.
     set (H:=Ord.le_total).
     auto.
-    Defined.
-    Definition le_dec : ∀ x y, {x ≤ y} + {¬x ≤ y}.
+  Defined.
+
+  Definition le_dec : ∀ x y, {x ≤ y} + {¬x ≤ y}.
     unfold le.
     set (H:=Ord.le_dec).
     auto.
