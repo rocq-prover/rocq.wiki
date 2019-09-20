@@ -1,8 +1,8 @@
 Organization
 ------------
 
-The next Coq Working Group will (tentatively) happen in the early fall 2019.
-The framadate link to choose the date is https://framadate.org/4fszqgdytDvwsWat
+The next Coq Working Group will be held Salle du Conseil (Bât 34, room 404), on Nantes
+Campus on October 1st and 2nd 2019, [Google Maps](https://goo.gl/maps/CMdWnpeZSc9sSDTE7).
 
 Some preliminary topics:
 
