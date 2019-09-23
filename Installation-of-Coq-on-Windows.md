@@ -77,13 +77,17 @@ Here are three ways to setup a prover front-end such as CoqIDE or Emacs+[ProofGe
 
 * (A) **Run CoqIDE in WSL + an X server for Windows**:
     * Install a Windows port of X server, such as [VcXsrv](https://sourceforge.net/projects/vcxsrv/).
-    * Run CoqIDE from WSL after properly setting the `DISPLAY` variable (`DISPLAY=:0 coqide &`).
-* (B) **Install a graphical Emacs in WSL + an X server for Windows**:
-    * Install GNU Emacs (`sudo apt-get install emacs25`) and ProofGeneral.
+    * To run CoqIDE, make sure your X server is running (VcXsrv installs an icon on the desktop), then
+      enter `DISPLAY=:0 coqide &` from WSL bash.
+* (B) **Install a graphical Emacs in WSL + ProofGeneral + an X server for Windows**:
+    * Install GNU Emacs (`sudo apt-get install emacs25`) and [ProofGeneral](https://proofgeneral.github.io/download/).
     * Install a Windows port of X server such as [VcXsrv](https://sourceforge.net/projects/vcxsrv/).
     * Run Emacs from WSL after properly setting the `DISPLAY` variable (`DISPLAY=:0 emacs &`).
-* (C) **Install a (native) graphical Emacs in Windows** (no X server required):
-    * For instance, use Vincent Goulet's [Emacs 26 installer](https://vigou3.gitlab.io/emacs-modified-windows/).
+    * To run Emacs, make sure your X server is running (VcXsrv installs an icon on the desktop), then
+      enter `DISPLAY=:0 emacs &` from WSL bash.
+* (C) **Install a (native) graphical Emacs in Windows + ProofGeneral** (no X server required):
+    * Install emacs, such as Vincent Goulet's [Emacs 26 installer](https://vigou3.gitlab.io/emacs-modified-windows/) and
+      [ProofGeneral](https://proofgeneral.github.io/download/)
     * To handle Windows/WSL path translations, install [wsl-alias](https://github.com/leongrdic/wsl-alias) in WSL.
     * Add this pattern to your *Windows PATH*: `%userprofile%\wsl-alias`
     * Open a Windows terminal (**e.g., `cmd.exe`, but not WSL**) and type the following commands:
