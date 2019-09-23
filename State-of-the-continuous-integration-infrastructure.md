@@ -4,6 +4,10 @@ You can use the label [`kind: ci-failure`](https://github.com/coq/coq/issues?q=i
 
 You can use the label [`kind: infrastructure`](https://github.com/coq/coq/issues?q=is%3Aopen+is%3Aissue+label%3A%22kind%3A+infrastructure%22) for more generic issues about the infrastructure, CI included.
 
+# 2019-09-23
+
+## Linux runner VM-3227fa4a-7673-4b6a-9e0e-eae19cf1fa69 lacks space on disk
+
 # 2019-08-28
 
 ## Windows builds are broken
