@@ -13,6 +13,7 @@ Some preliminary topics:
 - Update on the MetaCoq project (Matthieu)
 - Thinking about full sort polymorphism (Matthieu, Pierre-Marie, ...)
 - Integration of Corn's real numbers into the standard library
+- CI: tooling & allowed failures (Enrico, 20 minutes, mostly questions/requests for CI folks)
 
 See the [[WG Page|Coq-Working-Groups]] for information on all Coq Working Groups
 
