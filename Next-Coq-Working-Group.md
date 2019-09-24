@@ -12,7 +12,7 @@ Some preliminary topics:
 - what commit of upstream to test in the CI https://github.com/coq/coq/issues/6724
 - Update on the MetaCoq project (Matthieu)
 - Thinking about full sort polymorphism (Matthieu, Pierre-Marie, ...)
-- Integration of Corn's real numbers into the standard library
+- Integration of Corn's real numbers into the standard library (VincentSe ?)
 - CI: tooling & allowed failures (Enrico, 20 minutes, mostly questions/requests for CI folks)
 
 See the [[WG Page|Coq-Working-Groups]] for information on all Coq Working Groups
