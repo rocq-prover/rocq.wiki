@@ -4,6 +4,26 @@ Organization
 The next Coq Working Group will be held Salle du Conseil (Bât 34, room 404), on Nantes
 Campus on October 1st and 2nd 2019, [Google Maps](https://goo.gl/maps/CMdWnpeZSc9sSDTE7).
 
+
+  - Tuesday:
+
+    Morning talk by Damiano Mazza. Hugo won't be there.
+    In the afternoon:
+
+    - SProp + UIP with ppedrot and skyskimmer
+    - PR reviewing and discussion time?
+
+  - Wednesday:
+
+    * Multiverses / handling sorts (Gaëtan, PMP, Matthieu, Hugo)
+    * Reals (Vincent Semeriva, Cyril and Kazuhiko remotely, maybe Bas remotely)
+    * CI (what do we test? Allowed failures? Enrico) Do we have the right tools?
+    * Ltac2 ? Binding ? (Hugo and PMP)
+    * CoqMT reloaded (Maxime, Matthieu, Nicolas, Bas?, P-Y will be there in Nantes)
+
+   Alexis Saurin will be there
+
+
 Some preliminary topics:
 
 
