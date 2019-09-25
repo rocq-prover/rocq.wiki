@@ -96,3 +96,19 @@ Utilities
 =========
 
 -   `coqwc` is a stand-alone command line tool to print line statistics about Coq files (how many lines are spec, proof, comments). `coqwc` comes with the standard Coq distribution.
+
+- [coq-tools](https://github.com/JasonGross/coq-tools) is a collection of scripts for manipulating Coq developments:
+
+  + <a name=bug-minimizer />[`find-bug.py`](https://github.com/JasonGross/coq-tools/blob/master/find-bug.py) is a "bug minimizer" that automatically minimizes a `.v` file producing an error, allowing automatic creation of small stand-alone test cases for Coq bugs;
+
+  + [`absolutize-imports.py`](https://github.com/JasonGross/coq-tools/blob/master/absolutize-imports.py) processes `.v` files, replacing things like `Require Import Program.` with `Require Import Coq.Program.Program.`, making `Require`s robust against shadowing of file names;
+
+  + [`inline-imports.py`](https://github.com/JasonGross/coq-tools/blob/master/inline-imports.py) inlines the `Require`d dependencies of a `.v` file, allowing the automatic creation of stand-alone files from developments;
+
+  + [`minimize-requires.py`](https://github.com/JasonGross/coq-tools/blob/master/minimize-requires.py) removes unused `Require` and `Require Import` statements, and, optionally, unused `Require Export` statements;
+
+  + [`move-requires.py`](https://github.com/JasonGross/coq-tools/blob/master/move-requires.py) splits all `Require Import` and `Require Export` statements into separate `Require` and `Import`/`Export` statements, and moves all `Require` statements to the top of a `.v` file;
+
+  + [`move-vernaculars.py`](https://github.com/JasonGross/coq-tools/blob/master/move-vernaculars.py) lifts many vernacular commands and inner lemmas out of `Proof. ... Qed.` blocks;
+
+  + [`proof-using-helper.py`](https://github.com/JasonGross/coq-tools/blob/master/proof-using-helper.py) processes the output of running `coqc` on a file with `Suggest Proof Using` set, to modify the file with the given `Proof using` suggestions;
