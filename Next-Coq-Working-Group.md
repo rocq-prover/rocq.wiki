@@ -50,3 +50,20 @@ See the [[WG Page|Coq-Working-Groups]] for information on all Coq Working Groups
   + in particular how to improve merge speed? the assignee system is quite blocking in context of long-term efforts / refactoring
   + some other large projects refuse to open the dev process due to these kind of issues
 <!-- END -->
+
+Participants
+------------
+
+Matthieu Sozeau
+Hugo Herbelin (Wed)
+Alexis Saurin
+Maxime Dénès
+Enrico Tassi (both arriving at noon Tuesday)
+Gaëtan Gilbert
+Assia Mahboubi
+Simon Boulier
+Vincent Semeria
+Nicolas Tabareau
+Pierre-Yves Strub (?)
+Pierre-Marie Pédrot
+
