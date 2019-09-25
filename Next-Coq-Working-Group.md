@@ -12,6 +12,9 @@ Campus on October 1st and 2nd 2019, [Google Maps](https://goo.gl/maps/CMdWnpeZSc
 
     - SProp + UIP with ppedrot and skyskimmer
     - needs:discussion PRs
+      Each PR to be discussed should have a discussion leader present: 
+      the goal is to remove the needs:discussion label at the end of 
+      a (set) time, and either accept or reject each such PR.
 
   - Wednesday:
 
