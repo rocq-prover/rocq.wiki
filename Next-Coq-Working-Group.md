@@ -54,16 +54,18 @@ See the [[WG Page|Coq-Working-Groups]] for information on all Coq Working Groups
 Participants
 ------------
 
-Matthieu Sozeau
-Hugo Herbelin (Wed)
-Alexis Saurin
-Maxime Dénès
-Enrico Tassi (both arriving at noon Tuesday)
-Gaëtan Gilbert
-Assia Mahboubi
-Simon Boulier
-Vincent Semeria
-Nicolas Tabareau
-Pierre-Yves Strub (?)
-Pierre-Marie Pédrot
-
+* Matthieu Sozeau
+* Hugo Herbelin (Wed)
+* Alexis Saurin
+* Maxime Dénès
+* Enrico Tassi (both arriving at noon Tuesday)
+* Gaëtan Gilbert
+* Assia Mahboubi
+* Simon Boulier
+* Vincent Semeria
+* Nicolas Tabareau
+* Pierre-Yves Strub
+* Pierre-Marie Pédrot
+* Cyril Cohen (remotely)
+* Katzuhiko Sakaguchi (remotely)
+* ...
