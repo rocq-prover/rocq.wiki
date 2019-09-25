@@ -11,7 +11,7 @@ Campus on October 1st and 2nd 2019, [Google Maps](https://goo.gl/maps/CMdWnpeZSc
     In the afternoon:
 
     - SProp + UIP with ppedrot and skyskimmer
-    - PR reviewing and discussion time?
+    - needs:discussion PRs
 
   - Wednesday:
 
