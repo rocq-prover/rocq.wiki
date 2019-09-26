@@ -71,6 +71,6 @@ Participants
 * Pierre-Yves Strub
 * Pierre-Marie Pédrot
 * Cyril Cohen (remotely)
-* Katzuhiko Sakaguchi (remotely)
+* Kazuhiko Sakaguchi (remotely)
 * Yves Bertot (same as Maxime and Enrico)
 * ...
