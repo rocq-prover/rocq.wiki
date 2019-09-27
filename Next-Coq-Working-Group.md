@@ -32,7 +32,7 @@ Campus on October 1st and 2nd 2019, [Google Maps](https://goo.gl/maps/CMdWnpeZSc
   - Wednesday:
 
     * Multiverses / handling sorts (Gaëtan, PMP, Matthieu, Hugo, design working group)
-    * Reals (Vincent Semeriva, Cyril and Kazuhiko remotely, maybe Bas remotely, discussion, ??min)
+    * Reals (Vincent Semeria, Cyril and Kazuhiko remotely, maybe Bas remotely, discussion, ??min)
     * CI: tooling & allowed failures (Enrico, 20 minutes, mostly questions/requests for CI folks)
       What commit of upstream to test in the CI https://github.com/coq/coq/issues/6724
     * Ltac2 ? Binding ? (Hugo and PMP, discussion, maybe PMP can remind us exactly what Ltac2's semantics
