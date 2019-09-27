@@ -12,7 +12,7 @@ Campus on October 1st and 2nd 2019, [Google Maps](https://goo.gl/maps/CMdWnpeZSc
     Morning talk by Damiano Mazza at 10.30am, room ABC, ground floor of building 34.
     "Backpropagation in the Simply-Typed Lambda-Calculus with Linear Negation".
 
-    11.30am-1.30pm: Lunch
+    11.30am-1.30pm: Lunch (in the WG room)
 
     Hugo won't be there on Tuesday.
     In the afternoon:
@@ -26,6 +26,8 @@ Campus on October 1st and 2nd 2019, [Google Maps](https://goo.gl/maps/CMdWnpeZSc
       Add the PRs here so we can schedule.
 
     - SProp + UIP (Gaëtan, PMP and Matthieu, hacking session)
+ 
+  Diner supported by the WG funding as well.
 
   - Wednesday:
 
