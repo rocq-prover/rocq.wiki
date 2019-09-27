@@ -6,11 +6,18 @@ Campus on October 1st and 2nd 2019, [Google Maps](https://goo.gl/maps/CMdWnpeZSc
 
 
   - Tuesday:
+    
+    9am-10am: Hacking session.
 
-    Morning talk by Damiano Mazza. Hugo won't be there.
+    Morning talk by Damiano Mazza at 10.30am, room ABC, ground floor of building 34.
+    "Backpropagation in the Simply-Typed Lambda-Calculus with Linear Negation".
+
+    11.30am-1.30pm: Lunch
+
+    Hugo won't be there on Tuesday.
     In the afternoon:
 
-    - 8.10 update (Vincent?)
+    - 8.10 update (Vincent)
     - needs:discussion PRs
       Each PR to be discussed should have a discussion leader present
       (who looks at the PR and can present it in advance): 
