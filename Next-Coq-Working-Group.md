@@ -70,4 +70,5 @@ Participants
 * Cyril Cohen (remotely)
 * Kazuhiko Sakaguchi (remotely)
 * Yves Bertot (same as Maxime and Enrico)
+* Vincent Laporte
 * ...
