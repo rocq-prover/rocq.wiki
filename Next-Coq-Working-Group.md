@@ -80,4 +80,5 @@ Participants
 * Kazuhiko Sakaguchi (remotely)
 * Yves Bertot (same as Maxime and Enrico)
 * Vincent Laporte
+* Andreas Lynge
 * ...
