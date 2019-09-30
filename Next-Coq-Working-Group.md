@@ -33,7 +33,7 @@ See the [[WG Page|Coq-Working-Groups]] for information on all Coq Working Groups
 
     10am:
  
-    * Multiverses / handling sorts (Gaëtan, PMP, Matthieu, Hugo, design working group, 30min discussion, 
+    * Multiple universe hierarchies / handling sorts (Gaëtan, PMP, Matthieu, Hugo, design working group, 30min discussion, 
       led by Matthieu)
  
     * Reals (Vincent Semeria, Cyril and Kazuhiko remotely, maybe Bas remotely, discussion, ??min)
