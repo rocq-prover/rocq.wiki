@@ -81,4 +81,5 @@ Participants
 * Yves Bertot (same as Maxime and Enrico)
 * Vincent Laporte
 * Andreas Lynge
+* Michael Soegtrop (remotely, partly)
 * ...
