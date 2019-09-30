@@ -1,6 +1,6 @@
 Goals:
 
-- Handle Prop/SProp/Type gracefully during elaboration, type-checking and elaboration.
+- Handle Prop/SProp/Type gracefully during elaboration, type-checking and extraction.
 - Generalize universe handling to allow new, separate hierarchies, e.g. for effectful type theories
 - Generalize universe polymorphism to sort polymorphism: allowing generic constructions that can be instantiated with Prop/SProp as well as predicative Types later on.
 
