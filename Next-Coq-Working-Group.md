@@ -3,7 +3,7 @@ Organization
 
 The next Coq Working Group will be held Salle du Conseil (Bât 34, room 404), on Nantes
 Campus on October 1st and 2nd 2019, [Google Maps](https://goo.gl/maps/CMdWnpeZSc9sSDTE7).
-See the [[WG Page|Coq-Working-Groups]] for information on all Coq Working Groups
+See the [[WG Page|Coq-Working-Groups]] for information on all Coq Working Groups.
 
   - Tuesday:
     
@@ -17,15 +17,23 @@ See the [[WG Page|Coq-Working-Groups]] for information on all Coq Working Groups
     Hugo won't be there on Tuesday.
     In the afternoon:
 
-    * 8.10 update (Vincent, Matthieu )
+    * 8.10 update - Vincent (??min), Matthieu (10min)
+    * 8.11 plans - Pierre-Marie, Matthieu (30min)
     * needs:discussion PRs
       Each PR to be discussed should have a discussion leader present
       (who looks at the PR and can present it in advance): 
       the goal is to remove the needs:discussion label at the end of 
       a (set) time, and either accept or reject each such PR.
       Add the PRs here so we can schedule.
+      https://github.com/coq/coq/labels/needs%3A%20discussion
 
-    * SProp + UIP (Gaëtan, PMP and Matthieu, hacking session)
+      + [10633](https://github.com/coq/coq/pull/10633) Ltac2 substitution - Pierre-Marie TBC
+      + [9897](https://github.com/coq/coq/pull/) Ignore the hidden boolean when comparing projections and fix micromega wrt projections - Vincent L TBC
+      + [10478](https://github.com/coq/coq/pull/10478) Remove "VARIABLE" object, Print All, Print Section, Inspect - Gaëtan TBC
+     
+    * SProp + UIP (Gaëtan, Pierre-Marie and Matthieu, hacking session)
+    * Moving from template to full universe-polymorphism in the stdlib
+      (Nicolas, Matthieu, anyone interested?, hacking session)
  
   Diner supported by the WG funding as well.
 
