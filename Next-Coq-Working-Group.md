@@ -17,27 +17,40 @@ Campus on October 1st and 2nd 2019, [Google Maps](https://goo.gl/maps/CMdWnpeZSc
     Hugo won't be there on Tuesday.
     In the afternoon:
 
-    - 8.10 update (Vincent)
-    - needs:discussion PRs
+    * 8.10 update (Vincent, Matthieu )
+    * needs:discussion PRs
       Each PR to be discussed should have a discussion leader present
       (who looks at the PR and can present it in advance): 
       the goal is to remove the needs:discussion label at the end of 
       a (set) time, and either accept or reject each such PR.
       Add the PRs here so we can schedule.
 
-    - SProp + UIP (Gaëtan, PMP and Matthieu, hacking session)
+    * SProp + UIP (Gaëtan, PMP and Matthieu, hacking session)
  
   Diner supported by the WG funding as well.
 
   - Wednesday:
 
-    * Multiverses / handling sorts (Gaëtan, PMP, Matthieu, Hugo, design working group)
+    10am:
+ 
+    * Multiverses / handling sorts (Gaëtan, PMP, Matthieu, Hugo, design working group, 30min discussion, 
+      led by Matthieu)
+ 
     * Reals (Vincent Semeria, Cyril and Kazuhiko remotely, maybe Bas remotely, discussion, ??min)
+
     * CI: tooling & allowed failures (Enrico, 20 minutes, mostly questions/requests for CI folks)
       What commit of upstream to test in the CI https://github.com/coq/coq/issues/6724
+
+    12-2pm: Lunch
+
+    * Coq Platform (Michael Soegtrop, 20min, remotely)
+
     * Ltac2 ? Binding ? (Hugo and PMP, discussion, maybe PMP can remind us exactly what Ltac2's semantics
       related to binding are in ??min)
-    * [CoqMT](https://hal.archives-ouvertes.fr/hal-01664457) reloaded (Maxime, Matthieu, Nicolas, Bas?, P-Y will be there in Nantes, design/planning working group)
+
+    * [CoqMT](https://hal.archives-ouvertes.fr/hal-01664457) reloaded (Maxime, Matthieu, Nicolas, Bas?, P-Y will be there in Nantes, design/planning working group, ??min)
+
+    * HoTT, Math-comp & Equations integrassion progress report (Andreas Lynge, Matthieu Sozeau, 10min)
 
    Alexis Saurin will be there
 
