@@ -28,7 +28,7 @@ See the [[WG Page|Coq-Working-Groups]] for information on all Coq Working Groups
       https://github.com/coq/coq/labels/needs%3A%20discussion
 
       + [10633](https://github.com/coq/coq/pull/10633) Ltac2 substitution - Pierre-Marie TBC (??min)
-      + [9897](https://github.com/coq/coq/pull/) Ignore the hidden boolean when comparing projections and fix micromega wrt projections - Vincent L TBC (??min)
+      + [9897](https://github.com/coq/coq/pull/9897) Ignore the hidden boolean when comparing projections and fix micromega wrt projections - Vincent L TBC (??min)
       + [10478](https://github.com/coq/coq/pull/10478) Remove "VARIABLE" object, Print All, Print Section, Inspect - Gaëtan TBC (??min)
      
     * SProp + UIP (Gaëtan, Pierre-Marie and Matthieu, hacking session)
