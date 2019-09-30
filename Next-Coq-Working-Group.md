@@ -22,8 +22,8 @@ See the [[WG Page|Coq-Working-Groups]] for information on all Coq Working Groups
     * needs:discussion PRs
       Each PR to be discussed should have a discussion leader present
       (who looks at the PR and can present it in advance): 
-      the goal is to remove the needs:discussion label at the end of 
-      a (set) time, and either accept or reject each such PR.
+      the goal is to come to a conclusion that allows removing 
+      the needs:discussion label at the end of a (set!) time.
       Add the PRs here so we can schedule.
       https://github.com/coq/coq/labels/needs%3A%20discussion
 
