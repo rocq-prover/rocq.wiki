@@ -3,7 +3,7 @@ Organization
 
 The next Coq Working Group will be held Salle du Conseil (Bât 34, room 404), on Nantes
 Campus on October 1st and 2nd 2019, [Google Maps](https://goo.gl/maps/CMdWnpeZSc9sSDTE7).
-
+See the [[WG Page|Coq-Working-Groups]] for information on all Coq Working Groups
 
   - Tuesday:
     
@@ -54,26 +54,6 @@ Campus on October 1st and 2nd 2019, [Google Maps](https://goo.gl/maps/CMdWnpeZSc
 
    Alexis Saurin will be there
 
-Some preliminary topics:
-
-- Coq OPAM vs OCaml's OPAM (who??)
-
-See the [[WG Page|Coq-Working-Groups]] for information on all Coq Working Groups
-
-# Postponed to next-next:
-- UI WG updates
-- features with implementation problems:
-  + `Let`
-  + `abstract`
-- Coq and OCaml multi-core
-- proof handling refactoring (part 2)
-- Coq Platform
-- Brief overview of plans for each developer?
-- development process: ownership, PR processing, topic branches`
-  + in particular how to improve merge speed? the assignee system is quite blocking in context of long-term efforts / refactoring
-  + some other large projects refuse to open the dev process due to these kind of issues
-<!-- END -->
-
 Participants
 ------------
 
@@ -96,3 +76,22 @@ Participants
 * Andreas Lynge
 * Michael Soegtrop (remotely, partly)
 * ...
+
+Draft topics:
+-------------
+
+- Coq OPAM vs OCaml's OPAM (who??)
+
+# Postponed to next-next:
+- UI WG updates
+- features with implementation problems:
+  + `Let`
+  + `abstract`
+- Coq and OCaml multi-core
+- proof handling refactoring (part 2)
+- Coq Platform
+- Brief overview of plans for each developer?
+- development process: ownership, PR processing, topic branches`
+  + in particular how to improve merge speed? the assignee system is quite blocking in context of long-term efforts / refactoring
+  + some other large projects refuse to open the dev process due to these kind of issues
+<!-- END -->
