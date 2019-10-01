@@ -8,6 +8,10 @@ As to roughly follow the 6-month release cycle, here is the proposed schedule:
 
 Hopefully, the release will even be out before Christmas!
 
-Some major changes are expected for that release: Ltac2, vos, primitive floats (tentatively)...
+Some major changes are expected for that release: Ltac2, vos, VSCoq support, primitive floats (tentatively)...
+
+Fixes:
+- Import/Export inconsistency fixes
+- Universes and the global env.
 
 The following issue can be used to track the release process: https://github.com/coq/coq/issues/?
