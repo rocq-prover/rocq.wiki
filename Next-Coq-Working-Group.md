@@ -74,7 +74,7 @@ Code d'accès	7733 (terminer par #)
 
     * [CoqMT](https://hal.archives-ouvertes.fr/hal-01664457) reloaded (Maxime, Matthieu, Nicolas, Bas?, P-Y will be there in Nantes, design/planning working group, ??min)
 
-    * HoTT, Math-comp & Equations integrassion progress report (Andreas Lynge, Matthieu Sozeau, 10min)
+    * HoTT, Math-comp & Equations integration progress report (Andreas Lynge, Matthieu Sozeau, 10min)
 
    Alexis Saurin will be there
 
