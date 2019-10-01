@@ -19,6 +19,7 @@ See the [[WG Page|Coq-Working-Groups]] for information on all Coq Working Groups
     In the afternoon:
 
     To connect to the visio:
+
 ```
 Connexion depuis un terminal individuel (Windows, OS X, tablette, smartphone ...)	http://desktop.visio.renater.fr/scopia?ID=726558***7733&autojoin
 Manuel d'installation de Scopia Desktop	doc_scopia_desktop-fr.pdf
@@ -28,6 +29,7 @@ SIP	sip:726558@195.98.238.109
 H.323	h323:726558@mgmt.visio.renater.fr
 Numéro de la conférence	726558 (terminer par #)
 Code d'accès	7733 (terminer par #)
+```
 
     * 8.10 update - Vincent (??min), Matthieu (10min)
     * 8.11 plans - Pierre-Marie, Matthieu (30min)
