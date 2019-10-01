@@ -5,6 +5,18 @@ The next Coq Working Group will be held Salle du Conseil (Bât 34, room 404), on
 Campus on October 1st and 2nd 2019, [Google Maps](https://goo.gl/maps/CMdWnpeZSc9sSDTE7).
 See the [[WG Page|Coq-Working-Groups]] for information on all Coq Working Groups.
 
+To connect to the visio:
+
+```
+Windows or Unix: http://desktop.visio.renater.fr/scopia?ID=726558***7733&autojoin
+IP	194.214.202.146
+Téléphone ou RNIS	+33 (0)9 88 83 00 07
+SIP	sip:726558@195.98.238.109
+H.323	h323:726558@mgmt.visio.renater.fr
+Numéro de la conférence	726558 (terminer par #)
+Code d'accès	7733 (terminer par #)
+```
+
 
   - Tuesday:
     
@@ -17,22 +29,7 @@ See the [[WG Page|Coq-Working-Groups]] for information on all Coq Working Groups
 
     Hugo won't be there on Tuesday.
     In the afternoon:
-
-    To connect to the visio:
-
-Connexion depuis un terminal individuel (Windows, OS X, tablette, smartphone ...)	```
-```
-http://desktop.visio.renater.fr/scopia?ID=726558***7733&autojoin
-```
-Manuel d'installation de Scopia Desktop	doc_scopia_desktop-fr.pdf
-IP	194.214.202.146
-Téléphone ou RNIS	+33 (0)9 88 83 00 07
-SIP	sip:726558@195.98.238.109
-H.323	h323:726558@mgmt.visio.renater.fr
-Numéro de la conférence	726558 (terminer par #)
-Code d'accès	7733 (terminer par #)
-
-
+   
     * 8.10 update - Vincent (??min), Matthieu (10min)
     * 8.11 plans - Pierre-Marie, Matthieu (30min)
     * needs:discussion PRs
