@@ -30,7 +30,7 @@ Code d'accès	7733 (terminer par #)
     Hugo won't be there on Tuesday.
     In the afternoon:
    
-    * 8.10 update - Vincent (??min), Matthieu (10min)
+    * 8.10 update - Vincent ([Notes](Notes-on-the-release-process-of-Coq-8.10)), Matthieu (10min)
     * 8.11 plans - Pierre-Marie, Matthieu (30min)
     * needs:discussion PRs
       Each PR to be discussed should have a discussion leader present
