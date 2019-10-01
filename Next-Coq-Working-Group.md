@@ -67,6 +67,8 @@ Code d'accès	7733 (terminer par #)
 
     * Coq Platform (Michael Soegtrop, 20min, remotely)
 
+    * Coq opam repository (current status of packages and test system, Guillaume Claret, 5min)
+
     * Ltac2 ? Binding ? (Hugo and PMP, discussion, maybe PMP can remind us exactly what Ltac2's semantics
       related to binding are in ??min)
 
@@ -97,6 +99,7 @@ Participants
 * Vincent Laporte
 * Andreas Lynge
 * Michael Soegtrop (remotely, partly)
+* Guillaume Claret
 * ...
 
 Draft topics:
