@@ -49,7 +49,7 @@ Code d'accès	7733 (terminer par #)
     * Moving from template to full universe-polymorphism in the stdlib
       (Nicolas, Matthieu, anyone interested?, hacking session)
  
-  Diner supported by the WG funding as well.
+  Diner supported by the WG funding as well: 7:30 pm at [La Cigale](https://www.lacigale.com/)
 
   - Wednesday:
 
