@@ -13,7 +13,7 @@ IP	194.214.202.146
 Téléphone ou RNIS	+33 (0)9 88 83 00 07
 SIP	sip:726558@195.98.238.109
 H.323	h323:726558@mgmt.visio.renater.fr
-Numéro de la conférence	726558 (terminer par #)
+Numéro de la conférence	728305 (terminer par #)
 Code d'accès	7733 (terminer par #)
 ```
 
