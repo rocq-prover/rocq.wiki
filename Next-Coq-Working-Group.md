@@ -78,8 +78,6 @@ Code d'accès	7733 (terminer par #)
 
     * Ltac2 ? Binding ? (Hugo and PMP, discussion, maybe PMP can remind us exactly what Ltac2's semantics related to binding are in ??min)
 
-   Alexis Saurin will be there
-
 Participants
 ------------
 
