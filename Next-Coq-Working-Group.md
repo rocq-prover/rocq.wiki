@@ -70,6 +70,7 @@ Code d'accès	7733 (terminer par #)
     * Coq opam repository (current status of packages and test system, Guillaume Claret, 5min)
         * test platform https://coq-bench.github.io/
         * Gitter channel for opam bugs https://gitter.im/coq/opam-bench-reports
+        * by Erik Martin-Dorel: setup free CI for personal projects on GitHub: https://github.com/coq-community/docker-coq/wiki/CI-setup
 
     * [CoqMT](https://hal.archives-ouvertes.fr/hal-01664457) reloaded (Maxime, Matthieu, Nicolas, Bas?, P-Y will be there in Nantes, design/planning working group, ??min)
 
