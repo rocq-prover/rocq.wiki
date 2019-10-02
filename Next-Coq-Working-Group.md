@@ -57,6 +57,8 @@ Code d'accès	7733 (terminer par #)
  
     * Multiple universe hierarchies / handling sorts (Gaëtan, PMP, Matthieu, Hugo, design working group, 30min discussion, led by Matthieu)
  
+      https://github.com/coq/coq/wiki/Multiple-Universe-Hierarchies
+
     * Reals (Vincent Semeria, Cyril and Kazuhiko remotely, maybe Bas remotely, discussion, 30min)
  
     * CI: tooling & allowed failures (Enrico, 20 minutes, mostly questions/requests for CI folks)
