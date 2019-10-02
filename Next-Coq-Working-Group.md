@@ -70,12 +70,11 @@ Code d'accès	7733 (terminer par #)
 
     * Coq opam repository (current status of packages and test system, Guillaume Claret, 5min)
 
-    * Ltac2 ? Binding ? (Hugo and PMP, discussion, maybe PMP can remind us exactly what Ltac2's semantics
-      related to binding are in ??min)
-
     * [CoqMT](https://hal.archives-ouvertes.fr/hal-01664457) reloaded (Maxime, Matthieu, Nicolas, Bas?, P-Y will be there in Nantes, design/planning working group, ??min)
 
     * HoTT, Math-comp & Equations integration progress report (Andreas Lynge, Matthieu Sozeau, 10min)
+
+    * Ltac2 ? Binding ? (Hugo and PMP, discussion, maybe PMP can remind us exactly what Ltac2's semantics related to binding are in ??min)
 
    Alexis Saurin will be there
 
