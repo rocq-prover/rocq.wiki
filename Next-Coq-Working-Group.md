@@ -60,7 +60,8 @@ Code d'accès	7733 (terminer par #)
       https://github.com/coq/coq/wiki/Multiple-Universe-Hierarchies
 
     * Reals (Vincent Semeria, Cyril and Kazuhiko remotely, maybe Bas remotely, discussion, 30min)
- 
+(example: https://github.com/coq-community/corn/blob/07f50fe978ee99774bb116f1a0111ae142fd1659/ftc/Rolle.v#L537) 
+
     * CI: tooling & allowed failures (Enrico, 20 minutes, mostly questions/requests for CI folks)
       What commit of upstream to test in the CI https://github.com/coq/coq/issues/6724
 
