@@ -109,6 +109,11 @@ Draft topics:
 
 - Coq OPAM vs OCaml's OPAM (who??)
 
+Links to presented information
+------------------------------
+
+- Coq platform: https://github.com/MSoegtropIMC/coq-platform/blob/master/charter.md
+
 # Postponed to next-next:
 - UI WG updates
 - features with implementation problems:
@@ -122,4 +127,5 @@ Draft topics:
   + in particular how to improve merge speed? the assignee system is quite blocking in context of long-term efforts / refactoring
   + some other large projects refuse to open the dev process due to these kind of issues
 - What commit of upstream to test in the CI https://github.com/coq/coq/issues/6724
+
 <!-- END -->
