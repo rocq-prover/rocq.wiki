@@ -8,7 +8,7 @@ See the [[WG Page|Coq-Working-Groups]] for information on all Coq Working Groups
 To connect to the visio:
 
 ```
-Windows or Unix: http://desktop.visio.renater.fr/scopia?ID= 728305***7733&autojoin
+Windows or Unix: http://desktop.visio.renater.fr/scopia?ID=728305***7733&autojoin
 IP	194.214.202.146
 Téléphone ou RNIS	+33 (0)9 88 83 00 07
 SIP	sip:726558@195.98.238.109
