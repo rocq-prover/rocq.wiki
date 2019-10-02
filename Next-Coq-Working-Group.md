@@ -55,11 +55,11 @@ Code d'accès	7733 (terminer par #)
 
     10am:
  
-    * Multiple universe hierarchies / handling sorts (Gaëtan, PMP, Matthieu, Hugo, design working group, 30min discussion, 
+     * Reals (Vincent Semeria, Cyril and Kazuhiko remotely, maybe Bas remotely, discussion, 30min)
+ 
+     * Multiple universe hierarchies / handling sorts (Gaëtan, PMP, Matthieu, Hugo, design working group, 30min discussion, 
       led by Matthieu)
  
-    * Reals (Vincent Semeria, Cyril and Kazuhiko remotely, maybe Bas remotely, discussion, ??min)
-
     * CI: tooling & allowed failures (Enrico, 20 minutes, mostly questions/requests for CI folks)
       What commit of upstream to test in the CI https://github.com/coq/coq/issues/6724
 
