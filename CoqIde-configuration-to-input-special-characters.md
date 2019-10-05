@@ -47,7 +47,7 @@ First solution, using the iBus input method:
 
 Alternatives:
 * you may use another input method editor such as SCIM.
-* you could type `<CONTROL><SHIFT>2200` to enter a forall in the script widow. 2200 is the hexadecimal code for forall in unicode charts and is encoded as in UTF-8. 2203 is for exists. See http://www.unicode.org for more codes.
+* you could type `<CONTROL><SHIFT>2200` to enter a forall in the script window. 2200 is the hexadecimal code for forall in unicode charts and is encoded as in UTF-8. 2203 is for exists. See http://www.unicode.org for more codes.
 * you could rebind `<AltGr>a` to forall and `<AltGr>e` to exists. Under X11, one can add those lines in the file `/.xmodmaprc`:
 
 ```
