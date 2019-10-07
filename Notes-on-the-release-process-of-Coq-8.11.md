@@ -1,4 +1,4 @@
-# Notes on the release process of Coq 8.10
+# Notes on the release process of Coq 8.11
 
 ## Time-based release cycle
 
