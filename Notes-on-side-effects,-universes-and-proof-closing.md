@@ -1,5 +1,7 @@
 In the hope of someday figuring out how to avoid universe double declarations and maybe even simplify close_proof.
 
+NB: this is using https://github.com/coq/coq/pull/10863 otherwise the universe state is even more complicated since we have to consider the seff_univs in the ustate separately
+
 Consider a monomorphic constant with a side effect:
 ~~~coq
 Set Printing Universes.
