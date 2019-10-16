@@ -8,6 +8,7 @@ Participants
 ------------
 
 * Matthieu Sozeau
+* Arthur Charguéraud (remotely)
 * PUT YOUR NAME here, for security reasons we must provide Inria with the list of non-Inria participants BEFORE
   the working group
 
@@ -16,6 +17,9 @@ Draft topics:
 
 ### Those were postponed to the next for the october working group (by Emilio I think)
 
+- voi/vos support (Arthur, Maxime, Emilio)
+- is it possible to dump a state from coqc when reaching an error, to allow loading this state into the IDE instantaneously? (Arthur)
+- mechanisms for loading hint data bases locally so that eauto use them by default (Arthur)
 - UI WG updates
 - features with implementation problems:
   + `Let`
