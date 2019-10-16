@@ -14,7 +14,8 @@ Participants
 Draft topics:
 -------------
 
-# Those were postponed to the next for the october working group (by Emilio I think)
+### Those were postponed to the next for the october working group (by Emilio I think)
+
 - UI WG updates
 - features with implementation problems:
   + `Let`
