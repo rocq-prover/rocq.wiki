@@ -14,4 +14,6 @@ Fixes:
 - Import/Export inconsistency fixes
 - Universes and the global env.
 
-The following issue can be used to track the release process: https://github.com/coq/coq/issues/?
+The following issue can be used to track the release process:
+  https://github.com/coq/coq/issues/10843
+
