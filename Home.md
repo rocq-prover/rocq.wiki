@@ -28,6 +28,12 @@ Coq official resources
 - [The Coq FAQ](The-Coq-FAQ)
 - The Coq IRC channel: `irc://irc.freenode.net/#coq`
 
+Coq informal resources
+======================
+
+- [Coq's sub-reddit](https://www.reddit.com/r/Coq/)
+- [Coq's stack overflow category](https://stackoverflow.com/questions/tagged/coq)
+
 Coq books and tutorials
 =======================
 
