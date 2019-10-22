@@ -15,6 +15,8 @@ Participants
 Draft topics:
 -------------
 
+- Deprecating coqdev in favor of https://coq.discourse.group/c/coq-development (Théo, 10-20 minutes)
+
 ### Those were postponed to the next for the october working group (by Emilio I think)
 
 - voi/vos support (Arthur, Maxime, Emilio)
