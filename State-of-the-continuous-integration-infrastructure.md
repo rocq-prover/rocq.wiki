@@ -4,6 +4,16 @@ You can use the label [`kind: ci-failure`](https://github.com/coq/coq/issues?q=i
 
 You can use the label [`kind: infrastructure`](https://github.com/coq/coq/issues?q=is%3Aopen+is%3Aissue+label%3A%22kind%3A+infrastructure%22) for more generic issues about the infrastructure, CI included.
 
+# 2019-11-08
+
+## Linux runner VM-07e3a7b9-6845-48d2-a942-2899dd2e5f73 lacks space on disk
+
+Running “docker system prune” as root freed 727 Mio.
+
+## Windows runners lack space on disk
+
+Who knows how to delete the files we no longer need?
+
 # 2019-09-23
 
 ## Linux runner VM-3227fa4a-7673-4b6a-9e0e-eae19cf1fa69 lacks space on disk
