@@ -1,7 +1,7 @@
 Organization
 ------------
 
-The next Coq Working Group will be held from December 4th and 5th at Inria Paris 
+The next Coq Working Group will be held from December 16th and 17th at Inria Paris 
 in room A226 (as usual, 10am-5pm each day).
 
 Participants
@@ -10,6 +10,7 @@ Participants
 * Matthieu Sozeau
 * Arthur Charguéraud (remotely)
 * Théo Zimmermann
+* Enrico Tassi
 * PUT YOUR NAME here, for security reasons we must provide Inria with the list of non-Inria participants BEFORE
   the working group
 
@@ -17,6 +18,7 @@ Draft topics:
 -------------
 
 - Deprecating coqdev in favor of https://coq.discourse.group/c/coq-development (Théo, 10-20 minutes)
+- Unmessing `Local` and `Global`: finding an actual design for a `#[scope]` attribute (Enrico, Maxime, Georges 45')
 
 ### Those were postponed to the next for the october working group (by Emilio I think)
 
