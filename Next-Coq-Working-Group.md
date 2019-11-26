@@ -18,7 +18,7 @@ Draft topics:
 -------------
 
 - Deprecating coqdev in favor of https://coq.discourse.group/c/coq-development (Théo, 10-20 minutes)
-- Unmessing `Local` and `Global`: finding an actual design for a `#[scope]` attribute (Enrico, Maxime, Georges 45')
+- Unmessing `Local` and `Global`: design a `#[scope]` attribute (Enrico, Maxime, Georges 45')
 
 ### Those were postponed to the next for the october working group (by Emilio I think)
 
