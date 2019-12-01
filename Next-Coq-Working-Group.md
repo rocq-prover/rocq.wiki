@@ -2,7 +2,7 @@ Organization
 ------------
 
 The next Coq Working Group will be held from December 16th and 17th at Inria Paris 
-in room A226 (as usual, 10am-5pm each day).
+in room A215 (as usual, 10am-5pm each day).
 
 Participants
 ------------
