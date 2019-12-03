@@ -11,7 +11,7 @@ Participants
 * Arthur Charguéraud (remotely)
 * Jim Fehrle (remotely in the late afternoon sessions)
 * Enrico Tassi
-* Théo Zimmermann̈́
+* Théo Zimmermann
 * Karl Palmskog (remotely for some topics)
 * PUT YOUR NAME here, for security reasons we must provide Inria with the list of non-Inria participants BEFORE
   the working group
