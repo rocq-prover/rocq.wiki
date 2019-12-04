@@ -23,18 +23,18 @@ Draft topics:
 
 - Deprecating coqdev in favor of https://coq.discourse.group/c/coq-development (Théo, 10-20 minutes)
 - Unmessing `Local` and `Global`: design a `#[scope]` attribute (Enrico, Maxime, Georges 45')
+- Incremental type-checking [Emilio, 30']
+- Coq and Machine Learning [Emilio, 30']
+- Coq and OCaml multi-core [Emilio, 20']
+- Maintainers update [Théo] (Emilio can help here too)
 
 ### Those were postponed to the next for the october working group (by Emilio I think)
 
-- voi/vos support (Arthur, Maxime, Emilio)
 - is it possible to dump a state from coqc when reaching an error, to allow loading this state into the IDE instantaneously? (Arthur)
 - mechanisms for loading hint data bases locally so that eauto use them by default (Arthur)
-- UI WG updates
 - features with implementation problems:
   + `Let`
   + `abstract`
-- Coq and OCaml multi-core
-- proof handling refactoring (part 2)
 - Coq Platform
 - development process: ownership, PR processing, topic branches`
   + in particular how to improve merge speed? the assignee system is quite blocking in context of long-term efforts / refactoring
