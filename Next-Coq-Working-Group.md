@@ -13,6 +13,7 @@ Participants
 * Enrico Tassi
 * Théo Zimmermann
 * Karl Palmskog (remotely for some topics)
+* Emilio J. Gallego Arias
 * PUT YOUR NAME here, for security reasons we must provide Inria with the list of non-Inria participants BEFORE
   the working group
 
