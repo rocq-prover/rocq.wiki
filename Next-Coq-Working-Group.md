@@ -14,6 +14,7 @@ Participants
 * Théo Zimmermann
 * Karl Palmskog (remotely for some topics)
 * Emilio J. Gallego Arias
+* Hugo Herbelin
 * PUT YOUR NAME here, for security reasons we must provide Inria with the list of non-Inria participants BEFORE
   the working group
 
@@ -38,3 +39,5 @@ Draft topics:
 - development process: ownership, PR processing, topic branches`
   + in particular how to improve merge speed? the assignee system is quite blocking in context of long-term efforts / refactoring
   + some other large projects refuse to open the dev process due to these kind of issues
+- if time permits, primitive projections for positive tuple types (Hugo)
+- if time permits, poll about corner cases in implicit arguments and notation (anonymous implicit arguments, inheritance of implicit arguments and scopes in notations, ...) (Hugo)
