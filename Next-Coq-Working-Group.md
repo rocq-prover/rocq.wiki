@@ -27,6 +27,8 @@ Draft topics:
 - Coq and Machine Learning [Emilio, 30']
 - Coq and OCaml multi-core [Emilio, 20']
 - Maintainers update [Théo] (Emilio can help here too)
+- Primitive projections for positive tuple types [Hugo, 10' on my side]
+- Poll about corner cases in implicit arguments and notation (anonymous implicit arguments, inheritance of implicit arguments and scopes in notations, ...) [Hugo, 10' on my side]
 
 ### Those were postponed to the next for the october working group (by Emilio I think)
 
@@ -39,8 +41,3 @@ Draft topics:
 - development process: ownership, PR processing, topic branches`
   + in particular how to improve merge speed? the assignee system is quite blocking in context of long-term efforts / refactoring
   + some other large projects refuse to open the dev process due to these kind of issues
-
-### Further topics
-
-- if time permits, primitive projections for positive tuple types (Hugo)
-- if time permits, poll about corner cases in implicit arguments and notation (anonymous implicit arguments, inheritance of implicit arguments and scopes in notations, ...) (Hugo)
