@@ -15,6 +15,7 @@ Participants
 * Karl Palmskog (remotely for some topics)
 * Emilio J. Gallego Arias
 * Hugo Herbelin
+* Joseph Bakouny (on Tuesday 17th)
 * PUT YOUR NAME here, for security reasons we must provide Inria with the list of non-Inria participants BEFORE
   the working group
 
@@ -29,6 +30,7 @@ Draft topics:
 - Maintainers update [Théo] (Emilio can help here too)
 - Primitive projections for positive tuple types [Hugo, 10' on my side]
 - Poll about corner cases in implicit arguments and notation (anonymous implicit arguments, inheritance of implicit arguments and scopes in notations, ...) [Hugo, 10' on my side]
+- Integrating Scala as a new extraction language for Coq, see [Scallina](https://github.com/JBakouny/Scallina) [Joseph, 10' on my side].
 
 ### Those were postponed to the next for the october working group (by Emilio I think)
 
