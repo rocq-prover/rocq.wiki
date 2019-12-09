@@ -16,6 +16,7 @@ Participants
 * Emilio J. Gallego Arias
 * Hugo Herbelin
 * Joseph Bakouny (on Tuesday 17th)
+* Gaëtan Gilbert (remote)
 * PUT YOUR NAME here, for security reasons we must provide Inria with the list of non-Inria participants BEFORE
   the working group
 
