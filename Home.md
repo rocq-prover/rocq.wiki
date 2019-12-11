@@ -55,6 +55,7 @@ Coq development
 ===============
 
 - [The Contributing Guide](https://github.com/coq/coq/blob/master/CONTRIBUTING.md#contributing-to-coq)
+- [Coq weekly Calls](Coq-Calls)
 - [Coq Working Groups](Coq-Working-Groups)
 - [The next Coq Working Group](Next-Coq-Working-Group)
 - [Ideas for the Google Summer of Code 2016](GoogleSummerOfCode)
