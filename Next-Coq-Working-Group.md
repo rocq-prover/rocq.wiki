@@ -36,6 +36,7 @@ Draft topics:
 - Poll about corner cases in implicit arguments and notation (anonymous implicit arguments, inheritance of implicit arguments and scopes in notations, ...) [Hugo, 10' on my side]
 - Integrating Scala as a new extraction language for Coq, see [Scallina](https://github.com/JBakouny/Scallina) [Joseph, 10' on my side].
 - Refactoring the refman [Théo and Matthieu, 30-45', as late as possible so that Jim can attend]
+- Open recursion pretyper [Pierre-Marie, 30']
 
 ### Those were postponed to the next for the october working group (by Emilio I think)
 
