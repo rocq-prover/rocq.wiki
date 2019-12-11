@@ -8,5 +8,6 @@
 - [Axioms that you might consider adding to Coq](CoqAndAxioms)
 
 ## Events
+- [Coq weekly Calls](Coq-Calls)
 - [Coq Working Groups](Coq-Working-Groups)
 - [Coq Users and Developers Workshops](CoqImplementorsWorkshop)
