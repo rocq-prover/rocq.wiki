@@ -24,6 +24,8 @@ Participants
 Draft topics:
 -------------
 
+- **important**: session with OCaml experts regarding compat with 8.10
+  + https://github.com/coq/coq/pull/11123 and https://github.com/coq/coq/pull/11102 (ocaml 4.10 compat)
 - Deprecating coqdev in favor of https://coq.discourse.group/c/coq-development (Théo, 10-20 minutes)
 - Unmessing `Local` and `Global`: design a `#[scope]` attribute (Enrico, Maxime, Georges 45')
 - Incremental type-checking [Emilio, 30']
