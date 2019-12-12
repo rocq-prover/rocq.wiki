@@ -1,8 +1,14 @@
 Organization
 ------------
 
-The next Coq Working Group will be held from December 16th and 17th at Inria Paris 
-in room A215 (as usual, 10am-5pm each day).
+The next Coq Working Group will be held on December 16th and 17th at Inria Paris 
+in room A215 on the 16th (not a  visio room, we'll use coq-working-group@visio.inria.fr) and C235 on the 17th 
+(with visio, see details below).
+
+Tentative Program
+-----------------
+
+
 
 Participants
 ------------
@@ -52,3 +58,8 @@ Draft topics:
 - development process: ownership, PR processing, topic branches`
   + in particular how to improve merge speed? the assignee system is quite blocking in context of long-term efforts / refactoring
   + some other large projects refuse to open the dev process due to these kind of issues
+
+### Visio details
+
+For the 17th:  "Visioconférence 10 (310#9136, visio.inria.fr)" <siege-visioconference_10@zimbra-local.inria.fr> (URI: 310@visio.inria.fr - PIN: 9136 - Tel: +33 4 92 38 77 88) 
+
