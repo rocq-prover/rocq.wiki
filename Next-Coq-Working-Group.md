@@ -45,6 +45,7 @@ Tentative Program
 
 - **important**: session with OCaml experts regarding compat with 8.10
   + https://github.com/coq/coq/pull/11123 and https://github.com/coq/coq/pull/11102 (ocaml 4.10 compat)
+  What are Jacques-Henri's, Gabriel availabilities?
 
 ### 4pm-5pm:
 - Maintainers update [Théo] (Emilio can help here too)
