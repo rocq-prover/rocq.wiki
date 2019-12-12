@@ -13,7 +13,7 @@ Participants
 * Enrico Tassi
 * Théo Zimmermann
 * Karl Palmskog (remotely for some topics)
-* Emilio J. Gallego Arias
+* Emilio J. Gallego Arias [not available Mon 16th 10:30--11:30]
 * Hugo Herbelin
 * Joseph Bakouny (on Tuesday 17th)
 * Gaëtan Gilbert (remote)
