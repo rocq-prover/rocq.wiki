@@ -24,9 +24,9 @@ Tentative Program
 
 
 
-# Tuesday the 17th
+## Tuesday the 17th
 
-10am-12pm:
+### 10am-12pm:
 
 - Unmessing `Local` and `Global`: design a `#[scope]` attribute (Enrico, Maxime, Georges 45')
 - Poll about corner cases in implicit arguments and notation (anonymous implicit arguments, inheritance of implicit arguments and scopes in notations, ...) [Hugo, 10' on my side]
@@ -34,11 +34,11 @@ Tentative Program
 - Coq and Machine Learning [Emilio, 30']
 - Coq and OCaml multi-core [Emilio, 20']
 
-12am-2pm:
+### 12am-2pm:
 
 - Lunch
 
-2pm-3.30pm:
+###  2pm-3.30pm:
 
 - Open recursion pretyper [Pierre-Marie, 30']
 - Integrating Scala as a new extraction language for Coq, see [Scallina](https://github.com/JBakouny/Scallina) [Joseph, 10' on my side].
@@ -46,7 +46,7 @@ Tentative Program
 - **important**: session with OCaml experts regarding compat with 8.10
   + https://github.com/coq/coq/pull/11123 and https://github.com/coq/coq/pull/11102 (ocaml 4.10 compat)
 
-4pm-5pm:
+### 4pm-5pm:
 - Maintainers update [Théo] (Emilio can help here too)
 - Refactoring the refman [Théo and Matthieu, 30-45', as late as possible so that Jim can attend]
 
