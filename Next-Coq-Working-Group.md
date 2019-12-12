@@ -20,6 +20,7 @@ Participants
 * Anton Trunov (remote)
 * Pierre-Marie (maybe remote)
 * Vasily Pestun
+* Maxime Dénès
 * PUT YOUR NAME here, for security reasons we must provide Inria with the list of non-Inria participants BEFORE
   the working group
 
