@@ -10,19 +10,22 @@ Tentative Program
 ## Monday the 16th
 
 ### 10am
+
+- Open recursion pretyper [Pierre-Marie, 30']
 - Deprecating coqdev in favor of https://coq.discourse.group/c/coq-development (Théo, 10-20 minutes)
-- Incremental type-checking [Emilio, 30']
+- needs:discussion PRs
 
 ### 12.30-2.30pm
+
  Lunch
 
-###  2.30-3.30pm
+###  2.30-4pm
 
   Armaël Guéneau's PhD defense at Inria Paris.
 
-### 3.30-5pm
+## 4...
 
-
+  Hacking session, afterwork+diner in Paris
 
 ## Tuesday the 17th
 
@@ -32,7 +35,6 @@ Tentative Program
 - Poll about corner cases in implicit arguments and notation (anonymous implicit arguments, inheritance of implicit arguments and scopes in notations, ...) [Hugo, 10' on my side]
 - Primitive projections for positive tuple types [Hugo, 10' on my side]
 - Coq and Machine Learning [Emilio, 30']
-- Coq and OCaml multi-core [Emilio, 20']
 
 ### 12am-2pm:
 
@@ -40,8 +42,9 @@ Tentative Program
 
 ###  2pm-3.30pm:
 
-- Open recursion pretyper [Pierre-Marie, 30']
 - Integrating Scala as a new extraction language for Coq, see [Scallina](https://github.com/JBakouny/Scallina) [Joseph, 10' on my side].
+- Coq and OCaml multi-core [Emilio, 20']
+- Incremental type-checking [Emilio, 30']
 
 - **important**: session with OCaml experts regarding compat with 8.10
   + https://github.com/coq/coq/pull/11123 and https://github.com/coq/coq/pull/11102 (ocaml 4.10 compat)
