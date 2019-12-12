@@ -2,13 +2,53 @@ Organization
 ------------
 
 The next Coq Working Group will be held on December 16th and 17th at Inria Paris 
-in room A215 on the 16th (not a  visio room, we'll use coq-working-group@visio.inria.fr) and C235 on the 17th 
-(with visio, see details below).
+in room A215 on the 16th and C235 on the 17th (see details below for joining the visio calls).
 
 Tentative Program
 -----------------
 
+## Monday the 16th
 
+### 10am
+- Deprecating coqdev in favor of https://coq.discourse.group/c/coq-development (Théo, 10-20 minutes)
+- Incremental type-checking [Emilio, 30']
+
+### 12.30-2.30pm
+ Lunch
+
+###  2.30-3.30pm
+
+  Armaël Guéneau's PhD defense at Inria Paris.
+
+### 3.30-5pm
+
+
+
+# Tuesday the 17th
+
+10am-12pm:
+
+- Unmessing `Local` and `Global`: design a `#[scope]` attribute (Enrico, Maxime, Georges 45')
+- Poll about corner cases in implicit arguments and notation (anonymous implicit arguments, inheritance of implicit arguments and scopes in notations, ...) [Hugo, 10' on my side]
+- Primitive projections for positive tuple types [Hugo, 10' on my side]
+- Coq and Machine Learning [Emilio, 30']
+- Coq and OCaml multi-core [Emilio, 20']
+
+12am-2pm:
+
+- Lunch
+
+2pm-3.30pm:
+
+- Open recursion pretyper [Pierre-Marie, 30']
+- Integrating Scala as a new extraction language for Coq, see [Scallina](https://github.com/JBakouny/Scallina) [Joseph, 10' on my side].
+
+- **important**: session with OCaml experts regarding compat with 8.10
+  + https://github.com/coq/coq/pull/11123 and https://github.com/coq/coq/pull/11102 (ocaml 4.10 compat)
+
+4pm-5pm:
+- Maintainers update [Théo] (Emilio can help here too)
+- Refactoring the refman [Théo and Matthieu, 30-45', as late as possible so that Jim can attend]
 
 Participants
 ------------
@@ -33,19 +73,6 @@ Participants
 Draft topics:
 -------------
 
-- **important**: session with OCaml experts regarding compat with 8.10
-  + https://github.com/coq/coq/pull/11123 and https://github.com/coq/coq/pull/11102 (ocaml 4.10 compat)
-- Deprecating coqdev in favor of https://coq.discourse.group/c/coq-development (Théo, 10-20 minutes)
-- Unmessing `Local` and `Global`: design a `#[scope]` attribute (Enrico, Maxime, Georges 45')
-- Incremental type-checking [Emilio, 30']
-- Coq and Machine Learning [Emilio, 30']
-- Coq and OCaml multi-core [Emilio, 20']
-- Maintainers update [Théo] (Emilio can help here too)
-- Primitive projections for positive tuple types [Hugo, 10' on my side]
-- Poll about corner cases in implicit arguments and notation (anonymous implicit arguments, inheritance of implicit arguments and scopes in notations, ...) [Hugo, 10' on my side]
-- Integrating Scala as a new extraction language for Coq, see [Scallina](https://github.com/JBakouny/Scallina) [Joseph, 10' on my side].
-- Refactoring the refman [Théo and Matthieu, 30-45', as late as possible so that Jim can attend]
-- Open recursion pretyper [Pierre-Marie, 30']
 
 ### Those were postponed to the next for the october working group (by Emilio I think)
 
@@ -61,5 +88,6 @@ Draft topics:
 
 ### Visio details
 
+For the 16th: we'll use coq-working-group1@visio.inria.fr
 For the 17th:  "Visioconférence 10 (310#9136, visio.inria.fr)" <siege-visioconference_10@zimbra-local.inria.fr> (URI: 310@visio.inria.fr - PIN: 9136 - Tel: +33 4 92 38 77 88) 
 
