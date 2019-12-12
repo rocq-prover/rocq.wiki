@@ -19,6 +19,7 @@ Participants
 * Gaëtan Gilbert (remote)
 * Anton Trunov (remote)
 * Pierre-Marie (maybe remote)
+* Vasily Pestun
 * PUT YOUR NAME here, for security reasons we must provide Inria with the list of non-Inria participants BEFORE
   the working group
 
