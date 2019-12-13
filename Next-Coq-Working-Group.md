@@ -9,7 +9,7 @@ in room A215 on the 16th and C235 on the 17th (see details below for joining the
 ### 10am
 
 - Open recursion pretyper [Pierre-Marie, 30']
-- Deprecating coqdev in favor of https://coq.discourse.group/c/coq-development (Théo, 10-20 minutes)
+- Maintainers update [Théo] (Emilio can help here too)
 - needs:discussion PRs
 - 
 
@@ -29,10 +29,13 @@ in room A215 on the 16th and C235 on the 17th (see details below for joining the
 
 ### 10am-12pm:
 
-- ~Unmessing `Local` and `Global`: design a `#[scope]` attribute (Enrico, Maxime, Georges 45')~
+- **important**: session with OCaml experts regarding compat with 8.10
+  + https://github.com/coq/coq/pull/11123 and https://github.com/coq/coq/pull/11102 (ocaml 4.10 compat)
+  What are Jacques-Henri's, Gabriel availabilities?
 - Poll about corner cases in implicit arguments and notation (anonymous implicit arguments, inheritance of implicit arguments and scopes in notations, ...) [Hugo, 10' on my side]
 - Primitive projections for positive tuple types [Hugo, 10' on my side]
-- Coq and Machine Learning [Emilio, 30']
+- Coq and OCaml multi-core [Emilio, 20']
+- Incremental type-checking [Emilio, 30']
 
 ### 12am-2pm:
 
@@ -41,15 +44,10 @@ in room A215 on the 16th and C235 on the 17th (see details below for joining the
 ###  2pm-3.30pm:
 
 - Integrating Scala as a new extraction language for Coq, see [Scallina](https://github.com/JBakouny/Scallina) [Joseph, 10' on my side].
-- Coq and OCaml multi-core [Emilio, 20']
-- Incremental type-checking [Emilio, 30']
-
-- **important**: session with OCaml experts regarding compat with 8.10
-  + https://github.com/coq/coq/pull/11123 and https://github.com/coq/coq/pull/11102 (ocaml 4.10 compat)
-  What are Jacques-Henri's, Gabriel availabilities?
+- Coq and Machine Learning [Emilio, 30']
 
 ### 4pm-5pm:
-- Maintainers update [Théo] (Emilio can help here too)
+- Deprecating coqdev in favor of https://coq.discourse.group/c/coq-development (Théo, 10-20 minutes)
 - Refactoring the refman [Théo and Matthieu, 30-45', as late as possible so that Jim can attend]
 
 Participants
