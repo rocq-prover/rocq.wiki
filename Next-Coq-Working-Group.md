@@ -11,6 +11,7 @@ in room A215 on the 16th and C235 on the 17th (see details below for joining the
 - Open recursion pretyper [Pierre-Marie, 30']
 - Deprecating coqdev in favor of https://coq.discourse.group/c/coq-development (Théo, 10-20 minutes)
 - needs:discussion PRs
+- 
 
 ### 12.30-2.30pm
 
@@ -28,7 +29,7 @@ in room A215 on the 16th and C235 on the 17th (see details below for joining the
 
 ### 10am-12pm:
 
-- Unmessing `Local` and `Global`: design a `#[scope]` attribute (Enrico, Maxime, Georges 45')
+- ~Unmessing `Local` and `Global`: design a `#[scope]` attribute (Enrico, Maxime, Georges 45')~
 - Poll about corner cases in implicit arguments and notation (anonymous implicit arguments, inheritance of implicit arguments and scopes in notations, ...) [Hugo, 10' on my side]
 - Primitive projections for positive tuple types [Hugo, 10' on my side]
 - Coq and Machine Learning [Emilio, 30']
