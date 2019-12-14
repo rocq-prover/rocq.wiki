@@ -36,6 +36,7 @@ in room A215 on the 16th and C235 on the 17th (see details below for joining the
 - Primitive projections for positive tuple types [Hugo, 10' on my side]
 - Coq and OCaml multi-core [Emilio, 20']
 - Incremental type-checking [Emilio, 30']
+- Status of Coq build automation [Karl, 10']
 
 ### 12am-2pm:
 
