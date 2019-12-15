@@ -29,7 +29,7 @@ in room A215 on the 16th and C235 on the 17th (see details below for joining the
 
 ### 10am-12pm:
 
-- **important**: session with OCaml experts regarding compat with 8.10
+- **important**: session with OCaml experts regarding compat with 4.10
   + https://github.com/coq/coq/pull/11123 and https://github.com/coq/coq/pull/11102 (ocaml 4.10 compat)
   What are Jacques-Henri's, Gabriel availabilities?
 - Poll about corner cases in implicit arguments and notation (anonymous implicit arguments, inheritance of implicit arguments and scopes in notations, ...) [Hugo, 10' on my side]
