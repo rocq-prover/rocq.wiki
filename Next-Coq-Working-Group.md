@@ -8,9 +8,9 @@ in room A215 on the 16th and C235 on the 17th (see details below for joining the
 
 ### 10am
 
-- Open recursion pretyper [Pierre-Marie, 30']
 - Maintainers update [Théo] (Emilio can help here too)
 - needs:discussion PRs
+- Open recursion pretyper [Pierre-Marie, 30']
 - 
 
 ### 12.30-2.30pm
