@@ -90,5 +90,6 @@ Draft topics:
 ### Visio details
 
 For the 16th: we'll use coq-working-group1@visio.inria.fr
+
 For the 17th:  "Visioconférence 10 (310#9136, visio.inria.fr)" <siege-visioconference_10@zimbra-local.inria.fr> (URI: 310@visio.inria.fr - PIN: 9136 - Tel: +33 4 92 38 77 88) 
 
