@@ -30,8 +30,6 @@ in room A215 on the 16th and C235 on the 17th (see details below for joining the
 - **important**: session with OCaml experts regarding compat with 4.10
   + https://github.com/coq/coq/pull/11123 and https://github.com/coq/coq/pull/11102 (ocaml 4.10 compat)
   What are Jacques-Henri's, Gabriel availabilities?
-- Poll about corner cases in implicit arguments and notation (anonymous implicit arguments, inheritance of implicit arguments and scopes in notations, ...) [Hugo, 10' on my side]
-- Primitive projections for positive tuple types [Hugo, 10' on my side]
 - Coq and OCaml multi-core [Emilio, 20']
 - Incremental type-checking [Emilio, 30']
 - Status of build automation for Coq projects [Karl, 10']
@@ -44,6 +42,8 @@ in room A215 on the 16th and C235 on the 17th (see details below for joining the
 
 - Integrating Scala as a new extraction language for Coq, see [Scallina](https://github.com/JBakouny/Scallina) [Joseph, 10' on my side].
 - Coq and Machine Learning [Emilio, 30']
+- Poll about corner cases in implicit arguments and notation (anonymous implicit arguments, inheritance of implicit arguments and scopes in notations, ...) [Hugo, 10' on my side]
+- Primitive projections for positive tuple types [Hugo, 10' on my side]
 
 ### 4pm-5pm:
 - Deprecating coqdev in favor of https://coq.discourse.group/c/coq-development (Théo, 10-20 minutes)
