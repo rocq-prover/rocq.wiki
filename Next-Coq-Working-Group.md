@@ -20,7 +20,8 @@ in room A215 on the 16th and C235 on the 17th (see details below for joining the
 
 ## 4...
 
-  Hacking session, afterwork+diner in Paris
+  Hacking session, afterwork+diner in Paris at l’Encrier 55 Rue Traversière, 75012 Paris, at 7.30pm
+
 Vous êtes invité à la réunion en ligne "Coq Working Group".
 
 ### Pour rejoindre :
@@ -108,4 +109,3 @@ Draft topics:
 For the 16th: we'll use coq-working-group1@visio.inria.fr
 
 For the 17th:  "Visioconférence 10 (310#9136, visio.inria.fr)" <siege-visioconference_10@zimbra-local.inria.fr> (URI: 310@visio.inria.fr - PIN: 9136 - Tel: +33 4 92 38 77 88) 
-
