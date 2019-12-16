@@ -23,7 +23,7 @@ in room A215 on the 16th and C235 on the 17th (see details below for joining the
   Hacking session, afterwork+diner in Paris
 Vous êtes invité à la réunion en ligne "Coq Working Group".
 
-Pour rejoindre :
+### Pour rejoindre :
 - connectez-vous sur https://visio.inria.fr (<login>@inria.fr) puis "Se réunir" : coq.working.group1@visio.inria.fr
 - pour les externes https://visio.inria.fr/invited.sf?secret=urgS9wQBS8sNCXh6ngmXmA&id=708506050
 - depuis un terminal de visioconférence : appelez visio.inria.fr puis entrez le numéro de la conférence : 708506050#
