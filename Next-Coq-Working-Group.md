@@ -8,10 +8,7 @@ in room A215 on the 16th and C235 on the 17th (see details below for joining the
 
 ### 10am
 
-- Maintainers update [Théo] (Emilio can help here too)
-- needs:discussion PRs
-- Open recursion pretyper [Pierre-Marie, 30']
-- 
+- Maintainers update [Théo]
 
 ### 12.30-2.30pm
 
@@ -29,6 +26,7 @@ in room A215 on the 16th and C235 on the 17th (see details below for joining the
 
 ### 10am-12pm:
 
+- Open recursion pretyper [Pierre-Marie, 30']
 - **important**: session with OCaml experts regarding compat with 4.10
   + https://github.com/coq/coq/pull/11123 and https://github.com/coq/coq/pull/11102 (ocaml 4.10 compat)
   What are Jacques-Henri's, Gabriel availabilities?
@@ -50,6 +48,7 @@ in room A215 on the 16th and C235 on the 17th (see details below for joining the
 ### 4pm-5pm:
 - Deprecating coqdev in favor of https://coq.discourse.group/c/coq-development (Théo, 10-20 minutes)
 - Refactoring the refman [Théo and Matthieu, 30-45', as late as possible so that Jim can attend]
+- needs:discussion PRs
 
 Participants
 ------------
