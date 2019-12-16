@@ -21,6 +21,23 @@ in room A215 on the 16th and C235 on the 17th (see details below for joining the
 ## 4...
 
   Hacking session, afterwork+diner in Paris
+Vous êtes invité à la réunion en ligne "Coq Working Group".
+
+Pour rejoindre :
+- connectez-vous sur https://visio.inria.fr (<login>@inria.fr) puis "Se réunir" : coq.working.group1@visio.inria.fr
+- pour les externes https://visio.inria.fr/invited.sf?secret=urgS9wQBS8sNCXh6ngmXmA&id=708506050
+- depuis un terminal de visioconférence : appelez visio.inria.fr puis entrez le numéro de la conférence : 708506050#
+- par téléphone : +33 4 92 38 77 88 (77788), puis entrez 708506050#
+
+----
+
+You're invited to "Coq Working Group" online meeting.
+
+To join :
+- connect to https://visio.inria.fr (<login>@inria.fr) and "Meet" : coq.working.group1@visio.inria.fr
+- for external collaborators : https://visio.inria.fr/invited.sf?secret=urgS9wQBS8sNCXh6ngmXmA&id=708506050
+- from a visioconference endpoint : call visio.inria.fr then enter the call ID : 708506050#
+- phone: +33 4 92 38 77 88 (77788), then enter 708506050#
 
 ## Tuesday the 17th
 
