@@ -11,3 +11,5 @@
 - [Coq *weekly* Calls](Coq-Calls)
 - [Coq *monthly* Working Groups](Coq-Working-Groups)
 - [Coq *yearly* Users and Developers Workshops](CoqImplementorsWorkshop)
+
+<!-- newlines are nice for git diff -->
