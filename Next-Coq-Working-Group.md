@@ -26,6 +26,7 @@ in room A215 on the 16th and C235 on the 17th (see details below for joining the
 
 ### 10am-12pm:
 
+- Next Coq IW, we may need to act now [Emilio, 2']
 - Open recursion pretyper [Pierre-Marie, 30']
 - Coq and Machine Learning [Emilio, 30']
 - Incremental type-checking [Emilio, 30']
