@@ -1,6 +1,6 @@
 ## Coordinator of the development team
 
-- **Matthieu Sozeau**, Inria, Nantes [up-to-date as of 2019-12-17]:
+- **Matthieu Sozeau** (@mattam82), Inria, Nantes [up-to-date as of 2019-12-17]:
 
   - member of the code of conduct enforcement team
 
@@ -18,7 +18,7 @@
 
 ## Core developers
 
-- **Yves Bertot**, Inria, Sophia-Antipolis [up-to-date as of ?]:
+- **Yves Bertot** (@ybertot), Inria, Sophia-Antipolis [up-to-date as of ?]:
 
   - chairman of the Coq consortium
 
@@ -26,19 +26,19 @@
 
   - *currently working on*: advancing the Coq consortium
 
-- **Maxime Dénès**, Inria, Sophia-Antipolis [up-to-date as of ?]:
+- **Maxime Dénès** (@maximedenes), Inria, Sophia-Antipolis [up-to-date as of ?]:
 
   - engineer of the Coq consortium
 
-- **Emilio Gallego**, Inria, Paris [up-to-date as of ?]:
+- **Emilio Gallego** (@ejgallego), Inria, Paris [up-to-date as of ?]:
 
-- **Gaëtan Gilbert**, Inria, Nantes [up-to-date as of ?]:
+- **Gaëtan Gilbert** (@SkySkimmer), Inria, Nantes [up-to-date as of ?]:
 
   - engineer of the Coq consortium (starting Feb. 2020)
 
   - *worked previously on / expertise on*: SProp
 
-- **Hugo Herbelin**, Inria, Paris [up-to-date as of ?]:
+- **Hugo Herbelin** (@herbelin), Inria, Paris [up-to-date as of ?]:
 
   - former coordinator of the development team
 
@@ -48,18 +48,18 @@
 
     - Hugo Moeneclaey (PhD student):
 
-- **Guillaume Melquiond**, Inria, Saclay [up-to-date as of ?]:
+- **Guillaume Melquiond** (@silene), Inria, Saclay [up-to-date as of ?]:
 
-- **Pierre-Marie Pédrot**, Inria, Nantes [up-to-date as of ?]:
+- **Pierre-Marie Pédrot** (@ppedrot), Inria, Nantes [up-to-date as of ?]:
 
-- **Enrico Tassi**, Inria, Sophia-Antipolis [up-to-date as of ?]:
+- **Enrico Tassi** (@gares), Inria, Sophia-Antipolis [up-to-date as of ?]:
 
-- **Théo Zimmermann**, Inria, Paris [up-to-date as of 2019-12-17]:
+- **Théo Zimmermann** (@Zimmi48), Inria, Paris [up-to-date as of 2019-12-17]:
 
   - *currently working on*: software engineering aspects of the Coq development, coq-community, documentation maintenance
 
 ## Active contributors (to Coq and related projects)
 
-- **Karl Palmskog**, KTH, Stockholm:
+- **Karl Palmskog** (@palmskog), KTH, Stockholm:
 
 ## Past contributors
