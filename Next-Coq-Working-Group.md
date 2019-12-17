@@ -30,7 +30,6 @@ in room A215 on the 16th and C235 on the 17th (see details below for joining the
 - Open recursion pretyper [Pierre-Marie, 30']
 - Coq and Machine Learning [Emilio, 30']
 - Incremental type-checking [Emilio, 30']
-- Status of build automation for Coq projects [Karl, 10']
 
 ### 12am-2pm:
 
@@ -39,6 +38,7 @@ in room A215 on the 16th and C235 on the 17th (see details below for joining the
 ###  2pm-3.30pm:
 
 - Coq and OCaml [Emilio 15', GMM 15']
+- Status of build automation for Coq projects [Karl, 10']
 - Integrating Scala as a new extraction language for Coq, see [Scallina](https://github.com/JBakouny/Scallina) [Joseph, 10' on my side].
 - Poll about corner cases in implicit arguments and notation (anonymous implicit arguments, inheritance of implicit arguments and scopes in notations, ...) [Hugo, 10' on my side]
 - Primitive projections for positive tuple types [Hugo, 10' on my side]
