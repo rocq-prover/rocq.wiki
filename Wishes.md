@@ -8,16 +8,15 @@ Syntax of terms
 
 ### Support for custom numeral notations
 
-A possible approach for printing terms of some type T as numerals is to provide two functions:
-
--   A Coq term of type `Z -> option T` which is used for parsing and which returns the closed term of type T corresponding to an integer (if interpretable, i.e., if T denotes e.g. positive numbers, the function will return None on negative numbers)
--   an Ltac function which analyzes if a term is closed expression in `T` and returns the corresponding term in `Z` if it is. It fails otherwise.
+Granted in [PR #8064](https://github.com/coq/coq/pull/8064), later extended to custom string notations.
 
 ### Support for specific constr grammar entries
 
+Granted in [PR #8115](https://github.com/coq/coq/pull/8115).
+
 ### A more expressive language for Coq binders
 
-Note: The 2nd and 3rd examples are available from Coq 8.6.
+Note: The 2nd and 3rd examples are available from Coq 8.6 thanks to [PR #142](https://github.com/coq/coq/pull/142).
 
 The notion of binders could be more general than it is. For instance it would be convenient to be able to write
 
