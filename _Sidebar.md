@@ -9,5 +9,5 @@
 
 ## Events
 - [Coq weekly Calls](Coq-Calls)
-- [Coq Working Groups](Coq-Working-Groups)
-- [Coq Users and Developers Workshops](CoqImplementorsWorkshop)
+- [Coq monthly Working Groups](Coq-Working-Groups)
+- [Coq yearly Users and Developers Workshops](CoqImplementorsWorkshop)
