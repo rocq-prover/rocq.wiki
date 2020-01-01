@@ -4,9 +4,9 @@
 
 Tentative schedule:
 
-  - November 1st: branch `v8.11`
-  - December 1st: version 8.11+β1
-  - January 1st: release
+  - November 1st, 2019: branch `v8.11`
+  - December 1st, 2019: version 8.11+β1
+  - January 1st, 2020: release
 
 ## Items to include in the release
 
