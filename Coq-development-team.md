@@ -10,9 +10,7 @@
 
   - *current students*:
 
-    - Antoine Allioux (PhD student): opetopes and homotopy type theory 
-
-    - Gaëtan Gilbert (PhD student, defense on 2019-12-20): SProp
+    - Antoine Allioux (PhD student): opetopes and homotopy type theory
 
     - Théo Winterhalter (PhD student): meta-theory of type theories
 
