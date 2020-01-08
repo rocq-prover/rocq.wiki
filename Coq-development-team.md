@@ -96,7 +96,7 @@
 
 - **Laurent Théry** (@thery), Inria, Sophia-Antipolis, France
 
-- **Anton Trunov** (@anton-trunov)
+- **Anton Trunov** (@anton-trunov), Zilliqa Research, Saint Petersburg, Russia
 
 - **Xia Li-yao** (@Lysxia), University of Pennsylvania, Philadelphia, PA, USA
 
