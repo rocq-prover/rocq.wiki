@@ -32,8 +32,6 @@
 
 - **Gaëtan Gilbert** (@SkySkimmer), Inria, Nantes, France [up-to-date as of ?]:
 
-  - engineer of the Coq consortium (starting Feb. 2020)
-
   - *worked previously on / expertise on*: SProp
 
 - **Hugo Herbelin** (@herbelin), Inria, Paris, France [up-to-date as of ?]:
