@@ -66,39 +66,39 @@
 
 - **Frédéric Besson** (@fajb)
 
-- **Cyril Cohen** (@CohenCyril), Inria, Sophia-Antipolis, France
+- **Cyril Cohen** (@CohenCyril), Inria, Sophia-Antipolis, France [up-to-date as of 2020-01-08]
 
 - **Pierre Corbineau** (@PierreCorbineau)
 
-- **Pierre Courtieu** (@Matafou), CNAM, Paris, France
+- **Pierre Courtieu** (@Matafou), CNAM, Paris, France [up-to-date as of 2020-01-08]
 
 - **Jim Fehrle** (@jfehrle)
 
 - **Julien Forest** (@forestjulien)
 
-- **Georges Gonthier** (@ggonthier), Inria, Saclay, France
+- **Georges Gonthier** (@ggonthier), Inria, Saclay, France [up-to-date as of 2020-01-08]
 
 - **Benjamin Grégoire** (@bgregoir)
 
-- **Jason Gross** (@JasonGross), MIT, Cambridge, MA, USA
+- **Jason Gross** (@JasonGross), MIT, Cambridge, MA, USA [up-to-date as of 2020-01-08]
 
-- **Assia Mahboubi** (@amahboubi), Inria, Nantes, France
+- **Assia Mahboubi** (@amahboubi), Inria, Nantes, France [up-to-date as of 2020-01-08]
 
-- **Clément Pit-Claudel** (@cpitclaudel), MIT, Cambridge, MA, USA
+- **Clément Pit-Claudel** (@cpitclaudel), MIT, Cambridge, MA, USA [up-to-date as of 2020-01-08]
 
 - **Kazuhiko Sakaguchi** (@pi8027)
 
 - **Vincent Semeria** (@VincentSe)
 
-- **Michael Soegtrop** (@MSoegtropIMC), Apple, Munich, Germany
+- **Michael Soegtrop** (@MSoegtropIMC), Apple, Munich, Germany [up-to-date as of 2020-01-08]
 
-- **Arnaud Spiwack** (@aspiwack), Tweag.io, Paris, France
+- **Arnaud Spiwack** (@aspiwack), Tweag.io, Paris, France [up-to-date as of 2020-01-08]
 
-- **Laurent Théry** (@thery), Inria, Sophia-Antipolis, France
+- **Laurent Théry** (@thery), Inria, Sophia-Antipolis, France [up-to-date as of 2020-01-08]
 
-- **Anton Trunov** (@anton-trunov), Zilliqa Research, Saint Petersburg, Russia
+- **Anton Trunov** (@anton-trunov), Zilliqa Research, Saint Petersburg, Russia [up-to-date as of 2020-01-08]
 
-- **Xia Li-yao** (@Lysxia), University of Pennsylvania, Philadelphia, PA, USA
+- **Xia Li-yao** (@Lysxia), University of Pennsylvania, Philadelphia, PA, USA [up-to-date as of 2020-01-08]
 
 ## Active contributors (to Coq and related projects)
 
