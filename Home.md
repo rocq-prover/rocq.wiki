@@ -93,6 +93,7 @@ A non-exhaustive list of Coq libraries that are being used by other people than 
 - [ExtLib](https://github.com/coq-ext-lib/coq-ext-lib): a collection of theories and plugins that may be useful in other Coq developments.
 - [CoLoR](http://color.inria.fr): a library on rewriting theory, lambda-calculus and termination, with sub-libraries on common data structures extending the Coq standard library (especially on vectors)
 - [Coq-std++](https://gitlab.mpi-sws.org/iris/stdpp): an extended "Standard Library" for Coq
+- [Alternative “Standard” Libraries](https://github.com/coq/stdlib2/wiki/Other-%22standard%22-libraries): list and descriptions of alternative standard libraries
 
 (to be completed)
 
