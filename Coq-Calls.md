@@ -6,9 +6,7 @@ List of Calls:
 
 Format for the page is `YYYY-MM-DD.md`:
 
-- Next call to be determined, topics:
-  + "Please release the documentation under a DFSG-compatible way"
-    https://github.com/coq/coq/issues/8774
+- [Coq-Call-2020-01-22](Coq-Call-2020-01-22)
 - [Coq-Call-2020-01-15](Coq-Call-2020-01-15)
 - [Coq-Call-2019-12-11](Coq-Call-2019-12-11)
 - [Coq-Call-2019-12-04](Coq-Call-2019-12-04)
