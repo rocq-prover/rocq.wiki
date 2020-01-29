@@ -26,6 +26,7 @@ Coq official resources
 - [The Coq bug tracker](https://github.com/coq/coq/issues)
 - [The Coq gitter (web chat)](https://gitter.im/coq/coq)
 - [The Coq FAQ](The-Coq-FAQ)
+- [The Coq Twitter account](https://twitter.com/CoqLang)
 - The Coq IRC channel: `irc://irc.freenode.net/#coq`
 
 Coq informal resources
