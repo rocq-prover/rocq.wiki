@@ -55,7 +55,7 @@ Proposed Projects and Ideas
   - I'd like to see a demo of Octobox and other ideas / tools people use in managing their Github/Gitlab workflows.
   - Porting Coq to OCaml multicore
   - Extraction support on Dune's Coq language
-  - Behavior of `tclZero` w.r.t. `Exninfo.t`
+  - Behavior of `tclZero` w.r.t. `Exninfo.t`, also, some errors are absorbed in the monad and they should not.
   - Further refactorings of the vernacular data type, including a distinguished type for tactics.
 
 Talk Proposals
