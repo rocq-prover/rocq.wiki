@@ -57,7 +57,7 @@ Installation of Coq in WSL
 1. Install OPAM's dependencies, e.g. for Ubuntu/Debian:
     ```
     sudo apt-get update
-    sudo apt-get install aspcud bubblewrap build-essential curl git m4 tar unzip
+    sudo apt-get install aspcud bubblewrap build-essential curl gcc git m4 tar unzip
     ```
 1. Install OPAM 2.0 in WSL, using for instance the [official installation script](https://github.com/ocaml/opam/raw/master/shell/install.sh).
 1. Configure OPAM **using the `--disable-sandboxing` flag** (WSL doesn't support the Linux system call needed to use sandboxing):
