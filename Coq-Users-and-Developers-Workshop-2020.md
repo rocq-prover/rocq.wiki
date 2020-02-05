@@ -14,6 +14,8 @@ Location
 
 TBA
 
+Not far from Nantes, probably along the shores of the Atlantic ocean.
+
 Sponsors
 --------
 
@@ -43,6 +45,7 @@ Organizers
 ----------
 
 - Pierre-Marie Pédrot
+- Théo Zimmermann
 
 If you need additional funding, please contact the organizers.
 
