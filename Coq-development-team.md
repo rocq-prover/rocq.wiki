@@ -86,7 +86,7 @@
 
 - **Clément Pit-Claudel** (@cpitclaudel), MIT, Cambridge, MA, USA [up-to-date as of 2020-01-08]
 
-- **Kazuhiko Sakaguchi** (@pi8027)
+- **Kazuhiko Sakaguchi** (@pi8027), University of Tsukuba, Japan [up-to-date as of 2020-02-05]
 
 - **Vincent Semeria** (@VincentSe)
 
