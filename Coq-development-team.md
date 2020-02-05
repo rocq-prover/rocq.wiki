@@ -30,7 +30,9 @@
 
 - **Emilio Gallego** (@ejgallego), Inria, Paris, France [up-to-date as of ?]:
 
-- **Gaëtan Gilbert** (@SkySkimmer), Inria, Nantes, France [up-to-date as of ?]:
+- **Gaëtan Gilbert** (@SkySkimmer), Inria, Nantes, France:
+
+  - engineer of the Coq consortium
 
   - *worked previously on / expertise on*: SProp
 
