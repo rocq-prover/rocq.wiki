@@ -101,7 +101,7 @@ opam install coq
 
 ## Installation from sources
 
-This is documented in [`INSTALL`](https://github.com/coq/coq/blob/master/INSTALL).
+This is documented in [`INSTALL.md`](https://github.com/coq/coq/blob/master/INSTALL.md).
 
 NOTE: On Ubuntu 18.04, these commands install the required libraries:
 ```
