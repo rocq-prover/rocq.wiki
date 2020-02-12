@@ -5,9 +5,10 @@ This page collects useful infos for the participants to the 6th Coq Users and De
 
 The Coq Users and Developers Workshop is an event that brings together the core developers of Coq and people interested in understanding, improving or extending the system.
 
-Please answer the poll to help select a date here:
+Date
+----
 
-https://framadate.org/rWVPZuYt6h1w1Jud
+The CUDW 2020 will take place from 2020/06/22 to 2020/06/26.
 
 Location
 --------
