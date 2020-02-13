@@ -21,7 +21,7 @@ Coq official resources
 
 - [The Coq Reference Manual](https://coq.inria.fr/refman)
 - [The Coq Standard Library](https://coq.inria.fr/library/)
-- [The Coq Discourse Forum](https://coq.discourse.group)
+- [The Coq Discourse Forum](https://coq.discourse.group) (see also [[Discourse]] wiki page)
 - [The Coq-Club mailing list](https://sympa.inria.fr/sympa/info/coq-club)
 - [The Coq bug tracker](https://github.com/coq/coq/issues)
 - [The Coq gitter (web chat)](https://gitter.im/coq/coq)
