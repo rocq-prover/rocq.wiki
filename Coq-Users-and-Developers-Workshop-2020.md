@@ -62,6 +62,7 @@ Proposed Projects and Ideas
   - Consolidation of the Grammar extensions, in particular removing duplications between gramlib and Coq, and integrating generic arguments into Gramlib.
   - Behavior of `tclZero` w.r.t. `Exninfo.t`, also, some errors are absorbed in the monad and they should not, it is also possible to improve backtraces.
   - Further refactorings of the vernacular data type, including a distinguished type for tactics.
+  - adding https://github.com/janestreet/patdiff support [as a vendored library]
 
 Talk Proposals
 --------------
