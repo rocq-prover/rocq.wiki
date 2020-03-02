@@ -27,6 +27,8 @@ To create a new topic by e-mail, write to one of these addresses (depending on t
 - coq+announcements@discoursemail.com
 - coq+miscellaneous@discoursemail.com
 
+*Warning*: formatting will be applied following the standard Markdown conventions. As a consequence, indentation will be lost unless you put more than four spaces (in which case your text will be interpreted as code and printed verbatim). Also, numerous dashes `--------` have sometimes been interpreted as marking the end of the message and led to the rest being cut out.
+
 ## Posting in other languages than English
 
 We welcome new posts in other languages than English. For a selection of non-English languages for which we have moderators, we have created specific categories (Chinese, Spanish, French, German, Russian), but even if your language is not among those, you can use the main categories and open your post there. If we get enough people involved, we will create a category.
