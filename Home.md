@@ -19,7 +19,7 @@ You need to install Coq and either CoqIDE (recommended for beginners) or Proof G
 Coq official resources
 ======================
 
-- [The Coq Reference Manual](https://coq.inria.fr/refman)
+- [The Coq Reference Manual](https://coq.inria.fr/distrib/current/refman/)
 - [The Coq Standard Library](https://coq.inria.fr/library/)
 - [The Coq Discourse Forum](https://coq.discourse.group) (see also [[Discourse]] wiki page)
 - [The Coq-Club mailing list](https://sympa.inria.fr/sympa/info/coq-club)
