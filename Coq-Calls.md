@@ -1,6 +1,25 @@
 Coq (quasi) weekly Developer Calls
 ----------------------------------
 
+### Currently postponed topics:
+
+- Is there a green light to continue #6651 (notation t.(fst) for primitive projections)?
+  (Hugo)
+
+- Avoiding exceptions-as-control in the codebase? `_exn` prefix for
+  functions that raise?
+
+- Garbage-collection of PRs?
+
+- How to organize ourselves to clarify and communicate on our objectives (HH: 10 minutes to start a discussion to be continued offline)?
+
+- Refreshing contents of the few ML files mentioning credits
+  https://github.com/coq/coq/pull/7198
+
+- OCamlformat and the linter
+
+
+
 List of Calls:
 --------------
 
