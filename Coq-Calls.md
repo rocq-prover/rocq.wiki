@@ -3,6 +3,8 @@ Coq (quasi) weekly Developer Calls
 
 ### Currently postponed topics:
 
+Please add them to a given call if you intend to discuss them.
+
 - Is there a green light to continue #6651 (notation t.(fst) for primitive projections)?
   (Hugo)
 
