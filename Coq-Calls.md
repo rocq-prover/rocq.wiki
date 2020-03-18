@@ -20,7 +20,9 @@ Please add them to a given call if you intend to discuss them.
 
 - OCamlformat and the linter
 
+- Communication about stdlib2 (suggested by Arthur)
 
+- Integration of TLC tactics, somehow, somewhere (suggested by Arthur: let's have this discussion, like we have once every year :)
 
 List of Calls:
 --------------
