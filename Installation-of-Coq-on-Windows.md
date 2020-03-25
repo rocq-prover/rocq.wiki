@@ -104,3 +104,9 @@ Here are three ways to setup a prover front-end such as CoqIDE or Emacs+[ProofGe
         ```
     * You should now be in the folder `/mnt/c/Users/YOURLOGIN` (Windows personal folder).
     * If you already have a working Emacs configuration (an example is available [here](https://github.com/erikmd/tapfa-init-win64.el/blob/master/.emacs)), put your `.emacs` file in this folder, then launch Emacs from Windows icon.
+* (D) **Use (native) graphical Visual Studio Code in Windows** (no X server required):
+    * Install [Visual Studio Code](https://code.visualstudio.com/).
+    * Under extensions install the VSCoq extension.
+    * Under extensions install the Remote - WSL extension.
+    * In wsl navigate to your project folder and run `code .`
+    
