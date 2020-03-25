@@ -73,7 +73,7 @@ An important word about WSL and files: WSL has its own file system nested inside
 Front-end setup in WSL
 ----------------------
 
-Here are three ways to setup a prover front-end such as CoqIDE or Emacs+[ProofGeneral](https://proofgeneral.github.io/#quick-installation-instructions):
+Here are four ways to setup a prover front-end such as CoqIDE or Emacs+[ProofGeneral](https://proofgeneral.github.io/#quick-installation-instructions) or VsCode + VSCoq:
 
 * (A) **Run CoqIDE in WSL + an X server for Windows**:
     * Install a Windows port of X server, such as [VcXsrv](https://sourceforge.net/projects/vcxsrv/).
