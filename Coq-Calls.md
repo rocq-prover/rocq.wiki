@@ -18,8 +18,6 @@ Please add them to a given call if you intend to discuss them.
 - Refreshing contents of the few ML files mentioning credits
   https://github.com/coq/coq/pull/7198
 
-- OCamlformat and the linter
-
 List of Calls:
 --------------
 
