@@ -2,7 +2,11 @@ Emilio J. Gallego Arias and Théo Zimmerman are the release managers for 8.12
 
 The following issue can be used to track the release process: https://github.com/coq/coq/issues/11157
 
-## Schedule
+## Tentative schedule
+
+- Branching date / feature freeze: May 1st???
+- 8.12+beta1 release: June 1st??
+- 8.12.0 release: July (hopefully by the date of the Coq workshop)
 
 ## High-level overview
 
