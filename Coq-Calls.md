@@ -1,6 +1,9 @@
 Coq (quasi) weekly Developer Calls
 ----------------------------------
 
+If the page for the next Coq call does not exist yet, do not hesitate
+to create it by duplicating a previous one and adding your topics there.
+
 ### Currently postponed topics:
 
 Please add them to a given call if you intend to discuss them.
@@ -27,6 +30,7 @@ List of Calls:
 
 Format for the page is `YYYY-MM-DD.md`:
 
+- Coq-Call-2020-04-15 no topics to discuss.
 - [Coq-Call-2020-04-08](Coq-Call-2020-04-08)
 - [Coq-Call-2020-04-01](Coq-Call-2020-04-01)
 - [Coq-Call-2020-03-25](Coq-Call-2020-03-25)
