@@ -7,10 +7,13 @@ You can install Coq and CoqIDE either as a package or by compiling it from sourc
 ![Arch package](https://repology.org/badge/version-for-repo/arch/coq.svg) \
 ![Debian testing package](https://repology.org/badge/version-for-repo/debian_testing/coq.svg)
 ![Debian stable package](https://repology.org/badge/version-for-repo/debian_stable/coq.svg) \
+![Fedora Rawhide package](https://repology.org/badge/version-for-repo/fedora_rawhide/coq.svg) \
+![Gentoo package](https://repology.org/badge/version-for-repo/gentoo/coq.svg) \
 ![Manjaro testing package](https://repology.org/badge/version-for-repo/manjaro_testing/coq.svg)
 ![Manjaro stable package](https://repology.org/badge/version-for-repo/manjaro_stable/coq.svg) \
 ![nixpkgs unstable package](https://repology.org/badge/version-for-repo/nix_unstable/coq.svg)
-![nixpkgs stable package](https://repology.org/badge/version-for-repo/nix_stable/coq.svg)
+![nixpkgs stable package](https://repology.org/badge/version-for-repo/nix_stable/coq.svg) \
+![openSUSE Tumbleweed package](https://repology.org/badge/version-for-repo/opensuse_tumbleweed/coq.svg)
 
 Depending on your distribution, your package manager may include an up-to-date Coq package, or a very outdated one.
 In any case, you can resort to opam (<https://coq.inria.fr/opam-using.html>) or [[Nix]] to get the latest stable version (or even the development version).
