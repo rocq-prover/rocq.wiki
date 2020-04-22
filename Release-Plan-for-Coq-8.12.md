@@ -4,8 +4,8 @@ The following issue can be used to track the release process: https://github.com
 
 ## Tentative schedule
 
-- Branching date / feature freeze: May 1st???
-- 8.12+beta1 release: June 1st??
+- Branching date / feature freeze: May 15th
+- 8.12+beta1 release: first week of June
 - 8.12.0 release: July (hopefully by the date of the Coq workshop)
 
 ## High-level overview
