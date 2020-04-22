@@ -1,22 +1,20 @@
 Organization
 ------------
 
-The next Coq Working Group will be held on ??
+The next Coq Working Group will be held for half a day during the week of May 4th,
+online. The poll to choose a date is here:
 
-## Fist day
+  https://framadate.org/ZZiALZrNG3moqRvp
 
-### Time
+Topics
+------
 
 Participants
 ------------
 
-
-Draft topics:
--------------
-
-- Discuss the components division and maintainers teams.
-
+Matthieu Sozeau
 
 ### Visio details
 
-We can use coq-working-group1@visio.inria.fr
+We will use the Big Blue Button from IRIF: https://bbb.math.univ-paris-diderot.fr/
+Details will come shortly
