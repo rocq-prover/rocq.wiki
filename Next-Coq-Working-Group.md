@@ -18,8 +18,8 @@ add your email to the list of participants on the dedicated web page
 if you intend to participate:
 
 
-Matthieu Sozeau (matthieu dot sozeau at inria.fr)
-Théo Zimmermann (theo at irif dot fr)
+- Matthieu Sozeau (matthieu dot sozeau at inria.fr)
+- Théo Zimmermann (theo at irif dot fr)
 
 ### Visio details
 
