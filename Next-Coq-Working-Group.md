@@ -12,7 +12,13 @@ Topics
 Participants
 ------------
 
-Matthieu Sozeau
+We will be using videoconferencing software to allow presentations 
+that requires private registration, so please
+add your email to the list of participants on the dedicated web page
+if you intend to participate:
+
+
+Matthieu Sozeau (matthieu dot sozeau at inria.fr)
 
 ### Visio details
 
