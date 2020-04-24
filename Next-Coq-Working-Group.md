@@ -19,6 +19,7 @@ if you intend to participate:
 
 
 Matthieu Sozeau (matthieu dot sozeau at inria.fr)
+Théo Zimmermann (theo at irif dot fr)
 
 ### Visio details
 
