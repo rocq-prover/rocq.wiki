@@ -21,6 +21,7 @@ if you intend to participate:
 - Matthieu Sozeau (matthieu dot sozeau at inria.fr)
 - Théo Zimmermann (theo at irif dot fr)
 - Richard Ford (richardlford at gmail dot com)
+- Gaëtan Gilbert (gaetan.gilbert@skyskimmer.net)
 
 ### Visio details
 
