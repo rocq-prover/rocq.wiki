@@ -9,6 +9,8 @@ online. The poll to choose a date is here:
 Topics
 ------
 
+- The state of the reference manual (Théo)
+
 Participants
 ------------
 
