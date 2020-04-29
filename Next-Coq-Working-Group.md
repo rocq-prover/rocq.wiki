@@ -10,6 +10,7 @@ Topics
 ------
 
 - The state of the reference manual (Théo)
+- Report on the status of MetaCoq and a technical point on subject reduction and primitive projections (Matthieu, 30 min)
 
 Participants
 ------------
