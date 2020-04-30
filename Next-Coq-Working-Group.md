@@ -1,10 +1,7 @@
 Organization
 ------------
 
-The next Coq Working Group will be held for half a day during the week of May 4th,
-online. The poll to choose a date is here:
-
-  https://framadate.org/ZZiALZrNG3moqRvp
+The next Coq Working Group will be held from 2pm to 5pm on May 4th.
 
 Topics
 ------
@@ -17,9 +14,7 @@ Participants
 
 We will be using videoconferencing software to allow presentations 
 that requires private registration, so please
-add your email to the list of participants on the dedicated web page
-if you intend to participate:
-
+add your email to this list of participants if you intend to participate:
 
 - Matthieu Sozeau (matthieu dot sozeau at inria.fr)
 - Théo Zimmermann (theo at irif dot fr)
