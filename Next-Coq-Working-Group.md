@@ -24,6 +24,7 @@ add your email to this list of participants if you intend to participate:
 - Enrico Tassi (enrico dot tassi at inria.fr)
 - Simon Boulier (simon dot boulier at inria.fr)
 - Karl Palmskog (palmskog at kth.se)
+- Guillaume Melquiond (guillaume.melquiond@inria.fr)
 
 ### Visio details
 
