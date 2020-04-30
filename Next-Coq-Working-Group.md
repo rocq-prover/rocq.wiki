@@ -25,6 +25,7 @@ add your email to this list of participants if you intend to participate:
 - Simon Boulier (simon dot boulier at inria.fr)
 - Karl Palmskog (palmskog at kth.se)
 - Guillaume Melquiond (guillaume.melquiond@inria.fr)
+- Jim Fehrle (jim dot fehrle at gmail.com)
 
 ### Visio details
 
