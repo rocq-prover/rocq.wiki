@@ -23,6 +23,7 @@ add your email to this list of participants if you intend to participate:
 - Anton Trunov (anton dot a dot trunov at gmail dot com)
 - Enrico Tassi (enrico dot tassi at inria.fr)
 - Simon Boulier (simon dot boulier at inria.fr)
+- Karl Palmskog (palmskog at kth.se)
 
 ### Visio details
 
