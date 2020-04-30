@@ -21,6 +21,7 @@ add your email to this list of participants if you intend to participate:
 - Richard Ford (richardlford at gmail dot com)
 - Gaëtan Gilbert (gaetan.gilbert@skyskimmer.net)
 - Anton Trunov (anton dot a dot trunov at gmail dot com)
+- Enrico Tassi (enrico dot tassi at inria.fr)
 
 ### Visio details
 
