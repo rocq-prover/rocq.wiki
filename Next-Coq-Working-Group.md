@@ -8,6 +8,7 @@ Topics
 
 - The state of the reference manual (Théo, 30 minutes)
 - Report on the status of MetaCoq and a technical point on subject reduction and primitive projections (Matthieu, 30 min)
+- Choosing the 8.13 release manager(s).
 
 Participants
 ------------
