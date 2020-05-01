@@ -1,7 +1,7 @@
 Organization
 ------------
 
-The next Coq Working Group will be held from 2pm to 5pm on May 4th.
+The next Coq Working Group will be held from 2pm to 5pm (Paris time) on May 4th.
 
 Topics
 ------
