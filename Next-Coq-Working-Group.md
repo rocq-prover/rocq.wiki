@@ -28,6 +28,7 @@ add your email to this list of participants if you intend to participate:
 - Guillaume Melquiond (guillaume.melquiond@inria.fr)
 - Jim Fehrle (jim dot fehrle at gmail.com)
 - Cyril Cohen (cyril.cohen@inria.fr)
+- Pierre-Marie Pédrot (pierre dash marie dot pedrot at inria dot fr)
 
 ### Visio details
 
