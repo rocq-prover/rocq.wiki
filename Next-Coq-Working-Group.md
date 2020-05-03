@@ -30,6 +30,7 @@ add your email to this list of participants if you intend to participate:
 - Cyril Cohen (cyril.cohen@inria.fr)
 - Pierre-Marie Pédrot (pierre dash marie dot pedrot at inria dot fr)
 - Jason Gross (jasongross9@gmail.com), conditional on him being awake early enough
+- Hugo Herbelin (hugo dot herbelin at inria dot fr)
 
 ### Visio details
 
