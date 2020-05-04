@@ -36,5 +36,5 @@ send an e-mail to theo at irif dot fr if you want to register late.
 
 ### Visio details
 
-We will use the Big Blue Button from IRIF: https://bbb.math.univ-paris-diderot.fr/
-Details will come shortly
+We will use the Big Blue Button from IRIF.
+Details have been sent by e-mail to registered participants.
