@@ -16,7 +16,8 @@ Participants
 
 We will be using videoconferencing software to allow presentations 
 that requires private registration, so please
-add your email to this list of participants if you intend to participate:
+~~add your email to this list of participants if you intend to participate:~~
+send an e-mail to theo at irif dot fr if you want to register late.
 
 - Matthieu Sozeau (matthieu dot sozeau at inria.fr)
 - Théo Zimmermann (theo at irif dot fr)
