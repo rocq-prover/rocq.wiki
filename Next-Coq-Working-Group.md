@@ -98,7 +98,7 @@ Note that the WG will be recorded, and shared on YouTube later on.
     document manager and protocol for all IDEs with minimal information about the
     document.
 
-  - Yves: not so much Coq-related stuff. But demonstrating Coquelicot use and
+  - Yves: not so much Coq-related stuff. But demonstrating Flocq + CompCert + Gappa and
     floating point computations (IIUC).
 
   - Michael and Vincent Semeria: work on computation with constructive reals.
