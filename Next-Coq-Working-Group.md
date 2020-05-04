@@ -38,3 +38,4 @@ send an e-mail to theo at irif dot fr if you want to register late.
 
 We will use the Big Blue Button from IRIF.
 Details have been sent by e-mail to registered participants.
+Note that the WG will be recorded, and shared on YouTube later on.
