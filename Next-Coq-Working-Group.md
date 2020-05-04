@@ -34,6 +34,7 @@ send an e-mail to theo at irif dot fr if you want to register late.
 - Jason Gross (jasongross9@gmail.com), conditional on him being awake early enough
 - Hugo Herbelin (hugo dot herbelin at inria dot fr)
 - Emilio Gallego (e at x80.org / emilio-jesus.gallego-arias at inria.fr)
+- Yves Bertot (at inria fr)
 
 ### Visio details
 
