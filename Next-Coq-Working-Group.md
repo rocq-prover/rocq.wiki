@@ -1,7 +1,9 @@
 Organization
 ------------
 
-The next Coq Working Group will be held from 2pm to 5pm (Paris time) on May 4th.
+The next Coq Working Group was held from 2pm to 5pm (Paris time) on May 4th, 2020.
+
+The WG has been recorded and is available [here](https://bbb2.math.univ-paris-diderot.fr/playback/presentation/2.0/playback.html?meetingId=37900a6f34e92d20570521aa0ca88e4613f0ff0d-1588593343595&t=1h43m31s) (note the menu on the left that allows to quickly jump somewhere into the video based on the current slide).
 
 Topics
 ------
@@ -40,7 +42,6 @@ send an e-mail to theo at irif dot fr if you want to register late.
 
 We will use the Big Blue Button from IRIF.
 Details have been sent by e-mail to registered participants.
-Note that the WG will be recorded, and shared on YouTube later on.
 
 ## Notes (from Matthieu)
 
