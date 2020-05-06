@@ -5,6 +5,7 @@ Coq developers and users gather once every month in Paris and through video-conf
 Latest Coq WG's (in inverse chronogical order)
 ----------------------------------------------
 
+-   [CoqWG 2020-05-04](CoqWG-2020-05-04)
 -   [CoqWG 2019-12-{16,17}](CoqWG-2019-12-16)
 -   [CoqWG 2019-10-{01,02}](CoqWG-2019-10)
 -   [CoqWG 2019-02-06](CoqWG-2019-02-06)
