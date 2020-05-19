@@ -8,6 +8,10 @@ to create it by duplicating a previous one and adding your topics there.
 
 Please add them to a given call if you intend to discuss them.
 
+#### Topics needing triage
+
+If those are not discussed before 2020-06-19, they will be removed from this page where they are just taking space.
+
 - Is there a green light to continue #6651 (notation t.(fst) for primitive projections)?
   (Hugo)
 
@@ -30,6 +34,7 @@ List of Calls:
 
 Format for the page is `YYYY-MM-DD.md`:
 
+- [Coq-Call-2020-05-20](Coq-Call-2020-05-20)
 - [Coq-Call-2020-05-13](Coq-Call-2020-05-13)
 - Coq-Call-2020-05-04 no topics to discuss. [CoqWG 2020-05-04](CoqWG-2020-05-04) happened that week.
 - [Coq-Call-2020-04-22](Coq-Call-2020-04-22)
