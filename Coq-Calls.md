@@ -34,6 +34,7 @@ List of Calls:
 
 Format for the page is `YYYY-MM-DD.md`:
 
+- [Coq-Call-2020-06-03](Coq-Call-2020-06-03)
 - Coq-Call-2020-05-27: no topics to discuss
 - [Coq-Call-2020-05-20](Coq-Call-2020-05-20)
 - [Coq-Call-2020-05-13](Coq-Call-2020-05-13)
