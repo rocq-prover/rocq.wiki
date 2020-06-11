@@ -2,7 +2,7 @@ Coq 8.12 includes [major improvements](https://coq.github.io/doc/v8.12/refman/ch
 
 The 8.12 manual is available at: https://coq.github.io/doc/v8.12/refman/
 
-But there is still a lot to do to improve the new manual before the 8.12.0 release, which is scheduled early July (and the following patch-level releases). We are looking for **volunteers to help rewrite or add new material** (such as better explanations and examples) to the new pages.
+But there is still a lot to do to improve the new manual before the 8.12.0 release, which is scheduled for early July (and the following patch-level releases). We are looking for **volunteers to help rewrite or add new material** (such as better explanations and examples) to the new pages.
 
 ### Summary of what was already done in Coq 8.12+beta1
 
@@ -70,12 +70,12 @@ If there is already a volunteer but you want to help, go to the issue and propos
 
 If you need help or advice, you can ping [**@Zimmi48**](https://github.com/Zimmi48) and [**@jfehrle**](https://github.com/jfehrle) in your issue or start a chat on [Zulip](https://coq.zulipchat.com/#narrow/stream/237656-Coq-devs.20.26.20plugin.20devs).
 
-### What is left over for Coq 8.13
+### What's left for Coq 8.13
 
-Revising the part of the manual on "Proofs" is left over for Coq 8.13. In particular, the main task will be to revise the very long page on tactics into multiple and more focused pages, to fix the syntax and to improve the documentation. A call for help will be sent in due time.
+Revising the part of the manual on "Proofs" is left for Coq 8.13. In particular, the main task will be to revise the very long page on tactics into multiple and more focused pages, to fix the syntax and to improve the documentation. A call for help will be sent in due time.
 
 The Vernacular chapter will also be split and its content will be scattered throughout the manual, in particular in the part on "Using Coq".
 
-Help will be welcome to add new chapters or sections to the "Using Coq" part, for instance on "Reviewing a Coq formalization" or on "Proof engineering" topics such as maintenance and tests.
+Help is welcome to add new chapters or sections to the "Using Coq" part, for instance on "Reviewing a Coq formalization" or on "Proof engineering" topics such as maintenance and tests.
 
 The documented syntax will be fixed in the rest of the manual.
