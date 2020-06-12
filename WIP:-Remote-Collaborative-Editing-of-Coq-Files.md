@@ -4,9 +4,9 @@ Below are different ways to achieve this.
 
 ## emacs+company-coq console mode over tmux shared terminal over SSH
 Among the participants, one person should decide to be the host, and others will be guests. All the guests needs is an SSH client (X support not needed).
-Requirements for host:
+Requirements for the host:
 1. The host should be a participant whose computer has the Coq files and can open them in emacs+[company-coq](https://github.com/cpitclaudel/company-coq) IDE. 
-2. All guests should be able to SSH into the computer of the host (possibly as a "guest" user with minimal privileges).
+2. All guests should be able to SSH into the computer of the host (possibly as a "guest" user with minimal privileges and *no* access to the Coq files). More on this below.
 3. The host computer should have `tmux` installed.
 
 ### Initial Setup Steps:
