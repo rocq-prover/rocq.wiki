@@ -12,9 +12,9 @@ Requirements for the host:
 ### Initial Setup Steps:
 1. Arrange for guests to SSH into hosts.
 This is simple if the guests and hosts are in the same local area network or VPN.
-Usually, this is not the case. Perhaps the simplest approach in such cases is to choose as host a participant that has a public IP. Most wired ISPs provide public IPs.
-The public IP must either be static (rare for non-business ISP accounts) or be bound some static public hostname (say `phname`) using a dynamic DNS service. There are many free dynamic DNS services like `duckdns.org`. Below, `hname` will be used for ssh connections, but you can use a *static* public IP instead.
-The public IP is typically assigned to the router WAN interface. Some port, say `wanport`, on the routers public IP interface needs to be forwarded to the host computer's port 22 (or whatever port the SSH server is running on the host's computer). Obviously, the host needs to install an SSH server. Each guest needs to add the following to their `~/.ssh/config`:
+Usually, this is not the case. Perhaps the simplest approach in such cases is to choose as host a participant that has a public IP. Most wired internet service providers (ISPs) provide public IPs by default.
+The public IP must either be static (rare for non-business ISP accounts) or be bound some static public hostname (say `phname`) using a dynamic DNS service. There are many free dynamic DNS services like `duckdns.org`. Below, `phname` will be used for ssh connections, but you can use a *static* public IP instead.
+The public IP is typically assigned to the router WAN interface. Some port, say `wanport`, on the router's public IP interface needs to be forwarded to the host computer's port 22 (or whatever port the SSH server is running on the host's computer). Obviously, the host needs to install an SSH server. Each guest needs to add the following to their `~/.ssh/config`:
 ````
 Host coqedithost
        HostName [phname]
@@ -52,7 +52,7 @@ The host should `su guest` and create the following script `/home/guest/joinTmux
 ````
 tmux -S /tmp/socket attach
 ````
-##Usage
+### Usage
 The host logs into their account and executes `~/tmuxStartHostServer.sh`.
 The guests then do:
 ````
