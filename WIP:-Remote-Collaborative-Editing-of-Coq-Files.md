@@ -2,12 +2,12 @@
 2 or more people in different parts of the world want to collaboratively edit Coq file(s) in an IDE like setting (syntax highlighting, coqtop queries, jump to definition etc. should work).
 Below are different ways to achieve this.
 
-## emacs+company-coq console mode over tmux shared terminal over SSH
+## emacs+company-coq console mode over a tmux shared terminal over SSH
 Among the participants, one person should decide to be the host, and others will be guests. All the guests needs is an SSH client (X support not needed).
 Requirements for the host:
 1. The host should be a participant whose computer has the Coq files and can open them in emacs+[company-coq](https://github.com/cpitclaudel/company-coq) IDE. 
-2. All guests should be able to SSH into the computer of the host (possibly as a "guest" user with minimal privileges and *no* access to the Coq files). More on this below.
-3. The host computer should have `tmux` installed.
+2. All guests should be able to SSH into the computer of the host (possibly as a "guest" user with minimal privileges and *no* access to the Coq files).
+3. The host computer should have `tmux` installed. Should be available in your distro's package manager.
 
 ### Initial Setup Steps:
 1. Arrange for guests to SSH into hosts.
@@ -41,4 +41,24 @@ At this point, each guest can do the following in a terminal and get succeed in 
 ssh coqedithost
 ````
 
-3. 
+3. Set up scripts. The host should create a script, say `tmuxStartHostServer.sh` in the home directory of their account (not the guest account)
+````
+tmux -S /tmp/socket new -d
+tmux -S /tmp/socket send-keys "chmod 777 /tmp/socket" Enter
+tmux  -S /tmp/socket attach
+````
+
+The host should also create this script, say `joinTmux.sh` in the home directory of the guest account (`/home/guest`):
+````
+tmux -S /tmp/socket attach
+````
+##Usage
+The host logs into their account and executes `~/tmuxStartHostServer.sh`.
+The guests then do:
+````
+ssh coqedithost
+./joinTmux.sh
+`````
+At this point, the host and the guest have a shared terminal that they can both control. The size of the terminal is the minimum size of all participants. So all participants should maximize/enlarge their terminal window (e.g. `gnome-terminal`/`Konsole` etc).
+To collaboratively edit files, you can use any console-mode editor, e.g. `emacs -nw` or `vim`. If you have company-coq and proof general installed, you can use emacs to collaborately edit Coq files. All features supported in windowed mode are also supported in console mode. In console mode, the coq-checked part is underlined, which may be somewhat inconvenient. 
+
