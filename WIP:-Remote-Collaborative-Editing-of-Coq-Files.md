@@ -62,6 +62,8 @@ ssh coqedithost
 At this point, the host and the guest have a shared terminal that they can both control. The size of the terminal is the minimum size of all participants. So all participants should maximize/enlarge their terminal window (e.g. `gnome-terminal`/`Konsole` etc).
 To collaboratively edit files, you can use any console-mode editor, e.g. `emacs -nw` or `vim`.
 If you have company-coq and proof general installed, you can use emacs to collaborately edit Coq files. 
+To exit the session, the host need to enter the command `exit` at the terminal prompt. Until the exit, the guests can execute any command in the hosts terminal as the host's user account, although this will be noticed by everyone paying attention to the shared session. The host may not want to leave the session unattended.
+Guests should not use `exit` to leave the session as this will kill the tmux session for everyone. Guests should use `Ctrl+B d` (release `Ctrl` before pressing `d`) to leave the session.
 
 ### optional emacs/proof-general/company-coq customizations for console mode
 All features supported in windowed mode are also supported in console mode. 
@@ -76,7 +78,10 @@ You can change the text attributes of the coq-checked part by customizing proof-
  '(default ((t (:family "Bitstream Vera Sans Mono" :foundry "Bits" :slant normal :weight normal :height 173 :width normal))))
  '(proof-locked-face ((t (:background "#ff0000")))))
 ````
+Be careful with colors though: the colors that guests sees may be different based on the theme they have color chosen for their terminal program (e.g. Konsole/gnome-terminal) in which they are running their SSH client.
+
 By default, you can only use keyboard to navigate in your Coq file in emacs console mode. To enable navigation by mouse clicks (or touches on touchscreens/phones), you can add the following to your `/home/host/.emacs`:
 ````
 (xterm-mouse-mode)
 ````
+After this change the old behavior of right-click is mapped to shift+right-click.
