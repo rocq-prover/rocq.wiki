@@ -79,6 +79,8 @@ You can change the text attributes of the coq-checked part by customizing proof-
  '(default ((t (:family "Bitstream Vera Sans Mono" :foundry "Bits" :slant normal :weight normal :height 173 :width normal))))
  '(proof-locked-face ((t (:background "#ff0000")))))
 ````
+![text](files/collab-edit/coq-colored.png)
+
 Be careful with colors though: the colors that guests sees may be different based on the theme they have color chosen for their terminal program (e.g. Konsole/gnome-terminal) in which they are running their SSH client.
 
 By default, hosts and guests can only use keyboard to navigate in Coq file in emacs console mode. To enable navigation by mouse clicks (or touches on touchscreens/phones) for both hosts and guests, the host can add the following to `/home/host/.emacs`:
