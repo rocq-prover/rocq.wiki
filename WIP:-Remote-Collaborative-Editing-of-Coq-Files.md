@@ -60,5 +60,23 @@ ssh coqedithost
 ./joinTmux.sh
 `````
 At this point, the host and the guest have a shared terminal that they can both control. The size of the terminal is the minimum size of all participants. So all participants should maximize/enlarge their terminal window (e.g. `gnome-terminal`/`Konsole` etc).
-To collaboratively edit files, you can use any console-mode editor, e.g. `emacs -nw` or `vim`. If you have company-coq and proof general installed, you can use emacs to collaborately edit Coq files. All features supported in windowed mode are also supported in console mode. In console mode, the coq-checked part is underlined, which may be somewhat inconvenient. 
+To collaboratively edit files, you can use any console-mode editor, e.g. `emacs -nw` or `vim`.
+If you have company-coq and proof general installed, you can use emacs to collaborately edit Coq files. 
 
+### optional emacs/proof-general/company-coq customizations for console mode
+All features supported in windowed mode are also supported in console mode. 
+In console mode, the coq-checked part is underlined, which may be somewhat inconvenient as it hides `_`:
+You can change the text attributes of the coq-checked part by customizing proof-general. For example, the following lines in `/home/host/.emacs` remove underlining and make the coq-checked part red (as background color):
+````
+(custom-set-faces
+ ;; custom-set-faces was added by Custom.
+ ;; If you edit it by hand, you could mess it up, so be careful.
+ ;; Your init file should contain only one such instance.
+ ;; If there is more than one, they won't work right.
+ '(default ((t (:family "Bitstream Vera Sans Mono" :foundry "Bits" :slant normal :weight normal :height 173 :width normal))))
+ '(proof-locked-face ((t (:background "#ff0000")))))
+````
+By default, you can only use keyboard to navigate in your Coq file in emacs console mode. To enable navigation by mouse clicks (or touches on touchscreens/phones), you can add the following to your `/home/host/.emacs`:
+````
+(xterm-mouse-mode)
+````
