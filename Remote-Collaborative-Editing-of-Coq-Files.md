@@ -69,6 +69,7 @@ Guests should not use `exit` to leave the session as this will kill the tmux ses
 All features supported in windowed mode are also supported in console mode. 
 In console mode, the coq-checked part is underlined, which may be somewhat inconvenient as it hides `_`:
 You can change the text attributes of the coq-checked part by customizing proof-general. For example, the following lines in `/home/host/.emacs` remove underlining and make the coq-checked part red (as background color):
+![text](files/collab-edit/coq-underlined.png)
 ````
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
