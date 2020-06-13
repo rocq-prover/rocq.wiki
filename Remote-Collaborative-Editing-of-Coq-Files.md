@@ -41,14 +41,14 @@ At this point, each guest can do the following in a terminal and get succeed in 
 ssh coqedithost
 ````
 
-3. Set up scripts. The host should create a script, say `tmuxStartHostServer.sh` in the home directory of their account (not the guest account)
+3. Set up scripts. The host should create a script, say `tmuxStartHostServer.sh` in the home directory of their account, say `/home/host/`, not `/home/guest`:
 ````
 tmux -S /tmp/socket new -d
 tmux -S /tmp/socket send-keys "chmod 777 /tmp/socket" Enter
 tmux  -S /tmp/socket attach
 ````
 
-The host should also create this script, say `joinTmux.sh` in the home directory of the guest account (`/home/guest`):
+The host should `su guest` and create the following script `/home/guest/joinTmux.sh`
 ````
 tmux -S /tmp/socket attach
 ````
@@ -80,7 +80,7 @@ You can change the text attributes of the coq-checked part by customizing proof-
 ````
 Be careful with colors though: the colors that guests sees may be different based on the theme they have color chosen for their terminal program (e.g. Konsole/gnome-terminal) in which they are running their SSH client.
 
-By default, you can only use keyboard to navigate in your Coq file in emacs console mode. To enable navigation by mouse clicks (or touches on touchscreens/phones), you can add the following to your `/home/host/.emacs`:
+By default, hosts and guests can only use keyboard to navigate in Coq file in emacs console mode. To enable navigation by mouse clicks (or touches on touchscreens/phones) for both hosts and guests, the host can add the following to `/home/host/.emacs`:
 ````
 (xterm-mouse-mode)
 ````
