@@ -68,8 +68,9 @@ Guests should not use `exit` to leave the session as this will kill the tmux ses
 ### optional emacs/proof-general/company-coq customizations for console mode
 All features supported in windowed mode are also supported in console mode. 
 In console mode, the coq-checked part is underlined, which may be somewhat inconvenient as it hides `_`:
-You can change the text attributes of the coq-checked part by customizing proof-general. For example, the following lines in `/home/host/.emacs` remove underlining and make the coq-checked part red (as background color):
 ![text](files/collab-edit/coq-underlined.png)
+
+You can change the text attributes of the coq-checked part by customizing proof-general. For example, the following lines in `/home/host/.emacs` remove underlining and make the coq-checked part red (as background color):
 ````
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
@@ -88,3 +89,14 @@ By default, hosts and guests can only use keyboard to navigate in Coq file in em
 (xterm-mouse-mode)
 ````
 After this change the old behavior of right-click is mapped to shift+right-click.
+
+### Pros/Cons:
+Pros
+1. works well over low-bandwith connections
+2. clients don't need to install any software: just ssh client is needed
+3. no third party gets to track the session
+
+Cons/Limitations
+1. emacs console mode is slightly harder to use than windowed mode. 
+2. Instead of emacs, some Coq users may want to use vscode or other editors that don't support console mode. This method only supports editors that support console mode.
+3. host cannot dynamically control who gets non-read-only access to the terminal 
