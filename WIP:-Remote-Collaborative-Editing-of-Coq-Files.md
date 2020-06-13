@@ -10,9 +10,35 @@ Requirements for the host:
 3. The host computer should have `tmux` installed.
 
 ### Initial Setup Steps:
-1. Arrange for guests to SSH into hosts
-The host needs to have a public IP. The public IP must either be static or be bound some static hostname (say `hname`) using a dynamic DNS service. There are many free dynamic DNS services like `duckdns.org`. Below, `hname` will be used for ssh connections, but you can use a *static* public IP instead. 
+1. Arrange for guests to SSH into hosts.
+This is simple if the guests and hosts are in the same local area network or VPN.
+Usually, this is not the case. Perhaps the simplest approach in such cases is to choose as host a participant that has a public IP. Most wired ISPs provide public IPs.
+The public IP must either be static (rare for non-business ISP accounts) or be bound some static public hostname (say `phname`) using a dynamic DNS service. There are many free dynamic DNS services like `duckdns.org`. Below, `hname` will be used for ssh connections, but you can use a *static* public IP instead.
+The public IP is typically assigned to the router WAN interface. Some port, say `wanport`, on the routers public IP interface needs to be forwarded to the host computer's port 22 (or whatever port the SSH server is running on the host's computer). Obviously, the host needs to install an SSH server. Each guest needs to add the following to their `~/.ssh/config`:
+````
+Host coqedithost
+       HostName [phname]
+       Port [wanport]
+       User guest
+       IdentityFile [/path/to/private/key]
+````
+`/path/to/private/key` is the private key the guest uses for ssh logins.
+
+At this point, each guest can do the following in a terminal and get "permission denied (public key)":
+````
+ssh coqedithost
+````
 
 2. Create a guest user account in host's computer
+To prevent guests from inadvertently messing up the host's computer, it is recommended that the guests login with a "guest" account with almost no privileges, not even access to the Coq files being edited. The host needs to do the following:
+````
+sudo useradd -m guest
+sudo passwd guest
+````
+Each guest needs to send the host their public key (corresponding to the `/path/to/private/key`) chosen in the previous step. The host needs to add them to `/home/guest/.ssh/authorized_keys`
+At this point, each guest can do the following in a terminal and get succeed in logging in as the `guest` user on the host's computer:
+````
+ssh coqedithost
+````
 
 3. 
