@@ -2,7 +2,7 @@ Coq 8.12 includes [major improvements](https://coq.github.io/doc/v8.12/refman/ch
 
 The 8.12 manual is available at: https://coq.github.io/doc/v8.12/refman/
 
-But there is still a lot to do to improve the new manual before the 8.12.0 release, which is scheduled for early July (and the following patch-level releases). We are looking for **volunteers to help rewrite or add new material** (such as better explanations and examples) to the new pages.
+But there is still a lot that could be done to improve the new manual in 8.12.0 (which is scheduled for July) and beyond. We are looking for **volunteers to help rewrite or add new material** (such as better explanations and more examples) to the new pages.
 
 ### Summary of what was already done in Coq 8.12+beta1
 
@@ -11,7 +11,7 @@ But there is still a lot to do to improve the new manual before the 8.12.0 relea
 - The documented syntax has been fixed in most of the first two chapters (except the "Polymorphic Universes", "SProp", "Implicit Coercions", "Typeclasses" and "Program" pages).
 - The page documenting [Ltac](https://coq.github.io/doc/v8.12/refman/proof-engine/ltac.html) has been enhanced with new explanations and examples and the documented syntax has been fixed (feedback welcome).
 
-### What we'd still like to do for Coq 8.12.0 (*we need you!*)
+### What could still be improved in Coq 8.12.0 and further releases (*we need you!*) 
 
 Many new pages have been created from material coming from various sources in the previous organization. These pages often need:
 - a better introduction,
@@ -19,7 +19,21 @@ Many new pages have been created from material coming from various sources in th
 - more examples,
 - and sometimes even a different structure.
 
-Below, we list the new pages and give some information on their status:
+#### :warning: What to do if you want to participate?
+
+Below, we list the new pages and provide a short summary of their status.
+
+Choose a page where there is no volunteer yet, add your name, an expected delivery date (this is non binding of course, but it helps us keep track of what is going on and what is being delayed), create a new issue and add a link to it.
+
+If there is already a volunteer but you want to help, go to the issue and propose your help.
+
+If you need help or advice, you can ping [**@Zimmi48**](https://github.com/Zimmi48) and [**@jfehrle**](https://github.com/jfehrle) in your issue or start a chat on [Zulip](https://coq.zulipchat.com/#narrow/stream/237656-Coq-devs.20.26.20plugin.20devs).
+
+If you need help from an expert, ping [**@Zimmi48**](https://github.com/Zimmi48), who will try to point you to the right person. Experts may also volunteer by going to the dedicated issue and proposing their help or by adding `@GitHub_nickname (expert)` to the volunteer column if there is no issue yet.
+
+If you need help with finding the right English formulation, ping [**@jfehrle**](https://github.com/jfehrle).
+
+### List of new pages
 
 #### Chapter [Core language](https://coq.github.io/doc/v8.12/refman/language/core/index.html)
 
@@ -61,14 +75,6 @@ Below, we list the new pages and give some information on their status:
 | New page | Source of the material | Current state | Volunteers | Expected delivery date | Issue |
 |:--------:|:----------------------:|:-------------:|:----------:|:----------------------:|:-----:|
 |[Documenting Coq files with coqdoc](https://coq.github.io/doc/v8.12/refman/using/tools/coqdoc.html)|Utilities chapter|In good shape, could use some proofreading| | | |
-
-#### What to do if you want to participate?
-
-Choose a page where there is no volunteer yet, add your name, an expected delivery date, create a new issue and add a link to it.
-
-If there is already a volunteer but you want to help, go to the issue and propose your help.
-
-If you need help or advice, you can ping [**@Zimmi48**](https://github.com/Zimmi48) and [**@jfehrle**](https://github.com/jfehrle) in your issue or start a chat on [Zulip](https://coq.zulipchat.com/#narrow/stream/237656-Coq-devs.20.26.20plugin.20devs).
 
 ### What's left for Coq 8.13
 
