@@ -30,7 +30,7 @@ Create a SSH tunnel for the port 5900 (caveat: the Inria-CI documentation says t
 
     ssh -vvvv <INRIACI-UID>@ci-ssh.inria.fr -L 5900:coq-osx1:5900
     
-Run `vncviewer localhost` and give the Inria-CI password. Log in the “ci” user account. Triple-check the keyboard layout.
+Run `vncviewer localhost` and give the Inria-CI password. Log in the “ci” user account. Triple-check the keyboard layout. (ppedrot: I had to use the US keyboard layout for the login to work.)
 
 The following instructions may be run either from a terminal through the VNC client or — at your convenience — through a SSH shell. However, the signing procedure requires a graphical client to be open.
 
