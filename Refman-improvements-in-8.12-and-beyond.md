@@ -1,10 +1,10 @@
-The 8.12 improvements to the reference manual are the start of an
+Coq 8.12 includes [major improvements](https://coq.github.io/doc/v8.12/refman/changes.html#refman) to the reference manual: in particular, the **documented syntax has been fixed** in a large part of the manual and the manual has been given a **new and more logical organization**.
+These improvements to the reference manual are the start of a major
 effort to improve Coq documentation.  We believe the documentation
 needs considerable work to better serve the needs of the Coq
 community.  [CEP#43](https://github.com/coq/ceps/pull/43) explains
 the need and plans in more detail.
-
-Coq 8.12 includes [major improvements](https://coq.github.io/doc/v8.12/refman/changes.html#refman) to the reference manual: in particular, the **documented syntax has been fixed** in a large part of the manual and the manual has been given a **new and more logical organization**.  This recent [Coq WG talk](https://youtu.be/foRHeEtORsM?t=3024) gives background on the changes to the manual since 2018 and the plans for the future.
+This recent [Coq WG talk](https://youtu.be/foRHeEtORsM?t=3024) gives background on the changes to the manual since 2018 and the plans for the future.
 
 The 8.12 manual is available at: https://coq.github.io/doc/v8.12/refman/
 
@@ -27,7 +27,7 @@ Many new pages have been created by splitting up and reorganizing material from 
 
 #### :warning: How can I help?
 
-The tables below list the new pages with a short summary of their status.
+The [tables below](#list-of-new-pages) list the new pages with a short summary of their status.
 
 Choose a page where there's no volunteer yet, add your name, an expected delivery date (non-binding of course, but it helps us keep track of what's in progress and what becomes delayed), create an issue and add a link to it in the table.
 
