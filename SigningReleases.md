@@ -22,6 +22,8 @@ Make sure to have (SSH) access to the Inria-CI virtual machines (the two followi
     
 Get a VNC client. These instructions should work for TigerVNC version 1.10.1.
 
+Check that the coq-osx1 slave is running at https://ci.inria.fr/project/coq/slaves, otherwise start it.
+
 # Log into the VM
 
 Create a SSH tunnel for the port 5900 (caveat: the Inria-CI documentation says to use the ports 3380 and 3389; these are for RDP, not VNC):
