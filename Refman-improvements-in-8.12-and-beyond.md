@@ -1,37 +1,56 @@
-Coq 8.12 includes [major improvements](https://coq.github.io/doc/v8.12/refman/changes.html#refman) to the reference manual: in particular, the **documented syntax has been fixed** in a large part of the manual and the manual has been given a **new and more logical organization**. [CEP#43](https://github.com/coq/ceps/pull/43) explains the motivation for this new organization. This recent [Coq WG talk](https://youtu.be/foRHeEtORsM?t=3024) gives background on the changes to the manual since 2018 and the plans for the future.
+The 8.12 improvements to the reference manual are the start of an
+effort to improve Coq documentation.  We believe the documentation
+needs considerable work to better serve the needs of the Coq
+community.  [CEP#43](https://github.com/coq/ceps/pull/43) explains
+the need and plans in more detail.
+
+Coq 8.12 includes [major improvements](https://coq.github.io/doc/v8.12/refman/changes.html#refman) to the reference manual: in particular, the **documented syntax has been fixed** in a large part of the manual and the manual has been given a **new and more logical organization**.  This recent [Coq WG talk](https://youtu.be/foRHeEtORsM?t=3024) gives background on the changes to the manual since 2018 and the plans for the future.
 
 The 8.12 manual is available at: https://coq.github.io/doc/v8.12/refman/
 
-But there is still a lot that could be done to improve the new manual in 8.12.0 (which is scheduled for July) and beyond. We are looking for **volunteers to help rewrite or add new material** (such as better explanations and more examples) to the new pages.
+There's still a lot that can be done to improve the new manual in 8.12.0 (which is scheduled for July) and beyond. We are looking for **volunteers to help refine, revise or add new material** (such as better explanations and more examples) to the new pages.
 
-### Summary of what was already done in Coq 8.12+beta1
+### What has already been done in Coq 8.12+beta1?
 
 - The introduction has been rewritten (feedback is welcome)
-- The previous organization, with a long list of top-level chapters, has given way to a new one, where the manual is organized in three main parts + an appendix, which are divided in a total of nine top-level chapters, which themselves are divided into multiple pages.
+- The previous organization, with a long list of top-level chapters, has given way to a new one, where the manual is organized in three main parts plus an appendix, which are divided in a total of nine top-level chapters, which themselves are divided into multiple pages.
 - The documented syntax has been fixed in most of the first two chapters (except the "Polymorphic Universes", "SProp", "Implicit Coercions", "Typeclasses" and "Program" pages).
 - The page documenting [Ltac](https://coq.github.io/doc/v8.12/refman/proof-engine/ltac.html) has been enhanced with new explanations and examples and the documented syntax has been fixed (feedback welcome).
 
-### What could still be improved in Coq 8.12.0 and further releases (*we need you!*) 
+### What can still be improved in Coq 8.12.0 and further releases? (*we need you!*) 
 
-Many new pages have been created from material coming from various sources in the previous organization. These pages often need:
+Many new pages have been created by splitting up and reorganizing material from various places in the 8.11 documentation. These pages often need:
 - a better introduction,
 - better explanations,
 - more examples,
-- and sometimes even a different structure.
+- and sometimes even different structures.
 
-#### :warning: What to do if you want to participate?
+#### :warning: How can I help?
 
-Below, we list the new pages and provide a short summary of their status.
+The tables below list the new pages with a short summary of their status.
 
-Choose a page where there is no volunteer yet, add your name, an expected delivery date (this is non binding of course, but it helps us keep track of what is going on and what is being delayed), create a new issue and add a link to it.
+Choose a page where there's no volunteer yet, add your name, an expected delivery date (non-binding of course, but it helps us keep track of what's in progress and what becomes delayed), create an issue and add a link to it in the table.
 
-If there is already a volunteer but you want to help, go to the issue and propose your help.
+If there's already a volunteer but you want to help, go to the issue and offer your help.
 
-If you need help or advice, you can ping [**@Zimmi48**](https://github.com/Zimmi48) and [**@jfehrle**](https://github.com/jfehrle) in your issue or start a chat on [Zulip](https://coq.zulipchat.com/#narrow/stream/237656-Coq-devs.20.26.20plugin.20devs).
+If you need help or advice, you can ping [**@Zimmi48**](https://github.com/Zimmi48) or [**@jfehrle**](https://github.com/jfehrle) in your issue or start a chat on [Zulip](https://coq.zulipchat.com/#narrow/stream/237656-Coq-devs.20.26.20plugin.20devs).
 
-If you need help from an expert, ping [**@Zimmi48**](https://github.com/Zimmi48), who will try to point you to the right person. Experts may also volunteer by going to the dedicated issue and proposing their help or by adding `@GitHub_nickname (expert)` to the volunteer column if there is no issue yet.
+If you need help from an expert, ping [**@Zimmi48**](https://github.com/Zimmi48), who will try to point you to the right person. Experts can volunteer by going to the dedicated issue and offering their help or by adding `@GitHub_nickname (expert)` to the volunteer column if there is no issue yet.
 
 If you need help with finding the right English formulation, ping [**@jfehrle**](https://github.com/jfehrle).
+
+
+### What's left for Coq 8.13?
+
+We plan to:
+* Revise the "PROOFS" section for Coq 8.13. In particular, we'll split the very long page
+on tactics into multiple and more focused pages ([**@Zimmi48**](https://github.com/Zimmi48)),
+* Split the Vernacular page and distribute its content throughout the manual, in particular
+into the "USING COQ" section ([**@Zimmi48**](https://github.com/Zimmi48)),
+* Finish updating the syntax in the documentation ([**@jfehrle**](https://github.com/jfehrle)) and
+* Make further improvements in the text.
+
+Help is welcome for adding new chapters or sections to the "USING COQ" section, for instance on "Reviewing a Coq formalization" or on "Proof engineering" topics such as maintenance and tests.
 
 ### List of new pages
 
@@ -75,13 +94,3 @@ If you need help with finding the right English formulation, ping [**@jfehrle**]
 | New page | Source of the material | Current state | Volunteers | Expected delivery date | Issue |
 |:--------:|:----------------------:|:-------------:|:----------:|:----------------------:|:-----:|
 |[Documenting Coq files with coqdoc](https://coq.github.io/doc/v8.12/refman/using/tools/coqdoc.html)|Utilities chapter|In good shape, could use some proofreading| | | |
-
-### What's left for Coq 8.13
-
-Revising the part of the manual on "Proofs" is left for Coq 8.13. In particular, the main task will be to revise the very long page on tactics into multiple and more focused pages, to fix the syntax and to improve the documentation. A call for help will be sent in due time.
-
-The Vernacular chapter will also be split and its content will be scattered throughout the manual, in particular in the part on "Using Coq".
-
-Help is welcome to add new chapters or sections to the "Using Coq" part, for instance on "Reviewing a Coq formalization" or on "Proof engineering" topics such as maintenance and tests.
-
-The documented syntax will be fixed in the rest of the manual.
