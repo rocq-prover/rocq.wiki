@@ -77,15 +77,14 @@ Interface for Browsing Proofs
 Presenting Proofs
 =================
 
--   `coqdoc` exports vernacular file to TeX or HTML. It is part of the Coq distribution and documented in the [Reference Manual](http://coq.inria.fr/doc).
--   enscript mode for Coq <http://www.cs.ru.nl/~milad/programs/enscript>
+-   `coqdoc` exports vernacular file to TeX or HTML. It is part of the Coq distribution and documented in the [Reference Manual](https://coq.inria.fr/refman/practical-tools/utilities.html#documenting-coq-files-with-coqdoc).
 
 Tactics packages
 ================
 
--   [Micromega](http://coq.inria.fr/contribs/Micromega.html): solves linear (Fourier-Motzkin) and non linear (Sum-of-Square's algorithm) systems of polynomial inequations; also provides a (partial) replacement for the Coq's `omega` tactic.
--   [Ssreflect](http://www.msr-inria.inria.fr/Projects/math-components) facilitates proof by small scale reflection, "a style of proof that ... provide\[s\] effective automation for many small, clerical proof steps. This is often accomplished by restating ("reflecting") problems in a more concrete form ... For example, in the Ssreflect library arithmetic comparison is not an abstract predicate, but a function computing a boolean. ([source](http://pauillac.inria.fr/pipermail/coq-club/2008/003486.html))"
--   [AAC\_tactics](http://sardes.inrialpes.fr/%7Ebraibant/aac%5Ftactics/) provides tactics that facilitates the rewriting of universal equations,modulo associative and possibly commutative operators, and modulo neutral elements (units).
+-   [Micromega](https://coq.inria.fr/refman/addendum/micromega.html): solves linear (Fourier-Motzkin) and non linear (Sum-of-Square's algorithm) systems of polynomial inequations; also provides a (partial) replacement for the Coq's `omega` tactic.
+-   [Ssreflect](https://coq.inria.fr/refman/proof-engine/ssreflect-proof-language.html) facilitates proof by small scale reflection, "a style of proof that ... provide\[s\] effective automation for many small, clerical proof steps. This is often accomplished by restating ("reflecting") problems in a more concrete form ... For example, in the Ssreflect library arithmetic comparison is not an abstract predicate, but a function computing a boolean. ([source](http://pauillac.inria.fr/pipermail/coq-club/2008/003486.html))"
+-   [AAC Tactics](https://github.com/coq-community/aac-tactics) provides tactics that facilitates the rewriting of universal equations,modulo associative and possibly commutative operators, and modulo neutral elements (units).
 
 Packaging extracted code
 ========================
