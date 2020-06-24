@@ -4,31 +4,6 @@ Coq (quasi) weekly Developer Calls
 If the page for the next Coq call does not exist yet, do not hesitate
 to create it by duplicating a previous one and adding your topics there.
 
-### Currently postponed topics:
-
-Please add them to a given call if you intend to discuss them.
-
-#### Topics needing triage
-
-If those are not discussed before 2020-06-19, they will be removed from this page where they are just taking space.
-
-- Is there a green light to continue #6651 (notation t.(fst) for primitive projections)?
-  (Hugo)
-
-- Avoiding exceptions-as-control in the codebase? `_exn` prefix for
-  functions that raise?
-
-- Garbage-collection of PRs?
-
-- How to organize ourselves to clarify and communicate on our objectives (HH: 10 minutes to start a discussion to be continued offline)?
-
-- Refreshing contents of the few ML files mentioning credits
-  https://github.com/coq/coq/pull/7198
-
-- Communication about stdlib2 (suggested by Arthur)
-
-- Integration of TLC tactics, somehow, somewhere (suggested by Arthur: let's have this discussion, like we have once every year :)
-
 List of Calls:
 --------------
 
