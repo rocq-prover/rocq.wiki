@@ -20,4 +20,4 @@ Ongoing work:
 
 - The Coq Platform (Michael Soegtrop)
 
-- Persistent arrays (Maxime Dénès)
+- Persistent arrays (Maxime Dénès, Benjamin Grégoire)
