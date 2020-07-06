@@ -1,3 +1,19 @@
 Ongoing work:
 
-- 
+- Inductive-inductive types (Matthieu Sozeau) 
+
+  https://coq.zulipchat.com/#narrow/stream/237656-Coq-devs.20.26.20plugin.20devs/topic/Induction.20induction
+
+- UIP / Lean importer (Gaëtan Gilbert)
+
+- Ltac2 (Pierre-Marie Pédrot)
+
+- VSCoq / IDEs (Maxime Dénès, ...)
+
+- stdlib2
+
+- Refactorings / functionalization of proof handling, global declarations (Emilio Jesus Gallego Arias)
+
+- dune
+
+- The Coq Platform (Michael Soegtrop)
