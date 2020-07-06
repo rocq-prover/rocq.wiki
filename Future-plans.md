@@ -8,7 +8,7 @@ Ongoing work:
 
 - Ltac2 (Pierre-Marie Pédrot)
 
-- VSCoq / IDEs (Maxime Dénès, ...)
+- VSCoq / IDEs (Maxime Dénès, Enrico Tassi, ...)
 
 - [stdlib2](https://github.com/coq/stdlib2) (Maxime Dénès, ...)
 
