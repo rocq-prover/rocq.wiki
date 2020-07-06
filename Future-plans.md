@@ -8,8 +8,6 @@ Ongoing work:
 
 - Ltac2 (Pierre-Marie Pédrot)
 
-- Primitive Arrays
-
 - VSCoq / IDEs (Maxime Dénès, ...)
 
 - stdlib2 (Maxime Dénès, ...)
