@@ -19,3 +19,5 @@ Ongoing work:
 - dune (Emilio Jesus Gallego Arias, ...)
 
 - The Coq Platform (Michael Soegtrop)
+
+- Persistent arrays (Maxime Dénès)
