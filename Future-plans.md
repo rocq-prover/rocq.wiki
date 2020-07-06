@@ -16,7 +16,7 @@ Ongoing work:
 
 - dune (Emilio Jesus Gallego Arias, ...)
 
-- The Coq Platform (Michael Soegtrop)
+- [The Coq Platform](https://github.com/MSoegtropIMC/coq-platform/blob/master/charter.md) (Michael Soegtrop)
 
 - Persistent arrays (Maxime Dénès, Benjamin Grégoire)
 
