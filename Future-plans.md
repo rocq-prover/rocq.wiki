@@ -19,3 +19,5 @@ Ongoing work:
 - The Coq Platform (Michael Soegtrop)
 
 - Persistent arrays (Maxime Dénès, Benjamin Grégoire)
+
+- Reference manual restructuring + improvements (Théo Zimmermann, Jim Fehrle...) [[Refman improvements in 8.12 and beyond]]
