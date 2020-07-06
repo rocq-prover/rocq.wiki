@@ -1,6 +1,6 @@
 Ongoing work:
 
-- Inductive-inductive types (Matthieu Sozeau) 
+- Inductive-inductive types / recursive-recursive functions (Matthieu Sozeau) 
 
   https://coq.zulipchat.com/#narrow/stream/237656-Coq-devs.20.26.20plugin.20devs/topic/Induction.20induction
 
