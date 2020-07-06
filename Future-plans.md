@@ -14,6 +14,6 @@ Ongoing work:
 
 - Refactorings / functionalization of proof handling, global declarations (Emilio Jesus Gallego Arias)
 
-- dune
+- dune (Emilio Jesus Gallego Arias, ...)
 
 - The Coq Platform (Michael Soegtrop)
