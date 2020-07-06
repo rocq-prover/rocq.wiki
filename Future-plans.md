@@ -10,7 +10,7 @@ Ongoing work:
 
 - VSCoq / IDEs (Maxime Dénès, ...)
 
-- stdlib2
+- stdlib2 (Maxime Dénès, ...)
 
 - Refactorings / functionalization of proof handling, global declarations (Emilio Jesus Gallego Arias)
 
