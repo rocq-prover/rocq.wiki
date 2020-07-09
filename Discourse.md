@@ -12,7 +12,7 @@ This page will gather some tips and tricks about Discourse.
 
 ### Receiving new messages by e-mail
 
-You can activate mailing list mode globally in your preferences ([`https://coq.discourse.group/u/<username>/preferences/emails`](https://coq.discourse.group/my/preferences/emails)). You can then mute some specific categories and unsubscribe from threads you are not interested in.
+You can activate mailing list mode globally in [your preferences](https://coq.discourse.group/my/preferences/emails). You can then mute some specific categories and unsubscribe from threads you are not interested in.
 
 If you only want to receive e-mails for new messages in a selection of categories, and receive e-mail notifications for other categories only when you are mentioned or replied to, then you can "watch" these categories. Your e-mail preferences can be tweaked to receive e-mails even when you are active on the website.
 
