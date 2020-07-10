@@ -4,6 +4,9 @@ Coq (quasi) weekly Developer Calls
 If the page for the next Coq call does not exist yet, do not hesitate
 to create it by duplicating a previous one and adding your topics there.
 
+For last-minute details about who will be available for a call or whether a call will be postponed, see
+[Zulip](https://coq.zulipchat.com/#narrow/stream/237656-Coq-devs.20.26.20plugin.20devs/topic/Coq.20Call).
+
 List of Calls:
 --------------
 
