@@ -8,7 +8,7 @@ The Coq Users and Developers Workshop is an event that brings together the core 
 Date
 ----
 
-The CUDW 2020 will take place from 2020/06/22 to 2020/06/26.
+The CUDW 2020 was going to take place from 2020/06/22 to 2020/06/26, it was postponed due to the ongoing COVID epidemic.
 
 Location
 --------
