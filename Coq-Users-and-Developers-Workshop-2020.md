@@ -15,7 +15,7 @@ Location
 
 TBA
 
-Not far from Nantes, probably along the shores of the Atlantic ocean.
+~~Not far from Nantes, probably along the shores of the Atlantic ocean.~~ Presumably online.
 
 Sponsors
 --------
@@ -27,10 +27,10 @@ Program
 
 TBA
 
-Gitter room
+Zulip room
 -----------
 
-https://gitter.im/coq/CUDW2020
+TBA
 
 This is the preferred channel for public discussion with other participants and with the organizers. Feel also free to contact the organizers directly by e-mail.
 
@@ -46,7 +46,6 @@ Organizers
 ----------
 
 - Pierre-Marie Pédrot
-- Théo Zimmermann
 
 If you need additional funding, please contact the organizers.
 
