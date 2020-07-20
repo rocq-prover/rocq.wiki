@@ -10,6 +10,8 @@ For last-minute details about who will be available for a call or whether a call
 List of Calls:
 --------------
 
+[Summer Schedule Poll](https://framadate.org/CHqXytAJQYGWZhRE)
+
 Format for the page is `YYYY-MM-DD.md`:
 - [Coq-Call-2020-07-15](Coq-Call-2020-07-15)
 - Coq-Call-2020-07-08: postponed to next week
