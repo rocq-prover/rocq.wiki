@@ -10,7 +10,7 @@ For last-minute details about who will be available for a call or whether a call
 List of Calls:
 --------------
 
-[Summer Schedule Poll](https://framadate.org/CHqXytAJQYGWZhRE)
+Summer break - we will resume Coq Calls on September 2nd 2020.
 
 Format for the page is `YYYY-MM-DD.md`:
 - [Coq-Call-2020-07-22](Coq-Call-2020-07-22)
