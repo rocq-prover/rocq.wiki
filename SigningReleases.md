@@ -1,5 +1,4 @@
-This page briefly describes how to get a signed package for mac OS from an unsigned one
-(e.g., the DMG artifact built by the CI process).
+This page describes the process to sign the macOS installer.
 
 # Overview
 
@@ -14,7 +13,7 @@ Get the credentials:
   - the Inria-CI password (see: <https://inria-ci.gitlabpages.inria.fr/doc/page/slaves_access_tutorial/#basics>)
   - the Unix password to log in the VM
   - the password of the certificate
-  
+
 Make sure to have (SSH) access to the Inria-CI virtual machines (the two following lines are recommended to appear in `~/.ssh/config`, where `<INRIACI-UID>` is the Uid — not the user name — for Inria-CI):
 
     Host *.ci
@@ -24,31 +23,29 @@ Get a VNC client. These instructions should work for TigerVNC version 1.10.1.
 
 Check that the coq-osx1 slave is running at https://ci.inria.fr/project/coq/slaves, otherwise start it.
 
-# Log into the VM
+# Log into the VM using the VNC client
 
-Create a SSH tunnel for the port 5900 (caveat: the Inria-CI documentation says to use the ports 3380 and 3389; these are for RDP, not VNC):
+Create an SSH tunnel for the port 5900 (caveat: the Inria-CI documentation says to use the ports 3380 and 3389; these are for RDP, not VNC):
 
     ssh -vvvv <INRIACI-UID>@ci-ssh.inria.fr -L 5900:coq-osx1:5900
     
-Run `vncviewer localhost` and give the Inria-CI password. Log in the “ci” user account. Triple-check the keyboard layout. (ppedrot: I had to use the US keyboard layout for the login to work.)
+Run `vncviewer localhost` and provide the Inria-CI password.
 
-The following instructions may be run either from a terminal through the VNC client or — at your convenience — through a SSH shell. However, the signing procedure requires a graphical client to be open.
+You should then see a macOS login prompt. Log in the “ci” user account with the Unix password. Note that the VM's keyboard layout might not be the same as your own keyboard layout (check and possibly modify the keyboard layout in the top-left corner).
+
+The following instructions may be run either from a terminal through the VNC client or — at your convenience — through an SSH shell.
 
 # Getting ready
 
-Get the stuff to sign from a trusted source.
+Download the unsigned `.dmg`, open it, and copy the `.app` it contains to `~/coq/bin`.
 
-On the VM, in the `~/coq/` directory, there is a file `prepare.sh`.
-
-Fix the definition of the `SRCURL` variable in `prepare.sh` and source this file: `. prepare.sh`. This will define a few useful commands.
-
-Run `coq_download`: this will download the sources of Coq according to the `SRCURL` variable (as updated above), unpack them and change the working directory.
-
-Create a `bin` directory and move the application to sign in there (e.g., `mkdir bin; mv ~/CoqIDE_8.11.1.app/ bin/`).
+In a terminal, open the `~/coq/` directory and run `. prepare.sh`.
 
 # Sign
 
 Define the `MACOS_CERTIFICATE_PASSWORD` environment variable to hold the password of the signing certificate: `export MACOS_CERTIFICATE_PASSWORD="…"`
+
+In addition, you should also define the `VERSION` variable. The signing script assumes that the application to sign will be `bin/CoqIDE_${VERSION}.app`. If that's not the case, you should fix `prepare.sh`.
 
 Run `coq_sign`.
 
@@ -58,15 +55,14 @@ Warning: if something goes wrong during this step, the machine will be in a brok
 
 Run `coq_post_bundle`: this takes some time and leaves the final result in the `./_build` directory.
 
-Move the result to somewhere convenient: `mv _build/*dmg ~/`.
-
-Check the result (open the DMG, install CoqIDE, run it…).
 The signature can be checked with: `codesign -dv --verbose=4 /Applications/CoqIDE_….app/`.
 
-Exfilter the result (e.g. using `scp` from outside the VM).
+However, CoqIDE cannot be run on this version of macOS (it needs 10.13 or higher and the VM is on macOS 10.12).
 
 # Clean
 
-Log out from the VM, close the SSH tunnel, etc.
+Export the result (e.g. by uploading it on a draft release on GitHub) and clean the `~/coq` folder.
 
-Log again into the VM and make sure that the `~/.bash_history` file does not contain sensitive data…
+Quit the terminal and open a new one and check that your session hasn't been recorded (we don't want to save the password of the certificate into `~/.bash_history`). In principle, it should be the case if you have sourced `prepare.sh` at the beginning. Otherwise, delete `~/.bash_history`.
+
+Log out from the VM, close the SSH tunnel, etc.
