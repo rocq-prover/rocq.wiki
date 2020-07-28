@@ -27,6 +27,13 @@ To create a new topic by e-mail, write to one of these addresses (depending on t
 - coq+announcements@discoursemail.com
 - coq+miscellaneous@discoursemail.com
 
+And for the language-specific categories:
+- coq+zh@discoursemail.com
+- coq+es@discoursemail.com
+- coq+fr@discoursemail.com
+- coq+de@discoursemail.com
+- coq+ru@discoursemail.com
+
 *Warning*: formatting will be applied following the standard Markdown conventions. As a consequence, indentation will be lost unless you put more than four spaces (in which case your text will be interpreted as code and printed verbatim). Also, numerous dashes `--------` have sometimes been interpreted as marking the end of the message and led to the rest being cut out.
 
 ## Posting in other languages than English
