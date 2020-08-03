@@ -69,6 +69,8 @@ Installation of Coq in WSL
 
 An important word about WSL and files: WSL has its own file system nested inside the Windows filesystem.  The metadata on files written by WSL processes differs from that of files written by Windows processes.  Windows processes **must not** write to files in the WSL file system; this will cause tears.  On the other hand, WSL processes can safely write files in the Windows file system.  WSL is aware of the difference and handles that case correctly.  While the Coq binaries and libraries will be stored in the WSL file system, proof files that you create and modify in CoqIDE or emacs should be saved only in the Windows file system.  For example, /mnt/c/myproofs corresponds to C:\myproofs.
 
+**Update:** this limitation doesn't apply to WSL in Windows 10 version 1903.  In WSL2 (in version 2004), I/O to the Windows filesystem is very slow, so it's better to put the files in Linux file filesystem.  See [[wsl2] filesystem performance is much slower than wsl1 in /mnt](https://github.com/microsoft/WSL/issues/4197).
+
 
 Front-end setup in WSL
 ----------------------
