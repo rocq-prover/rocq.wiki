@@ -13,6 +13,7 @@ List of Calls:
 Summer break - we will resume Coq Calls on September 2nd 2020.
 
 Format for the page is `YYYY-MM-DD.md`:
+- [Coq-Call-2020-09-02](Coq-Call-2020-09-02)
 - [Coq-Call-2020-07-22](Coq-Call-2020-07-22)
 - [Coq-Call-2020-07-15](Coq-Call-2020-07-15)
 - Coq-Call-2020-07-08: postponed to next week
