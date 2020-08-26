@@ -73,11 +73,11 @@ From 2004, Loïc Pottier and André Hirschowitz started using Coq to for teachin
 
 In 2005, Cezary Kaliszyk developed [ProofWeb](http://www.cs.ru.nl/~cek/proofweb/ProofWeb), a web server that allows to use online Coq and other proof assistants. This service has been used as a tool for various classes in computer science and mathematics at the University of Nijmegen (see paper [Ref3](#Ref3)).
 
-In 2006 and 2007, Aaron Stump used Coq as a tool to teach Logic and Discrete Math at the undergraduate level. One of the objective was to learn students what a proof is. The [2006](http://cl.cse.wustl.edu./classes/cse240-spring06) and [2007](http://cl.cse.wustl.edu./classes/cse240-spring07) homepages of the class are available online.
+In 2006 and 2007, Aaron Stump used Coq as a tool to teach Logic and Discrete Math at the undergraduate level. One of the objective was to learn students what a proof is. <!--The [2006](http://cl.cse.wustl.edu./classes/cse240-spring06) and [2007](http://cl.cse.wustl.edu./classes/cse240-spring07) homepages of the class are available online.-->
 
 In 2007, Jakub Sakowicz and Jacek Chrząszcz developed [Papuq](http://www.mimuw.edu.pl/~chrzaszc/Papuq), an extension of [CoqIde](CoqIde) designed for teaching logic and set theory at Warsaw University (see paper [Ref5](#Ref5)).
 
-In 2007, Sungwoo Park started to teach a [logic class](http://www.postech.ac.kr/~gla/cs433/) using Coq for the assignments at [Postech](http://www.postech.ac.kr).
+In 2007, Sungwoo Park started to teach a <!--[logic class](http://www.postech.ac.kr/~gla/cs433/)--> logic class using Coq for the assignments at [Postech](http://www.postech.ac.kr).
 
 In 2008, Anne Mulhern taught an informal semester long seminar [CoqTalks](http://www.cs.wisc.edu/~mulhern/coqtalks/2008.01/index.html) on using Coq to write formal proofs and using the Penn PL club metatheory library to prove language properties.
 
