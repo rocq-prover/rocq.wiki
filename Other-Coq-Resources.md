@@ -38,7 +38,6 @@ Warning: the rest of this page may contain deprecated information.
 -   [Marking cases and subcases in proofs](Case%20(tactic))
 -   [Folding definitions in multiple places](Folding%20tactics)
 -   [A conditional tactical](if/then/else%20(tactical))
--   [An aggressive version of subst](subst++%20(tactic))
 -   [Decomposing all record-like structures](decompose%20records%20(tactic))
 -   [Solving a goal by inversion on an unspecified hypothesis](solve%20by%20inversion%20(tactic))
 -   [Solve goals about list inclusion](InTac)
