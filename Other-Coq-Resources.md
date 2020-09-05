@@ -28,7 +28,7 @@ Warning: the rest of this page may contain deprecated information.
 -   Induction
     -   How do I do [mutual induction](Mutual%20Induction)?
     -   How do I do [induction over a type containing pairs](Induction%20over%20a%20type%20containing%20pairs)?
-    -   How can I do [induction with self defined cases](InductionWithSelfDefinedCases) ?
+    -   How can I do [induction with self defined cases](Induction%20with%20self%20defined%20cases) ?
 -   [Tips on code extraction](Extraction)
 -   [Tips on improving performance](Performance)
 -   [Tips on notation (Haskell-style list comprehension)](ListComprehensionNotation)
