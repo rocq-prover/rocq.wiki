@@ -51,7 +51,7 @@ High-Level Advice and Guidance
 -   Where can I learn about proofs for languages with [variable binding](BindingRepresentation)?
 -   How can I get better [Performance](Performance) out of Coq?
 -   What hints can you give me about [Extraction](Extraction) of OCaml/Haskell/Scheme code?
--   How can I do [induction with self defined cases](InductionWithSelfDefinedCases) ?
+-   How can I do [induction with self defined cases](Induction-with-self-defined-cases.md) ?
 -   How do [ImplicitArguments](ImplicitArguments) work?
 -   How can I input unicode characters for Coq independently of my editor using [XCompose](XComposeAndNotations) (X graphical servers only) or the [TeX input method](TeXInputMethodForUnicodeNotations) (Unix systems).
 -   How can I [build the CoqIDE under Mac OS X without X11](BuildingCoqOnMac)
