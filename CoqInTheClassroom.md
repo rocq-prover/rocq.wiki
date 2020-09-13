@@ -71,7 +71,7 @@ In 2003, Frédérique Guilhot formalised geometry in a way close to the way it i
 
 From 2004, Loïc Pottier and André Hirschowitz started using Coq for teaching mathematics to undergraduate students at the University of Nice. They set up a [Wiki Coq Web](http://pcmath165.unice.fr/wcw/spikini/?wiki=AccueilWikiCoqWeb) that collects course notes and exercices, all of them being formally checkable via a Coq web server. The Coq web server, [CoqWeb](CoqWeb), can also be used via the [Wims](http://wims.unice.fr/wims/en_home.html) collection of exercices.
 
-In 2005, Cezary Kaliszyk developed [ProofWeb](http://www.cs.ru.nl/~cek/proofweb/ProofWeb), a web server that allows to use online Coq and other proof assistants. This service has been used as a tool for various classes in computer science and mathematics at the University of Nijmegen (see paper [Ref3](#Ref3)).
+In 2005, Cezary Kaliszyk developed [ProofWeb](http://prover.cs.ru.nl/login.php), a web server that allows to use online Coq and other proof assistants. This service has been used as a tool for various classes in computer science and mathematics at the University of Nijmegen (see paper [Ref3](#Ref3)).
 
 In 2006 and 2007, Aaron Stump used Coq as a tool to teach Logic and Discrete Math at the undergraduate level. One of the objective was to learn students what a proof is. <!--The [2006](http://cl.cse.wustl.edu./classes/cse240-spring06) and [2007](http://cl.cse.wustl.edu./classes/cse240-spring07) homepages of the class are available online.-->
 
