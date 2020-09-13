@@ -99,7 +99,7 @@ Bibliography
 
 <a name="Ref2">Ref2</a>: F. Guilhot, [Formalisation en Coq et visualisation d'un cours de géométrie pour le lycée](http://www-sop.inria.fr/lemme/Frederique.Guilhot/tsi.pdf), Technique et Science Informatiques, vol. 24(9), Langages applicatifs, pp 1113-1138, Hermes Science, 2005.
 
-<a name="Ref3">Ref3</a>: Kaliszyk, F. Wiedijk, [Teaching logic using a state-of-the-art proof assistant](http://www.cs.ru.nl/~cek/proofweb/pate.pdf), Proceedings of PATE'07, H. Geuvers and P. Courtieu editors. Elsevier, 2007.
+<a name="Ref3">Ref3</a>: Kaliszyk, F. Wiedijk, [Teaching logic using a state-of-the-art proof assistant](https://www.researchgate.net/publication/44922837_Teaching_logic_using_a_state-of-art_proof_assistant), Proceedings of PATE'07, H. Geuvers and P. Courtieu editors. Elsevier, 2007.
 
 <a name="Ref4">Ref4</a>: Narboux, [Toward the use of a proof assistant to teach mathematics](http://www4.in.tum.de/~narboux/slides/bristol2005.pdf), Proceedings of ICTMT7, 2005.
 
