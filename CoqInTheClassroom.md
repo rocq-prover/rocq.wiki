@@ -46,7 +46,7 @@ Another experiment has been made by David Delahaye, Mathieu Jaume and Virgile Pr
 
 A similar master-level class on formal methods and specification languages has been taught by Catherine Dubois using Coq. This was at [ENSIIE](http://www.iie.cnam.fr), a computer science engineer school attached to the CNAM. Groups were composed of 15 to 20 students.
 
-In 2004, Pierre Castéran and Richard Moot used Coq in the context of a [course](http://esslli2004.loria.fr/giveabs.php?14) on *Proof automation for type-logical grammars*\] at ESSLLI. Their Coq material is avalaible [online](http://www.labri.fr/perso/casteran/esslli2004/index.html).
+In 2004, Pierre Castéran and Richard Moot used Coq in the context of a [course](https://www.researchgate.net/publication/265287932_Proof_Automation_for_Type-Logical_Grammars) on *Proof automation for type-logical grammars*\] at ESSLLI. Their Coq material is avalaible [online](http://www.labri.fr/perso/casteran/esslli2004/index.html).
 
 In 2007, Yves Bertot used Coq as a support for an intensive 4-day class *Semantics in Calculus of Constructions* at Chalmers University. The [course notes](http://groups.google.com/group/chalmers-cs-semantics-in-coq) are freely available.
 
