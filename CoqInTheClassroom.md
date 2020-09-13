@@ -101,6 +101,6 @@ Bibliography
 
 <a name="Ref3">Ref3</a>: Kaliszyk, F. Wiedijk, [Teaching logic using a state-of-the-art proof assistant](https://www.researchgate.net/publication/44922837_Teaching_logic_using_a_state-of-art_proof_assistant), Proceedings of PATE'07, H. Geuvers and P. Courtieu editors. Elsevier, 2007.
 
-<a name="Ref4">Ref4</a>: Narboux, [Toward the use of a proof assistant to teach mathematics](http://www4.in.tum.de/~narboux/slides/bristol2005.pdf), Proceedings of ICTMT7, 2005.
+<a name="Ref4">Ref4</a>: Narboux, [Toward the use of a proof assistant to teach mathematics](https://www.researchgate.net/publication/44897730_Toward_the_use_of_a_proof_assistant_to_teach_mathematics), Proceedings of ICTMT7, 2005.
 
 <a name="Ref5">Ref5</a>: Sakowicz, J. Chrząszcz, [Papuq, a Coq assistant](http://www.mimuw.edu.pl/~chrzaszc/papers/Sakowicz-Chrzaszcz_Papuq_a_Coq_assistant.pdf), Proceedings of PATE'07, H. Geuvers and P. Courtieu editors. Elsevier, pp 79-96, 2007.
