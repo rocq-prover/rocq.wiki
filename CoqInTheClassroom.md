@@ -95,7 +95,7 @@ The [GeoProof](https://cermat.org/events/MathUI/07/proceedings/Narboux-Geoproof-
 Bibliography
 ============
 
-<a name="Ref1">Ref1</a>: D. Delahaye, M. Jaume, V. Prevosto, [Coq, un outil pour l'enseignement](http://focal.inria.fr/site/images/stories/articles/delahayetsi05.pdf), Technique et Science Informatiques, vol. 24(9), Langages applicatifs, pp 1139-1160, Hermes Science, 2005.
+<a name="Ref1">Ref1</a>: D. Delahaye, M. Jaume, V. Prevosto, [Coq, un outil pour l'enseignement](http://focalize.inria.fr/resources/articles/delahayetsi05.pdf), Technique et Science Informatiques, vol. 24(9), Langages applicatifs, pp 1139-1160, Hermes Science, 2005.
 
 <a name="Ref2">Ref2</a>: F. Guilhot, [Formalisation en Coq et visualisation d'un cours de géométrie pour le lycée](http://www-sop.inria.fr/lemme/Frederique.Guilhot/tsi.pdf), Technique et Science Informatiques, vol. 24(9), Langages applicatifs, pp 1113-1138, Hermes Science, 2005.
 
