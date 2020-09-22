@@ -1,6 +1,7 @@
 This page is meant to collect some miscellaneous benchmarks:
 
 <details><summary>4.07.1 vs 4.11.1:</summary>
+
 ```
 ┌─────────────────────────────┬──────────────────────────┬──────────────────────────────────────────────┬──────────────────────────────────────────────┬────────────────────────────────┬───────────────────┐
 │                             │      user time [s]       │                  CPU cycles                  │               CPU instructions               │     max resident mem [KB]      │    mem faults     │
