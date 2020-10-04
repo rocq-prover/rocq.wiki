@@ -58,7 +58,7 @@ Andrew W. Appel used Coq in a class on *Automated Theorem Proving* [Fall 2007](h
 
 Paweł Urzyczyn used Coq as a tool for teaching *Theoretical Foundations of Theorem Proving Systems* (Winter 2006-07) at Warsaw University.
 
-Greg Morrisett (Harvard): I've been teaching an undergraduate PL course using Coq. We've done a big chunk of Winskell's book, and parts of Pierce's book as well. The course website is [here](http://www.eecs.harvard.edu/cs152/).
+Greg Morrisett (Harvard): I've been teaching an undergraduate PL course using Coq. We've done a big chunk of Winskell's book, and parts of Pierce's book as well. The course website is [here](https://www.seas.harvard.edu/courses/cs152).
 
 Yves Bertot (INRIA): For teaching purpose, I have a project on the thorough description of a very small imperative programming language. The development contains two variants of operational semantics (small-step --also called SOS in my development-- or big-step --also called natural semantics), denotational semantics, Hoare logic, Dijkstra's weakest precondition calculus, and abstract interpretation; I intended to add a formally verified compiler. The programming language I work on is minimal, as it only contains constructs for assignment, while-loops and sequences and each aspect is covered in a few hundred lines of Coq code.
 
