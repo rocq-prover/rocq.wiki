@@ -6,9 +6,9 @@ Teaching Coq
 Short courses for working researchers
 -------------------------------------
 
-From 1993, the [TYPES](http://www.cs.chalmers.se/Cs/Research/Logic/Types) summer school had courses on Coq as part of its curriculum. In particular, Yves Bertot's course in 2006 led to a tutorial named [Coq in a hurry](%5Bhttp://cel.archives-ouvertes.fr/inria-00001173/en). Notice that other proof assistants related to the TYPES European working group were taught too (in the 2007 edition, this included Isabelle, Matita and Mizar). Most attendees were PhD students but these summer schools were opened to senior people too.
+From 1993, the [TYPES](http://www.cs.chalmers.se/Cs/Research/Logic/Types) summer school had courses on Coq as part of its curriculum. In particular, Yves Bertot's course in 2006 led to a tutorial named [Coq in a hurry](http://cel.archives-ouvertes.fr/inria-00001173/en). Notice that other proof assistants related to the TYPES European working group were taught too (in the 2007 edition, this included Isabelle, Matita and Mizar). Most attendees were PhD students but these summer schools were opened to senior people too.
 
-Between 1999 and 2002, a few formations were organised by the [LogiCal](http://logical.inria.fr) team (formerly Coq team). It was generally three-day-long intensive formations hosting senior people from industry and academy. The material is now rather old as the last such session was using Coq V7.2.
+Between 1999 and 2002, a few formations were organised by the [TypiCal](https://www.lix.polytechnique.fr/typical/) team (formerly Coq team). It was generally three-day-long intensive formations hosting senior people from industry and academy. The material is now rather old as the last such session was using Coq V7.2.
 
 In 2006, Pierre Castéran proposed a 3-hours introduction to Coq at the [JFLA](jfla.inria.fr/2006) conference. It was based on his formalisation of ordinals and entitled [Le Coq au Pauillac et aux omégas](http://www.labri.fr/perso/casteran/Cantor/JFLA2006.pdf).
 
