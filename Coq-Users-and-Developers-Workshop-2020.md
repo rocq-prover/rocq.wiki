@@ -53,6 +53,7 @@ Registration to this event is free but should be done for organization purposes.
 - Kenji Maillard
 - Enrico Tassi
 - Emilio Jesús Gallego Arias
+- Anton Trunov (@anton-trunov)
 
 Organizers
 ----------
