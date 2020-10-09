@@ -45,17 +45,18 @@ Registration to this event is free but should be done for organization purposes.
 
 ### List of participants
 
-- Pierre-Marie Pédrot
 - Cyril Cohen (@CohenCyril)
 - Maxime Dénès
-- Théo Zimmermann (@Zimmi48)
+- Emilio Jesús Gallego Arias
 - Hugo Herbelin
 - Assia Mahboubi 
 - Kenji Maillard
 - Erik Martin-Dorel (@erikmd)
+- Karl Palmskog
+- Pierre-Marie Pédrot
 - Enrico Tassi
-- Emilio Jesús Gallego Arias
 - Anton Trunov (@anton-trunov)
+- Théo Zimmermann (@Zimmi48)
 
 Organizers
 ----------
