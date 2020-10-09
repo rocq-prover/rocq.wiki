@@ -32,9 +32,11 @@ Since this will happen remotely, we need to settle for a program that allows att
 Zulip room
 -----------
 
+The CUDW 2020 has a dedicated Zulip stream.
+
 https://coq.zulipchat.com/#narrow/stream/255971-CUDW-2020
 
-This is the preferred channel for public discussion with other participants and with the organizers. Feel also free to contact the organizers directly by e-mail.
+This is the preferred channel for public discussion with other participants and with the organizers. It is recommended to subscribe to it in order not to miss any notifications about the CUDW. Feel also free to contact the organizers directly by e-mail.
 
 Registration
 ------------
