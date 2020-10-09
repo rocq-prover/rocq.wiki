@@ -49,6 +49,7 @@ Registration to this event is free but should be done for organization purposes.
 - Cyril Cohen (@CohenCyril)
 - Théo Zimmermann (@Zimmi48)
 - Assia Mahboubi 
+- Kenji Maillard
 
 Organizers
 ----------
