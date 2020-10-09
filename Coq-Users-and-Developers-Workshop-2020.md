@@ -51,6 +51,7 @@ Registration to this event is free but should be done for organization purposes.
 - Assia Mahboubi 
 - Kenji Maillard
 - Enrico Tassi
+- Emilio Jesús Gallego Arias
 
 Organizers
 ----------
