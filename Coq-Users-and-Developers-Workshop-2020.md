@@ -50,6 +50,7 @@ Registration to this event is free but should be done for organization purposes.
 - Théo Zimmermann (@Zimmi48)
 - Assia Mahboubi 
 - Kenji Maillard
+- Enrico Tassi
 
 Organizers
 ----------
@@ -69,6 +70,10 @@ Proposed Projects and Ideas
   - Behavior of `tclZero` w.r.t. `Exninfo.t`, also, some errors are absorbed in the monad and they should not, it is also possible to improve backtraces.
   - Further refactorings of the vernacular data type, including a distinguished type for tactics.
   - adding https://github.com/janestreet/patdiff support [as a vendored library]
+
+### Enrico
+
+  - finish make -> dune transition
 
 Talk Proposals
 --------------
