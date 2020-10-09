@@ -47,6 +47,7 @@ Registration to this event is free but should be done for organization purposes.
 
 - Pierre-Marie Pédrot
 - Cyril Cohen (@CohenCyril)
+- Maxime Dénès
 - Théo Zimmermann (@Zimmi48)
 - Hugo Herbelin
 - Assia Mahboubi 
