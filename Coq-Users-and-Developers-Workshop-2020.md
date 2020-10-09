@@ -54,6 +54,7 @@ Registration to this event is free but should be done for organization purposes.
 - Enrico Tassi
 - Emilio Jesús Gallego Arias
 - Anton Trunov (@anton-trunov)
+- Maxime Dénès
 
 Organizers
 ----------
