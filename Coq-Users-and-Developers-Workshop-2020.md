@@ -8,14 +8,14 @@ The Coq Users and Developers Workshop is an event that brings together the core 
 Date
 ----
 
-The CUDW 2020 was going to take place from 2020/06/22 to 2020/06/26, it was postponed due to the ongoing COVID epidemic.
+The CUDW 2020 will take place from 2020/11/30 to 2020/12/04.
+
+It was originally going to take place from 2020/06/22 to 2020/06/26, but was postponed due to the ongoing COVID epidemic.
 
 Location
 --------
 
-TBA
-
-~~Not far from Nantes, probably along the shores of the Atlantic ocean.~~ Presumably online.
+The CUDW 2020 will be held remotely, although the channels it will rely on have not been decided yet.
 
 Sponsors
 --------
@@ -30,24 +30,23 @@ TBA
 Zulip room
 -----------
 
-TBA
+https://coq.zulipchat.com/#narrow/stream/255971-CUDW-2020
 
 This is the preferred channel for public discussion with other participants and with the organizers. Feel also free to contact the organizers directly by e-mail.
 
 Registration
 ------------
 
-Registration to this event is free but *mandatory* for organization purposes. To register you should simply add your name in the list of participants below.
+Registration to this event is free but should be done for organization purposes. To register you should simply insert your name in the list of participants below, ideally alphabetically.
 
-Please include your e-mail address (in a human readable form).
+### List of participants
 
+- Pierre-Marie Pédrot
 
 Organizers
 ----------
 
 - Pierre-Marie Pédrot
-
-If you need additional funding, please contact the organizers.
 
 Proposed Projects and Ideas
 ---------------------------
