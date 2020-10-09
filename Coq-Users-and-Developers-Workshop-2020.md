@@ -42,6 +42,7 @@ Registration to this event is free but should be done for organization purposes.
 ### List of participants
 
 - Pierre-Marie Pédrot
+- Cyril Cohen (@CohenCyril)
 
 Organizers
 ----------
