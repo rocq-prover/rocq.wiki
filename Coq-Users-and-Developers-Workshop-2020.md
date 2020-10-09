@@ -27,6 +27,8 @@ Program
 
 TBA
 
+Since this will happen remotely, we need to settle for a program that allows attendants to easily follow the CUDW even if they are not in the same time zone. For the record, most Coq developers live in the CEST timezone.
+
 Zulip room
 -----------
 
