@@ -65,8 +65,8 @@ Proposed Projects and Ideas
 
   - I'd like to a recreation of my current dev setup from scratch, and record it so it can be watched in Youtube. This setup includes a fully composed build, mu-repo, and some other goodies.
   - I'd like to see a demo of Octobox and other ideas / tools people use in managing their Github/Gitlab workflows.
-  - Porting Coq to OCaml multicore
-  - Extraction support on Dune's Coq language
+  - Porting Coq to OCaml multicore [already done, but structural issues to be discussed]
+  - Extraction support on Dune's Coq language [already done]
   - Consolidation of the Grammar extensions, in particular removing duplications between gramlib and Coq, and integrating generic arguments into Gramlib.
   - Behavior of `tclZero` w.r.t. `Exninfo.t`, also, some errors are absorbed in the monad and they should not, it is also possible to improve backtraces.
   - Further refactorings of the vernacular data type, including a distinguished type for tactics.
@@ -75,6 +75,7 @@ Proposed Projects and Ideas
 ### Enrico
 
   - finish make -> dune transition
+    + [Emilio] I was thinking of doing "working groups" like 2/3 hours, this could go inside the Dune working group.
 
 Talk Proposals
 --------------
