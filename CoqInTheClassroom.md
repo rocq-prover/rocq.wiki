@@ -86,7 +86,7 @@ Coq is used in a [master class on geometry](http://mathinfo.unistra.fr/offre-de-
 Other resources
 ===============
 
-A [thread](http://pauillac.inria.fr/pipermail/coq-club/2007/002885.html) on using Coq for teaching on the Coq-Club mailing list.
+A [thread](https://sympa.inria.fr/sympa/arc/coq-club/2007-06/msg00014.html) on using Coq for teaching on the Coq-Club mailing list.
 
 The TYPES [Proof Assistants and Types in Education](http://lists.seas.upenn.edu/pipermail/types-announce/2007/000375.html) (PATE 2007) workshop.
 
