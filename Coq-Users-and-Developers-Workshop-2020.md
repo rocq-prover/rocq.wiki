@@ -57,6 +57,7 @@ Registration to this event is free but should be done for organization purposes.
 - Enrico Tassi
 - Anton Trunov (@anton-trunov)
 - Théo Zimmermann (@Zimmi48)
+- Matthieu Sozeau (@mattam82)
 
 Organizers
 ----------
@@ -81,6 +82,13 @@ Proposed Projects and Ideas
 
   - finish make -> dune transition
     + [Emilio] I was thinking of doing "working groups" like 2/3 hours, this could go inside the Dune working group.
+
+### Matthieu
+
+  - Settling down the design of inductive-inductive types and writing a CEP for it
+  - Discussing ways to integrate the MetaCoq+CertiCoq compiler pipeline into the kernel 
+    as an alternative conversion and as a tactic for reduction (provides certified 
+    compilation of *closed* terms of inductive type).
 
 Talk Proposals
 --------------
