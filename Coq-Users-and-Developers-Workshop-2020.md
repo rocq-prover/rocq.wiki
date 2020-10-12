@@ -58,6 +58,7 @@ Registration to this event is free but should be done for organization purposes.
 - Anton Trunov (@anton-trunov)
 - Théo Zimmermann (@Zimmi48)
 - Matthieu Sozeau (@mattam82)
+- Lasse Blaauwbroek (@LasseBlaauwbroek @Lasse)
 
 Organizers
 ----------
