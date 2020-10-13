@@ -48,6 +48,7 @@ Registration to this event is free but should be done for organization purposes.
 - Cyril Cohen (@CohenCyril)
 - Maxime Dénès
 - Emilio Jesús Gallego Arias
+- Jason Gross (@JasonGross)
 - Hugo Herbelin
 - Assia Mahboubi 
 - Kenji Maillard
@@ -91,6 +92,11 @@ Proposed Projects and Ideas
   - Discussing ways to integrate the MetaCoq+CertiCoq compiler pipeline into the kernel 
     as an alternative conversion and as a tactic for reduction (provides certified 
     compilation of *closed* terms of inductive type).
+
+### Jason
+
+- Maybe dusting off my branch that adds a `Debug` vernacular like `Info`
+- Maybe look into adding profiling to Ltac2
 
 Talk Proposals
 --------------
