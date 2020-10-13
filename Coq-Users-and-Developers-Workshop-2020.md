@@ -54,6 +54,7 @@ Registration to this event is free but should be done for organization purposes.
 - Erik Martin-Dorel (@erikmd)
 - Karl Palmskog
 - Pierre-Marie Pédrot
+- Pierre Roux (@proux01)
 - Enrico Tassi
 - Anton Trunov (@anton-trunov)
 - Théo Zimmermann (@Zimmi48)
