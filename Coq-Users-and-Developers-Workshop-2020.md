@@ -46,6 +46,7 @@ Registration to this event is free but should be done for organization purposes.
 ### List of participants
 
 - Lasse Blaauwbroek (@LasseBlaauwbroek @Lasse)
+- Yves Bertot (@ybertot)
 - Cyril Cohen (@CohenCyril)
 - Maxime Dénès
 - Emilio Jesús Gallego Arias
