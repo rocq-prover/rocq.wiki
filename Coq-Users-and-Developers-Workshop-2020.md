@@ -45,6 +45,7 @@ Registration to this event is free but should be done for organization purposes.
 
 ### List of participants
 
+- Lasse Blaauwbroek (@LasseBlaauwbroek @Lasse)
 - Cyril Cohen (@CohenCyril)
 - Maxime Dénès
 - Emilio Jesús Gallego Arias
@@ -53,15 +54,15 @@ Registration to this event is free but should be done for organization purposes.
 - Assia Mahboubi 
 - Kenji Maillard
 - Erik Martin-Dorel (@erikmd)
+- Guillaume Melquiond
 - Karl Palmskog
 - Pierre-Marie Pédrot
 - Pierre Roux (@proux01)
+- Matthieu Sozeau (@mattam82)
 - Enrico Tassi
 - Anton Trunov (@anton-trunov)
 - Pierre Vial 
 - Théo Zimmermann (@Zimmi48)
-- Matthieu Sozeau (@mattam82)
-- Lasse Blaauwbroek (@LasseBlaauwbroek @Lasse)
 
 Organizers
 ----------
