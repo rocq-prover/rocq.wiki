@@ -58,6 +58,7 @@ Registration to this event is free but should be done for organization purposes.
 - Pierre Roux (@proux01)
 - Enrico Tassi
 - Anton Trunov (@anton-trunov)
+- Pierre Vial 
 - Théo Zimmermann (@Zimmi48)
 - Matthieu Sozeau (@mattam82)
 - Lasse Blaauwbroek (@LasseBlaauwbroek @Lasse)
