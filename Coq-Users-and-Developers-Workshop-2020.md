@@ -51,6 +51,7 @@ Registration to this event is free but should be done for organization purposes.
 - Maxime Dénès
 - Emilio Jesús Gallego Arias
 - Jason Gross (@JasonGross)
+- Samuel Gruetter (@samuelgruetter)
 - Hugo Herbelin
 - Assia Mahboubi 
 - Kenji Maillard
