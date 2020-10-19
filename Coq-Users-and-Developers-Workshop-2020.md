@@ -50,6 +50,7 @@ Registration to this event is free but should be done for organization purposes.
 - Cyril Cohen (@CohenCyril)
 - Maxime Dénès
 - Emilio Jesús Gallego Arias
+- Gaëtan Gilbert
 - Jason Gross (@JasonGross)
 - Samuel Gruetter (@samuelgruetter)
 - Hugo Herbelin
