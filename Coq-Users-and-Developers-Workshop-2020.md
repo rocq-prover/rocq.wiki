@@ -53,6 +53,7 @@ Registration to this event is free but should be done for organization purposes.
 - Gaëtan Gilbert
 - Jason Gross (@JasonGross)
 - Samuel Gruetter (@samuelgruetter)
+- Alexander Gryzlov
 - Hugo Herbelin
 - Assia Mahboubi 
 - Kenji Maillard
