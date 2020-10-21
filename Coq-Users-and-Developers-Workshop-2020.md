@@ -1,5 +1,5 @@
-Sixth Coq Users and Developers Workshop, TBA
-============================================
+Sixth Coq Users and Developers Workshop
+=======================================
 
 This page collects useful infos for the participants to the 6th Coq Users and Developers Workshop.
 
