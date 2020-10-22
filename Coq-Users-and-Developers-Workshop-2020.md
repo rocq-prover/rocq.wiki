@@ -60,6 +60,7 @@ Registration to this event is free but should be done for organization purposes.
 - Erik Martin-Dorel (@erikmd)
 - Guillaume Melquiond
 - Karl Palmskog
+- Zoe Paraskevopoulou
 - Pierre-Marie Pédrot
 - Pierre Roux (@proux01)
 - Matthieu Sozeau (@mattam82)
@@ -104,6 +105,9 @@ Proposed Projects and Ideas
 - Maybe dusting off my branch that adds a `Debug` vernacular like `Info`
 - Maybe look into adding profiling to Ltac2
 
+### Zoe
+- CertiCoq support for primitive objects.
+ 
 Talk Proposals
 --------------
 
