@@ -47,6 +47,7 @@ Registration to this event is free but should be done for organization purposes.
 
 - Lasse Blaauwbroek (@LasseBlaauwbroek @Lasse)
 - Yves Bertot (@ybertot)
+- Ana de Almeida Borges
 - Cyril Cohen (@CohenCyril)
 - Maxime Dénès
 - Emilio Jesús Gallego Arias
