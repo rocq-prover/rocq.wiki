@@ -4,6 +4,6 @@ The following issue can be used to track the release process: https://github.com
 
 ## Schedule
 
-- Branching date / feature freeze: November 15th
-- 8.13+beta1 release: TBD
-- 8.13.0 release: January
+- Branching date / feature freeze: November 16th
+- 8.13+beta1 release: December 7th
+- 8.13.0 release: January 7th
