@@ -56,6 +56,7 @@ Registration to this event is free but should be done for organization purposes.
 - Samuel Gruetter (@samuelgruetter)
 - Alexander Gryzlov
 - Hugo Herbelin
+- Marie Kerjean
 - Assia Mahboubi 
 - Kenji Maillard
 - Erik Martin-Dorel (@erikmd)
