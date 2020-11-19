@@ -70,6 +70,7 @@ Registration to this event is free but should be done for organization purposes.
 - Anton Trunov (@anton-trunov)
 - Pierre Vial 
 - Théo Zimmermann (@Zimmi48)
+- Michael Soegtrop (@MSoegtropIMC)
 
 Organizers
 ----------
@@ -109,10 +110,15 @@ Proposed Projects and Ideas
 
 ### Zoe
 - CertiCoq support for primitive objects.
- 
+
+### Coq Platform
+- Installers for Mac and Windows
+- I hope I find a lot of testers and can fix issues they find
+- Make the official release for Coq 8.12.1
+
 Talk Proposals
 --------------
-
+- Jim requested a talk on the Coq platform goals and status - i will be happy to give one if others share this interest
 
 Social Event
 ------------
