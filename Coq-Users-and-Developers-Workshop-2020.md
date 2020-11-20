@@ -64,6 +64,7 @@ Registration to this event is free but should be done for organization purposes.
 - Karl Palmskog
 - Zoe Paraskevopoulou
 - Pierre-Marie Pédrot
+- Clément Pit-Claudel (@cpitclaudel)
 - Pierre Roux (@proux01)
 - Matthieu Sozeau (@mattam82)
 - Enrico Tassi
@@ -111,6 +112,10 @@ Proposed Projects and Ideas
 ### Zoe
 - CertiCoq support for primitive objects.
 
+### Clément
+
+
+
 ### Coq Platform
 - Installers for Mac and Windows
 - I hope I find a lot of testers and can fix issues they find
@@ -119,6 +124,8 @@ Proposed Projects and Ideas
 Talk Proposals
 --------------
 - Jim requested a talk on the Coq platform goals and status - i will be happy to give one if others share this interest
+- Clément: I could give a brief demo about porting Coq's reference manual to [Alectryon](https://github.com/cpitclaudel/alectryon) and we could discuss whether we want to do that and whether that requires a new Alectryon backend that uses Coq's XML API or whether there are plans to integrate SerAPI into Coq.
+- Clément: Alternatively, I could give a live-code demo of Alectryon.
 
 Social Event
 ------------
