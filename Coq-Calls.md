@@ -12,6 +12,7 @@ List of Calls:
 
 Format for the page is `YYYY-MM-DD.md`:
 - [Coq-Call-2020-12-09](Coq-Call-2020-12-09)
+- No Coq Call on 2020-12-02 (week of the [Coq-Users-Developers-Workshop-2020](../Coq-Users-and-Developers-Workshop-2020))
 - [Coq-Call-2020-11-25](Coq-Call-2020-11-25)
 - [Coq-Call-2020-11-18](Coq-Call-2020-11-18)
 - [Coq-Call-2020-11-13](Coq-Call-2020-11-13)
