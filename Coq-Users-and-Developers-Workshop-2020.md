@@ -50,6 +50,7 @@ Registration to this event is free but should be done for organization purposes.
 - Ana de Almeida Borges
 - Cyril Cohen (@CohenCyril)
 - Maxime Dénès
+- Jim Fehrle (@jfehrle)
 - Emilio Jesús Gallego Arias
 - Gaëtan Gilbert
 - Jason Gross (@JasonGross)
@@ -114,6 +115,9 @@ Proposed Projects and Ideas
 
 ### Clément
 
+### Jim
+
+I plan to be asleep through most of the workshop, but I'd be interested in a discussion about Coq Goals/Top 10 Improvements to Coq, as well as a discussion of how we can better serve the Coq community.  But the sessions would have to be at 4 PM (or preferably later) for me to participate.
 
 
 ### Coq Platform
@@ -123,7 +127,7 @@ Proposed Projects and Ideas
 
 Talk Proposals
 --------------
-- Jim requested a talk on the Coq platform goals and status - i will be happy to give one if others share this interest
+- Jim requested a talk on the Coq platform goals and status - i will be happy to give one if others share this interest  (Jim: my original suggestion was for a discussion about goals--thinking that our goals are implicit rather than explicit and that it's worth considering them holistically.  Also that I'd like to know what others think are the most valuable goals.) 
 - Clément: I could give a brief demo about porting Coq's reference manual to [Alectryon](https://github.com/cpitclaudel/alectryon) and we could discuss whether we want to do that and whether that requires a new Alectryon backend that uses Coq's XML API or whether there are plans to integrate SerAPI into Coq.
 - Clément: Alternatively, I could give a live-code demo of Alectryon.
 
