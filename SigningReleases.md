@@ -67,7 +67,11 @@ Warning: if something goes wrong during this step, the machine will be in a brok
 
 Run `coq_post_bundle`: this takes some time and leaves the final result in the `./_build` directory.
 
-The signature can be checked with: `codesign -dv --verbose=4 /Applications/CoqIDE_….app/`.
+# Test the signature (optional)
+
+- Mount the new `.dmg` bundle in `_build/` (you can do so by double-clicking it in the Finder, which you can open with `open _build/`).
+- Install the application, by moving the `CoqIDE_X.X.X.app` file into the symlink to the "Applications" folder.
+- Run `codesign -dv --verbose=4 /Applications/CoqIDE_X.X.X.app/`.
 
 However, CoqIDE cannot be run on this version of macOS (it needs 10.13 or higher and the VM is on macOS 10.12).
 
