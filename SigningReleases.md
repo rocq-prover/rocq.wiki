@@ -77,7 +77,7 @@ However, CoqIDE cannot be run on this version of macOS (it needs 10.13 or higher
 
 # Clean
 
-Export the result (e.g. by uploading it on a draft release on GitHub) and clean the `~/coq` folder.
+Export the result (e.g. by uploading it on a draft release on GitHub or by using a file service that doesn't require login if you'd rather not log into your GitHub account from this VM) and clean the `~/coq` folder.
 
 Quit the terminal and open a new one and check that your session hasn't been recorded (we don't want to save the password of the certificate into `~/.bash_history`). In principle, it should be the case if you have sourced `prepare.sh` at the beginning. Otherwise, delete `~/.bash_history`.
 
