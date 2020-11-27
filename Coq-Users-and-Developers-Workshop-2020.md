@@ -74,6 +74,7 @@ Registration to this event is free but should be done for organization purposes.
 - Pierre Vial 
 - Théo Zimmermann (@Zimmi48)
 - Michael Soegtrop (@MSoegtropIMC)
+- Reynald Affeldt
 
 Organizers
 ----------
