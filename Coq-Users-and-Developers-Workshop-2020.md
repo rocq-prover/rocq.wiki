@@ -65,6 +65,7 @@ Registration to this event is free but should be done for organization purposes.
 - Karl Palmskog
 - Zoe Paraskevopoulou
 - Pierre-Marie Pédrot
+- Pierre Pomeret-Coquot
 - Clément Pit-Claudel (@cpitclaudel)
 - Pierre Roux (@proux01)
 - Matthieu Sozeau (@mattam82)
