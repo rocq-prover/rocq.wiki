@@ -10,15 +10,17 @@ The VM is part of the Inria-CI infrastructure.
 
 Get the credentials:
 
-  - the Inria-CI password (see: <https://inria-ci.gitlabpages.inria.fr/doc/page/slaves_access_tutorial/#basics>)
-  - the Unix password to log in the VM
-  - the password of the certificate
+  - the Inria-CI "password" (see: <https://inria-ci.gitlabpages.inria.fr/doc/page/slaves_access_tutorial/#basics>)
+  - the Unix password to log in the VM (you have to ask it via a secured channel to a past release manager)
+  - the password of the certificate (same thing)
 
 Make sure to have (SSH) access to the Inria-CI virtual machines (the two following lines are recommended to appear in `~/.ssh/config`, where `<INRIACI-UID>` is the Uid — not the user name — for Inria-CI):
 
     Host *.ci
     ProxyCommand ssh <INRIACI-UID>@ci-ssh.inria.fr "/usr/bin/nc `basename %h .ci` %p"
-    
+
+*Note from Théo:* I don't know what these lines are supposed to do, but it also works without them.
+
 Get a VNC client. These instructions should work for TigerVNC version 1.10.1.
 
 Check that the coq-osx1 slave is running at https://ci.inria.fr/project/coq/slaves, otherwise start it.
@@ -28,22 +30,32 @@ Check that the coq-osx1 slave is running at https://ci.inria.fr/project/coq/slav
 Create an SSH tunnel for the port 5900 (caveat: the Inria-CI documentation says to use the ports 3380 and 3389; these are for RDP, not VNC):
 
     ssh -vvvv <INRIACI-UID>@ci-ssh.inria.fr -L 5900:coq-osx1:5900
-    
-Run `vncviewer localhost` and provide the Inria-CI password.
 
-You should then see a macOS login prompt. Log in the “ci” user account with the Unix password. Note that the VM's keyboard layout might not be the same as your own keyboard layout (check and possibly modify the keyboard layout in the top-left corner).
+The INRIACI-UID is specific to your Inria CI account (you can get it by going to "My account" when you are logged into https://ci.inria.fr/).
+
+Run `vncviewer localhost` and provide the Inria-CI "password" (reminder: you can get it on this public wiki page: <https://inria-ci.gitlabpages.inria.fr/doc/page/slaves_access_tutorial/#basics>).
+
+You should then see a macOS login prompt. Log in the “ci” user account with the Unix password (the one you got from a past RM). Note that the VM's keyboard layout might not be the same as your own keyboard layout (check and possibly modify the keyboard layout in the top-left corner).
 
 The following instructions may be run either from a terminal through the VNC client or — at your convenience — through an SSH shell.
+
+*Note from Théo:* I don't know how to log into the VM through an SSH shell.
 
 # Getting ready
 
 Download the unsigned `.dmg`, open it, and copy the `.app` it contains to `~/coq/bin`.
 
-In a terminal, open the `~/coq/` directory and run `. prepare.sh`.
+To do so, first double-click on the `.dmg` file to mount it, then, in a console, you can run a command like:
+
+```
+cp -r /Volumes/coq-X.X.X-installer-macos/CoqIDE_X.X.X.app ~/coq/bin
+```
+
+In a console, open the `~/coq/` directory and run `. prepare.sh`.
 
 # Sign
 
-Define the `MACOS_CERTIFICATE_PASSWORD` environment variable to hold the password of the signing certificate: `export MACOS_CERTIFICATE_PASSWORD="…"`
+Define the `MACOS_CERTIFICATE_PASSWORD` environment variable to hold the password of the signing certificate: `export MACOS_CERTIFICATE_PASSWORD="…"` (reminder you got this certificate password from a past RM).
 
 In addition, you should also define the `VERSION` variable. The signing script assumes that the application to sign will be `bin/CoqIDE_${VERSION}.app`. If that's not the case, you should fix `prepare.sh`.
 
