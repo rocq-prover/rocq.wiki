@@ -45,6 +45,7 @@ Registration to this event is free but should be done for organization purposes.
 
 ### List of participants
 
+- Reynald Affeldt
 - Lasse Blaauwbroek (@LasseBlaauwbroek @Lasse)
 - Yves Bertot (@ybertot)
 - Ana de Almeida Borges
@@ -68,13 +69,12 @@ Registration to this event is free but should be done for organization purposes.
 - Pierre Pomeret-Coquot
 - Clément Pit-Claudel (@cpitclaudel)
 - Pierre Roux (@proux01)
+- Michael Soegtrop (@MSoegtropIMC)
 - Matthieu Sozeau (@mattam82)
 - Enrico Tassi
 - Anton Trunov (@anton-trunov)
 - Pierre Vial 
 - Théo Zimmermann (@Zimmi48)
-- Michael Soegtrop (@MSoegtropIMC)
-- Reynald Affeldt
 
 Organizers
 ----------
