@@ -142,11 +142,19 @@ Add support for primitive signed integers.
 - I hope I find a lot of testers and can fix issues they find
 - Make the official release for Coq 8.12.1
 
+### Lasse
+
+- Gather feedback on Tactician (after a beta is out either on Monday or Tuesday)
+- Have a conversation about removing Tactician's biggest hack (involving the STM / vernacular)
+- Have a conversation about the potentially rather sensitive topic of gathering user statistics.
+- Add Tactician to the Coq CI
+
 Talk Proposals
 --------------
 - Jim requested a talk on the Coq platform goals and status - i will be happy to give one if others share this interest  (Jim: my original suggestion was for a discussion about goals--thinking that our goals are implicit rather than explicit and that it's worth considering them holistically.  Also that I'd like to know what others think are the most valuable goals.) 
 - Clément: I could give a brief demo about porting Coq's reference manual to [Alectryon](https://github.com/cpitclaudel/alectryon) and we could discuss whether we want to do that and whether that requires a new Alectryon backend that uses Coq's XML API or whether there are plans to integrate SerAPI into Coq.
 - Clément: Alternatively, I could give a live-code demo of Alectryon.
+- [Lasse]: If there is interest I can give a short demo of [Tactician](https://coq-tactician.github.io/). I am not available Tuesday afternoon.
 
 Social Event
 ------------
