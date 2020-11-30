@@ -30,6 +30,7 @@ Official Schedule is 10:00-17:00 UTC+1, but nothing prevents you from sticking a
 Plenary Sessions (15:30-16:30 UTC+1):
 - Monday
   - 15:30-16:15: Coq Internals and Development Setup (Emilio J. Gallego Arias)
+  - (UNOFFICIAL:) Jason Gross PhD defense at 17:00. A link will be provided on the Zulip.
 - Tuesday
   - 15:30-15:50: A tour of MetaCoq (Matthieu Sozeau)
 - Wednesday
@@ -37,6 +38,10 @@ Plenary Sessions (15:30-16:30 UTC+1):
 - Thursday
    - 15:30-15:40: Demonstration of a tool for suggesting Coq lemma names using deep learning (Karl Palmskog)
 - Friday
+
+Recap: 16:30-17:00
+
+Every day, people will summarize what they did that day.
 
 Zulip room
 -----------
