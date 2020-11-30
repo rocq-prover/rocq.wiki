@@ -33,7 +33,7 @@ Plenary Sessions (15:30-16:30 UTC+1):
 - Wednesday
    - 15:30-15:45: Towards better Coq batch incremental proving (Karl Palmskog)
 - Thursday
-   - 15:30-15:40: Demonstration of a tool for suggesting Coq lemma names using deep learning
+   - 15:30-15:40: Demonstration of a tool for suggesting Coq lemma names using deep learning (Karl Palmskog)
 - Friday
 
 Zulip room
