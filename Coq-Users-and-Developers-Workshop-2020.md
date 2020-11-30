@@ -1,21 +1,21 @@
 Sixth Coq Users and Developers Workshop
 =======================================
 
-This page collects useful infos for the participants to the 6th Coq Users and Developers Workshop.
+This page collects useful info for the participants to the 6th Coq Users and Developers Workshop.
 
 The Coq Users and Developers Workshop is an event that brings together the core developers of Coq and people interested in understanding, improving or extending the system.
 
 Date
 ----
 
-The CUDW 2020 will take place from 2020/11/30 to 2020/12/04.
+The CUDW 2020 is taking place from 2020/11/30 to 2020/12/04.
 
 It was originally going to take place from 2020/06/22 to 2020/06/26, but was postponed due to the ongoing COVID epidemic.
 
 Location
 --------
 
-The CUDW 2020 will be held remotely, although the channels it will rely on have not been decided yet.
+The CUDW 2020 is hold remotely, with a BBB visio room and a [Zulip chat stream](https://coq.zulipchat.com/#narrow/stream/255971-CUDW-2020).
 
 Sponsors
 --------
@@ -25,7 +25,7 @@ This workshop is sponsored by Inria.
 Program
 -------
 
-Official Schedule is 10:00-17:00 UTC+1, but nothing prevents you from sticking around on the Zulip outside of these timeslots.
+Official Schedule is 10:00-17:00 UTC+1, but nothing prevents you from sticking around on the Zulip outside these timeslots. The BBB room is also always available, but breakout rooms may end if everybody leaves BBB for several minutes.
 
 Plenary Sessions (15:30-16:30 UTC+1):
 - Monday
