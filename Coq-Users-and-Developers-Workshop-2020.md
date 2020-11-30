@@ -25,9 +25,14 @@ This workshop is sponsored by Inria.
 Program
 -------
 
-TBA
+Official Schedule is 10:00-17:00 UTC+1, but nothing prevents you from sticking around on the Zulip outside of these timeslots.
 
-Since this will happen remotely, we need to settle for a program that allows attendants to easily follow the CUDW even if they are not in the same time zone. For the record, most Coq developers live in the CEST timezone.
+Plenary Sessions (15:30-16:30 UTC+1):
+- Monday
+- Tuesday
+- Wednesday
+- Thursday
+- Friday
 
 Zulip room
 -----------
