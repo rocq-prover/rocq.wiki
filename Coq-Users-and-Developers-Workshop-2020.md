@@ -134,7 +134,7 @@ I plan to be asleep through most of the workshop, but I'd be interested in a dis
 Rework nix setup for Coq, coq-community projects and mathcomp projects (at least).
 
 ### Ana Borges
-Add support for signed integers.
+Add support for primitive signed integers.
 (We formed a workgroup on Monday morning and set a new meeting for Tuesday at 10:00 UTC+1.)
 
 ### Coq Platform
