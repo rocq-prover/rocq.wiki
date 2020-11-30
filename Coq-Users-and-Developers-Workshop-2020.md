@@ -53,6 +53,7 @@ Registration to this event is free but should be done for organization purposes.
 - Maxime Dénès
 - Jim Fehrle (@jfehrle)
 - Emilio Jesús Gallego Arias
+- Paolo Giarrusso (@Blaisorblade)
 - Gaëtan Gilbert
 - Jason Gross (@JasonGross)
 - Samuel Gruetter (@samuelgruetter)
