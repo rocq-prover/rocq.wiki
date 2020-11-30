@@ -33,6 +33,7 @@ Plenary Sessions (15:30-16:30 UTC+1):
   - (UNOFFICIAL:) Jason Gross PhD defense at 17:00. A link will be provided on the Zulip.
 - Tuesday
   - 15:30-15:50: A tour of MetaCoq (Matthieu Sozeau)
+  - 15:50-16:10: Coq platform (Michael Soegtrop)
 - Wednesday
    - 15:30-15:45: Towards better Coq batch incremental proving (Karl Palmskog)
 - Thursday
