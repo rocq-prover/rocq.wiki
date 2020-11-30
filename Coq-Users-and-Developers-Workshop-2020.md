@@ -29,6 +29,7 @@ Official Schedule is 10:00-17:00 UTC+1, but nothing prevents you from sticking a
 
 Plenary Sessions (15:30-16:30 UTC+1):
 - Monday
+  - 15:30-16:15: Coq Internals and Development Setup (Emilio J. Gallego Arias)
 - Tuesday
   - 15:30-15:50: A tour of MetaCoq (Matthieu Sozeau)
 - Wednesday
@@ -60,7 +61,7 @@ Registration to this event is free but should be done for organization purposes.
 - Cyril Cohen (@CohenCyril)
 - Maxime Dénès
 - Jim Fehrle (@jfehrle)
-- Emilio Jesús Gallego Arias
+- Emilio Jesús Gallego Arias (@ejgallego)
 - Paolo Giarrusso (@Blaisorblade)
 - Gaëtan Gilbert
 - Jason Gross (@JasonGross)
