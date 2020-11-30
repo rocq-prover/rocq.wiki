@@ -162,4 +162,9 @@ Social Event
 
 TBA
 
+Discussions summaries / notes
+------------
+
+- [Breakout 2020/11/30 11:00 am on Tactician and Coq's API integration](BreakOut-2020-11-30-Lasse)
+
 <!--- EOF --->
