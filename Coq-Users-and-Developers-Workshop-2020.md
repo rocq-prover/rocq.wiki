@@ -121,6 +121,9 @@ Proposed Projects and Ideas
 
 I plan to be asleep through most of the workshop, but I'd be interested in a discussion about Coq Goals/Top 10 Improvements to Coq, as well as a discussion of how we can better serve the Coq community.  But the sessions would have to be at 4 PM (or preferably later) for me to participate.
 
+### Cyril
+Rework nix setup for Coq, coq-community projects and mathcomp projects (at least).
+
 
 ### Coq Platform
 - Installers for Mac and Windows
