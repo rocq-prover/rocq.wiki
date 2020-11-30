@@ -101,14 +101,68 @@ Proposed Projects and Ideas
 
 ### Emilio J. Gallego Arias
 
-  - I'd like to a recreation of my current dev setup from scratch, and record it so it can be watched in Youtube. This setup includes a fully composed build, mu-repo, and some other goodies.
-  - I'd like to see a demo of Octobox and other ideas / tools people use in managing their Github/Gitlab workflows.
+#### Talks
+
+  - Coq's Internals: I'd like to a recreation of my current dev setup
+    and Coq's main architectural components, and record it.
+
+  - Coq + Dune presentation?
+
+#### Open discussion
+
+  - Best practices for OCaml in 2020 / OCaml community survey
+
+#### Architectural and Internal Projects / Discussion
+
+  - Invariants w.r.t. Global.env on `Declare.Proof.save` are not clear
+    and indeed the API doesn't enforce correct usage from the callers
   - Porting Coq to OCaml multicore [already done, but structural issues to be discussed]
-  - Extraction support on Dune's Coq language [already done]
-  - Consolidation of the Grammar extensions, in particular removing duplications between gramlib and Coq, and integrating generic arguments into Gramlib.
-  - Behavior of `tclZero` w.r.t. `Exninfo.t`, also, some errors are absorbed in the monad and they should not, it is also possible to improve backtraces.
-  - Further refactorings of the vernacular data type, including a distinguished type for tactics.
+    + global heap may be an issue https://github.com/coq/coq/pull/12629
+  - Consolidation of the Grammar extensions, in particular removing
+    duplications between gramlib and Coq, and integrating generic
+    arguments into Gramlib.
+  - Further refactorings of the vernacular data type, including:
+    + a distinguished type for tactics
+    + separation of meta-commands [relative to the documents] vs regular vernaculars
+  - refactoring of the loadpath / init libraries
+  - general interface for interpretable objects?
+
+#### Build system and Tooling Projects / Discussion
+
+  - [dune] composition of public Coq libraries
+  - [dune] add `dune coqtop` shell wrapper
+  - Automated workflow for overlays
+  - [dune] Replacement of ML makefiles with wrapped dune calls
+  - [plugins] use findlib to load plugins
+  - migration windows CI to github actions
+  - finish coqnative integration
+  - .coq-pkg implementation
+  - per-file catapult information
+  - [dune] coqdoc support
+  - [dune] ocamldebug support
+  - general dune hacking is also welcome
+  - [dune] support %{coq:version}
+  - [dune] use dune-buildinfo lib
+  - [dune] port test-suite to dune
+
+#### UI Projects
+
   - adding https://github.com/janestreet/patdiff support [as a vendored library]
+
+#### SerAPI
+
+  - For aleyctron: attach qualified names dumpglob information to ast nodes
+  - For Vicent: support for internalization of vernaculars AST
+  - [general] multiple format output
+  - [general] refactor common init code, push upstream
+
+#### JsCoq
+
+  - many little projects can be done.
+
+#### Requests
+
+  - I'd like to see a demo of Octobox and other ideas / tools people use in managing their Github/Gitlab workflows.
 
 ### Enrico
 
