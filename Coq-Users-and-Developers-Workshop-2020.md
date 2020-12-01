@@ -114,6 +114,8 @@ Proposed Projects and Ideas
 
   - Best practices for OCaml in 2020 / OCaml community survey
 
+  - Dealing with backward-incompatible changes (see https://github.com/coq/coq/issues/13532)
+
 #### Architectural and Internal Projects / Discussion
 
   - Invariants w.r.t. Global.env on `Declare.Proof.save` are not clear
