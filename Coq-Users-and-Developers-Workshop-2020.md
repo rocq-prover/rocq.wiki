@@ -218,6 +218,11 @@ Add support for primitive signed integers.
 - Have a conversation about the potentially rather sensitive topic of gathering user statistics.
 - Add Tactician to the Coq CI
 
+### Nicolas
+
+  - Talk about the introduction of rewrite rules in Coq (https://github.com/coq/ceps/pull/50)
+    Maybe a short presentation Thursday morning followed by a working/discussion group.
+
 Talk Proposals
 --------------
 - Jim requested a talk on the Coq platform goals and status - i will be happy to give one if others share this interest  (Jim: my original suggestion was for a discussion about goals--thinking that our goals are implicit rather than explicit and that it's worth considering them holistically.  Also that I'd like to know what others think are the most valuable goals.) 
