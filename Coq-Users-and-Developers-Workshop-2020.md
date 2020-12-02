@@ -94,6 +94,7 @@ Registration to this event is free but should be done for organization purposes.
 - Pierre Vial 
 - Théo Zimmermann (@Zimmi48)
 - Arthur Azevedo de Amorim
+- Andrej Dudenhefner
 
 Organizers
 ----------
