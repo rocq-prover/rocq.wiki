@@ -233,7 +233,7 @@ Talk Proposals
 Social Event
 ------------
 
-We will be sharing a drink remotely on Thursday, 1st of December after the CUDW (around 17:00 UTC+1).
+We will be sharing a drink remotely on Thursday, 3rd of December after the CUDW (around 17:00 UTC+1).
 
 Discussions summaries / notes
 ------------
