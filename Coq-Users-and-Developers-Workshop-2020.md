@@ -204,7 +204,8 @@ Rework nix setup for Coq, coq-community projects and mathcomp projects (at least
 Add support for primitive signed integers.
 - Monday: A work group was formed. We decided to expose signed comparison operations and signed division in the kernel (and then use this to write libraries about them). We have a preliminary version of the signed comparison functions.
 - Tuesday: Exploration of the 32 bit implementation of the comparison operations and division; printing and parsing signed primitive ints.
-- Wednesday: we meet at 10:00 UTC+1.
+- Wednesday: Attempt at printing and parsing signed primitive ints, but it was not very successful.
+- Thursday: we meet at 10:00 UTC+1.
 
 ### Coq Platform
 - Installers for Mac and Windows
