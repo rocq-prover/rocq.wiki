@@ -32,8 +32,8 @@ Plenary Sessions (15:30-16:30 UTC+1):
   - 15:30-16:15: Coq Internals and Development Setup (Emilio J. Gallego Arias)
   - (UNOFFICIAL:) Jason Gross PhD defense at 17:00. A link will be provided on the Zulip.
 - Tuesday
-  - 15:30-15:50: A tour of MetaCoq (Matthieu Sozeau)
-  - 15:50-16:10: Coq platform (Michael Soegtrop)
+  - 15:30-15:50: A tour of MetaCoq (Matthieu Sozeau) [recorded video](http://www-sop.inria.fr/members/Yves.Bertot/videos/Matthieu-metacoq.mp4)
+  - 15:50-16:10: Coq platform (Michael Soegtrop) [recorded video](http://www-sop.inria.fr/members/Yves.Bertot/videos/Michael-Coq-Platform.mp4)
 - Wednesday
    - 15:30-15:45: Towards better Coq batch incremental proving (Karl Palmskog)
 - Thursday
