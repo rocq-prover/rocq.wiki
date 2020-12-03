@@ -9,3 +9,5 @@ WG on MetaCoq
 - Status of completeness of type checking (Meven and Jakob)
 
 - Subsuming template polymorphism with universe polymorphism -- impact on erasure?
+
+- Guardedness checking and quoting of inductives (Lennard, Yannick)
