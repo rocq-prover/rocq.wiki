@@ -77,6 +77,7 @@ Registration to this event is free but should be done for organization purposes.
 - Alexander Gryzlov
 - Hugo Herbelin
 - Marie Kerjean
+- Fabian Kunze
 - Assia Mahboubi 
 - Kenji Maillard
 - Erik Martin-Dorel (@erikmd)
