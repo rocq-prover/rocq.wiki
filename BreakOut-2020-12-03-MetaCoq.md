@@ -11,6 +11,11 @@ WG on MetaCoq
     + The monad `tmInferInstance` could then probably be implemented with these `tHole`s.
     + Is it possible in the `Extractable` monad?
 
+  - We can have a specific `tEvar (hole_evar, [])` that is understood by unquoting specially.
+    We need to change the Denoter.denote_term function to 1) carry the current environment when going
+    under binders, 2) create an evar (with an evar as its type) when facing (tEvar (hole_evar, [])), 3)
+    let typechecking try to fill it.
+
 - Status of completeness of type checking (Meven and Jakob)
   + Bidirectional type-checking version of typing.
     Easy part of the equivalence done, other direction difficult for cases (Coq incompleteness bug).
