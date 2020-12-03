@@ -15,6 +15,9 @@ WG on MetaCoq
     We need to change the Denoter.denote_term function to 1) carry the current environment when going
     under binders, 2) create an evar (with an evar as its type) when facing (tEvar (hole_evar, [])), 3)
     let typechecking try to fill it.
+    Currently Denoter.denote_term does not call `Typing.solve_evars` to do 3). Maybe it should, or be left for the
+    user to do (I'm not sure Ltac/Ltac2 has the right API for that), as it might be unecessary when we know that
+    the denotation has to be well-typed.
 
 - Status of completeness of type checking (Meven and Jakob)
   + Bidirectional type-checking version of typing.
