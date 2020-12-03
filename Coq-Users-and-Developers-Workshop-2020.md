@@ -38,8 +38,8 @@ Plenary Sessions (15:30-16:30 UTC+1):
    - 15:30-15:45: Towards better Coq batch incremental proving (Karl Palmskog) [recorded video](http://www-sop.inria.fr/members/Yves.Bertot/videos/Karl-Incremental-Proofs.mp4)
    - 16:00-16:20: [Coq-Elpi](https://github.com/LPCIC/coq-elpi/) in a nutshell (Enrico Tassi) [recorded video](http://www-sop.inria.fr/members/Yves.Bertot/videos/Enrico-Coq-Elpi.mp4)
 - Thursday
-   - 15:30-15:40: Demonstration of a tool for suggesting Coq lemma names using deep learning (Karl Palmskog) 
-   - 15:40-15:55: Demo of [Tactician](https://coq-tactician.github.io/), a tactic machine learning plugin (Lasse Blaauwbroek)
+   - 15:30-15:40: Demonstration of a tool for suggesting Coq lemma names using deep learning (Karl Palmskog) [recorded video](http://www-sop.inria.fr/members/Yves.Bertot/videos/Karl-Roosterize.mp4)
+   - 15:40-15:55: Demo of [Tactician](https://coq-tactician.github.io/), a tactic machine learning plugin (Lasse Blaauwbroek) [recorded video](http://www-sop.inria.fr/members/Yves.Bertot/videos/Lasse-Tactician.mp4)
 - Friday
 
 Recap: 16:30-17:00
