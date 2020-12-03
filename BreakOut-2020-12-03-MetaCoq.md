@@ -16,6 +16,9 @@ WG on MetaCoq
     Currently Denoter.denote_term does not call `Typing.solve_evars` to do 3). Maybe it should, or be left for the
     user to do (I'm not sure Ltac/Ltac2 has the right API for that), as it might be unecessary when we know that
     the denotation has to be well-typed.
+   
+   @mattam82: I'll try it quickly
+
 
 - Status of completeness of type checking (Meven and Jakob)
   + Bidirectional type-checking version of typing.
