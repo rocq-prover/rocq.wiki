@@ -1,9 +1,6 @@
 WG on MetaCoq
 -------------
 
-- Zoe's point about handling primitive objects. Is anyone planning to work on it? Do we expect any difficulty?
-  It would be nice to have at least reification/quotation support for 1.0.
-
 - tHole or (tMeta?) in TemplateCoq to ease term construction
     + Not a full treatment of evars, but a convenience tool, as with `_` in coq.
     + What's the cleanest way? `tHole : Ast.t`?
@@ -11,7 +8,8 @@ WG on MetaCoq
     + The monad `tmInferInstance` could then probably be implemented with these `tHole`s.
     + Is it possible in the `Extractable` monad?
 
-  - We can have a specific `tEvar (hole_evar, [])` that is understood by unquoting specially.
+  ### Discussion
+    We can have a specific `tEvar (hole_evar, [])` that is understood by unquoting specially.
     We need to change the Denoter.denote_term function to 1) carry the current environment when going
     under binders, 2) create an evar (with an evar as its type) when facing (tEvar (hole_evar, [])), 3)
     let typechecking try to fill it.
@@ -27,7 +25,13 @@ WG on MetaCoq
 
 - Template to PCUIC holes remaining, in particuliar wcbvEval translation (Will ask Pierre (Benjamin)).
   
-- Native strings as primitive arrays of primitive integers are coming.
+
+- Zoe's point about handling primitive objects. Is anyone planning to work on it? Do we expect any difficulty?
+  It would be nice to have at least reification/quotation support for 1.0.
+  Native strings as primitive arrays of primitive integers are coming too.
+
+  ### Discussion
+
   Question of how to translate to PCUIC ? Translate away to String or keep them?
   Same problem for primitive types, do we model them in PCUIC and show some correspondence with the native ones?
 
@@ -41,9 +45,13 @@ WG on MetaCoq
   We should be able to fuse the back-and-forth translations in the `template -> pcuic -> erasure` pipeline.
   
 - Subsuming template polymorphism with universe polymorphism -- impact on erasure?
-  sort-polymorphism should not cause a problem.
+
+  + Sort-polymorphism should not cause a problem.
 
 - Guardedness checking and quoting of inductives (Lennard, Yannick)
+
+  ### Discussion
+
   Following the Coq implementation for now. Extends typing/positivity checking,
   computing the regular trees.
   We need to show that guardness checking is terminating, probably enough using the existing
