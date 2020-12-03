@@ -12,7 +12,26 @@ WG on MetaCoq
     + Is it possible in the `Extractable` monad?
 
 - Status of completeness of type checking (Meven and Jakob)
+  + Bidirectional type-checking version of typing.
+    Easy part of the equivalence done, other direction difficult for cases (Coq incompleteness bug).
+    Paranoid version of Typing would be useful. 
+  + TypeChecker completeness straightforward w.r.t. bidirectional type checking    
 
+- Template to PCUIC holes remaining, in particuliar wcbvEval translation (Will ask Pierre (Benjamin)).
+  
+- Native strings as primitive arrays of primitive integers are coming.
+  Question of how to translate to PCUIC ? Translate away to String or keep them?
+  Same problem for primitive types, do we model them in PCUIC and show some correspondence with the native ones?
+  What are the models for primitive types available in Coq to model them in PCUIC.
+  Fast path just carrying around Primitive .. hidden as an opaque thing?
+  Best tradeoff is to leave quoting/unquoting as the identity and translate to/from models in/out of PCUIC.
+  
 - Subsuming template polymorphism with universe polymorphism -- impact on erasure?
+  sort-polymorphism should not cause a problem.
 
 - Guardedness checking and quoting of inductives (Lennard, Yannick)
+  Following the Coq implementation for now. Extends typing/positivity checking,
+  computing the regular trees.
+  We need to show that guardness checking is terminating. 
+  
+
