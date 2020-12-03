@@ -23,11 +23,14 @@ WG on MetaCoq
   Question of how to translate to PCUIC ? Translate away to String or keep them?
   Same problem for primitive types, do we model them in PCUIC and show some correspondence with the native ones?
 
+  Certainly showing that the primitive type axiomatization and model implement the right reduction
+  will be interesting, as part of the Template <-> PCUIC correctness proofs.
+
   To investigate: what are the models for primitive types available in Coq to model them in PCUIC?
 
-  Fast path just carrying around Primitive .. hidden as an opaque thing?
+  Could we have an initial fast path just carrying around Primitive .. hidden as an opaque thing or something else?
   Best tradeoff is to leave quoting/unquoting as the identity and translate to/from models in/out of PCUIC.
-  We 
+  We should be able to fuse the back-and-forth translations in the `template -> pcuic -> erasure` pipeline.
   
 - Subsuming template polymorphism with universe polymorphism -- impact on erasure?
   sort-polymorphism should not cause a problem.
