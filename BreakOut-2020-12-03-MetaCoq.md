@@ -7,3 +7,5 @@ WG on MetaCoq
 - Handling of evars (Fabian?)
 
 - Status of completeness of type checking (Meven and Jakob)
+
+- Subsuming template polymorphism with universe polymorphism -- impact on erasure?
