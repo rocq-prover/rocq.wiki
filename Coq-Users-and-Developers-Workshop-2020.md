@@ -207,7 +207,7 @@ Add support for primitive signed integers.
 - Monday: A work group was formed. We decided to expose signed comparison operations and signed division in the kernel (and then use this to write libraries about them). We have a preliminary version of the signed comparison functions.
 - Tuesday: Exploration of the 32 bit implementation of the comparison operations and division; printing and parsing signed primitive ints.
 - Wednesday: Attempt at printing and parsing signed primitive ints, but it was not very successful.
-- Thursday: we meet at 10:00 UTC+1.
+- Thursday: Printing and parsing done. Draft PR: [#13559](https://github.com/coq/coq/pull/13559)
 
 ### Coq Platform
 - Installers for Mac and Windows
