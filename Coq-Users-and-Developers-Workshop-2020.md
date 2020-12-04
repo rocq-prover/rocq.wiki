@@ -202,6 +202,8 @@ I plan to be asleep through most of the workshop, but I'd be interested in a dis
 ### Cyril
 Rework nix setup for Coq, coq-community projects and mathcomp projects (at least).
 
+
+
 ### Ana Borges
 Add support for primitive signed integers.
 - Monday: A work group was formed. We decided to expose signed comparison operations and signed division in the kernel (and then use this to write libraries about them). We have a preliminary version of the signed comparison functions.
@@ -225,6 +227,12 @@ Add support for primitive signed integers.
 
   - Talk about the introduction of rewrite rules in Coq (https://github.com/coq/ceps/pull/50)
     Maybe a short presentation Thursday morning followed by a working/discussion group.
+
+### Erik
+- Extend [docker-keeper](https://gitlab.com/erikmd/docker-keeper) to support "keywords triggers": replacing the previous nightly build of the `coqorg/coq:dev` Docker image with automatic rebuild of `coqorg/coq:dev` and `coqorg/coq:8.13`, triggered by a merge in `coq@master` and `coq@v8.13`.
+- Still pending: a similar evolution to replace the nightly build of `mathcomp/mathcomp:coq-dev`.
+- Discussion with Théo then Karl about the upcoming changes for `docker-coq` images: only single-switch images, and the addition of the `coq-native` package for each Coq in `8.5 ≤ _ < 8.13`.
+- Discussion with Karl about a [proof-of-concept](https://github.com/erikmd/docker-coq-action-multi-opam-demo) that allows one to use [`coq-community/docker-coq-action@v1`](https://github.com/coq-community/docker-coq-action) to build (quasi)monorepos, containing several `.opam` files that may depend each other. So, no extension of docker-coq-action is needed to implement this use case.
 
 Talk Proposals
 --------------
