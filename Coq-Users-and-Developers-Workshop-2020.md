@@ -210,6 +210,7 @@ Add support for primitive signed integers.
 - Tuesday: Exploration of the 32 bit implementation of the comparison operations and division; printing and parsing signed primitive ints.
 - Wednesday: Attempt at printing and parsing signed primitive ints, but it was not very successful.
 - Thursday: Printing and parsing done. Draft PR: [#13559](https://github.com/coq/coq/pull/13559)
+- Friday: Signed division and remainder, extraction, `to_Z` and `of_Z`.
 
 ### Coq Platform
 - Installers for Mac and Windows
