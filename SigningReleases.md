@@ -51,6 +51,8 @@ To do so, first double-click on the `.dmg` file to mount it (or `hdiutil attach 
 cp -r /Volumes/coq-X.X.X-installer-macos/CoqIDE_X.X.X.app ~/coq/bin
 ```
 
+The directory `bin/` shall contain `CoqIDE_X.X.X.app` and not its contents.
+
 In a console, open the `~/coq/` directory and run `. prepare.sh`.
 
 # Sign
@@ -59,7 +61,13 @@ Define the `MACOS_CERTIFICATE_PASSWORD` environment variable to hold the passwor
 
 In addition, you should also define the `VERSION` variable. The signing script assumes that the application to sign will be `bin/CoqIDE_${VERSION}.app`. If that's not the case, you should fix `prepare.sh`.
 
-Run `coq_sign`.
+Then run `coq_sign`.
+
+```
+export MACOS_CERTIFICATE_PASSWORD="XXX"
+export VERSION="X.X+beta1"
+coq_sign
+```
 
 Warning: if something goes wrong during this step, the machine will be in a broken state. Please clean it carefully: reset the default keychain to its initial value (`security default-keychain -s "login.keychain"`) and remove the temporary keychain (`security delete-keychain macos-build.keychain`).
 
