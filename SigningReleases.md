@@ -53,6 +53,8 @@ cp -r /Volumes/coq-X.X.X-installer-macos/CoqIDE_X.X.X.app ~/coq/bin
 
 The directory `bin/` shall contain `CoqIDE_X.X.X.app` and not its contents.
 
+To unmount the `.dmg` you can do `hdiutil detach /Volumes/coq-X.X.X-installer-macos/`
+
 In a console, open the `~/coq/` directory and run `. prepare.sh`.
 
 # Sign
