@@ -45,7 +45,7 @@ The following instructions may be run either from a terminal through the VNC cli
 
 Download the unsigned `.dmg`, open it, and copy the `.app` it contains to `~/coq/bin`.
 
-To do so, first double-click on the `.dmg` file to mount it, then, in a console, you can run a command like:
+To do so, first double-click on the `.dmg` file to mount it (or `hdiutil attach foo.dmg`), then, in a console, you can run a command like:
 
 ```
 cp -r /Volumes/coq-X.X.X-installer-macos/CoqIDE_X.X.X.app ~/coq/bin
