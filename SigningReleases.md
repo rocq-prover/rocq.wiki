@@ -14,60 +14,74 @@ Get the credentials:
   - the Unix password to log in the VM (you have to ask it via a secured channel to a past release manager)
   - the password of the certificate (same thing)
 
-Make sure to have (SSH) access to the Inria-CI virtual machines (the two following lines are recommended to appear in `~/.ssh/config`, where `<INRIACI-UID>` is the Uid — not the user name — for Inria-CI):
-
-    Host *.ci
-    ProxyCommand ssh <INRIACI-UID>@ci-ssh.inria.fr "/usr/bin/nc `basename %h .ci` %p"
-
-*Note from Théo:* I don't know what these lines are supposed to do, but it also works without them.
-
-Get a VNC client. These instructions should work for TigerVNC version 1.10.1.
+# Log in
 
 Check that the coq-osx1 slave is running at https://ci.inria.fr/project/coq/slaves, otherwise start it.
 
-# Log into the VM using the VNC client
+## Via SSH (no GUI)
 
-Create an SSH tunnel for the port 5900 (caveat: the Inria-CI documentation says to use the ports 3380 and 3389; these are for RDP, not VNC):
+- Make sure to have (SSH) access to the Inria-CI virtual machines (the two following lines are recommended to appear in `~/.ssh/config`, where `<INRIACI-UID>` is the Uid — not the user name — for Inria-CI):
 
-    ssh -vvvv <INRIACI-UID>@ci-ssh.inria.fr -L 5900:coq-osx1:5900
+  ```
+  Host *.ci
+  ProxyCommand ssh <INRIACI-UID>@ci-ssh.inria.fr "/usr/bin/nc `basename %h .ci` %p"
+  ```
 
-The INRIACI-UID is specific to your Inria CI account (you can get it by going to "My account" when you are logged into https://ci.inria.fr/).
+  You can get this info with your own `<INRIACI-UID>` by clicking the "Connect" button of the "coq-osx1" on https://ci.inria.fr/project/coq/slaves.
 
-Run `vncviewer localhost` and provide the Inria-CI "password" (reminder: you can get it on this public wiki page: <https://inria-ci.gitlabpages.inria.fr/doc/page/slaves_access_tutorial/#basics>).
+- Connect with `ssh ci@coq-osx1.ci` and give the Unix password (the one you got from a past RM) when prompted.
 
-You should then see a macOS login prompt. Log in the “ci” user account with the Unix password (the one you got from a past RM). Note that the VM's keyboard layout might not be the same as your own keyboard layout (check and possibly modify the keyboard layout in the top-left corner).
+## Via VNC client (GUI)
 
-The following instructions may be run either from a terminal through the VNC client or — at your convenience — through an SSH shell.
+- Get a VNC client. These instructions should work for TigerVNC version 1.10.1.
 
-*Note from Théo:* I don't know how to log into the VM through an SSH shell.
+- Create an SSH tunnel for the port 5900 (caveat: the Inria-CI documentation says to use the ports 3380 and 3389; these are for RDP, not VNC):
+
+  ```
+  ssh -vvvv <INRIACI-UID>@ci-ssh.inria.fr -L 5900:coq-osx1:5900
+  ```
+
+  The INRIACI-UID is specific to your Inria CI account (you can get it by going to "My account" when you are logged into https://ci.inria.fr/).
+
+- Run `vncviewer localhost` and provide the Inria-CI "password" (reminder: you can get it on this public wiki page: <https://inria-ci.gitlabpages.inria.fr/doc/page/slaves_access_tutorial/#basics>).
+
+- You should then see a macOS login prompt. Log in the “ci” user account with the Unix password (the one you got from a past RM). Note that the VM's keyboard layout might not be the same as your own keyboard layout (check and possibly modify the keyboard layout in the top-left corner).
 
 # Getting ready
 
-Download the unsigned `.dmg`, open it, and copy the `.app` it contains to `~/coq/bin`.
+- Download the unsigned `.dmg` or send it via `scp`.
 
-To do so, first double-click on the `.dmg` file to mount it (or `hdiutil attach foo.dmg`), then, in a console, you can run a command like:
+- Mount it with a double-click (in a GUI) or `hdiutil attach coq-X.X.X-installer-macos.dmg` in a shell.
 
-```
-cp -r /Volumes/coq-X.X.X-installer-macos/CoqIDE_X.X.X.app ~/coq/bin
-```
+- Copy the `.app` it contains to `~/coq/bin`. E.g., in a shell, you can run a command like:
 
-The directory `bin/` shall contain `CoqIDE_X.X.X.app` and not its contents.
+  ```
+  cp -r /Volumes/coq-X.X.X-installer-macos/CoqIDE_X.X.X.app ~/coq/bin
+  ```
 
-To unmount the `.dmg` you can do `hdiutil detach /Volumes/coq-X.X.X-installer-macos/`
+  The directory `bin/` shall contain `CoqIDE_X.X.X.app` and not its contents.
 
-In a console, open the `~/coq/` directory and run `. prepare.sh`.
+- At this point, you can unmount the `.dmg` with the GUI or the following command in a shell:
+
+  ```
+  hdiutil detach /Volumes/coq-X.X.X-installer-macos/
+  ```
+
+- In a shell, open the `~/coq/` directory and run `. prepare.sh`.
 
 # Sign
 
-Define the `MACOS_CERTIFICATE_PASSWORD` environment variable to hold the password of the signing certificate: `export MACOS_CERTIFICATE_PASSWORD="…"` (reminder you got this certificate password from a past RM).
+- Define the `MACOS_CERTIFICATE_PASSWORD` environment variable to hold the password of the signing certificate (reminder you got this certificate password from a past RM).
 
-In addition, you should also define the `VERSION` variable. The signing script assumes that the application to sign will be `bin/CoqIDE_${VERSION}.app`. If that's not the case, you should fix `prepare.sh`.
+- Define the `VERSION` variable. The signing script assumes that the application to sign will be `bin/CoqIDE_${VERSION}.app`. If that's not the case, you should fix `prepare.sh`.
 
-Then run `coq_sign`.
+- Then run `coq_sign`.
+
+In summary:
 
 ```
-export MACOS_CERTIFICATE_PASSWORD="XXX"
-export VERSION="X.X+beta1"
+export MACOS_CERTIFICATE_PASSWORD="…"
+export VERSION="X.X.X"
 coq_sign
 ```
 
@@ -75,20 +89,24 @@ Warning: if something goes wrong during this step, the machine will be in a brok
 
 # Create the final artifact with the signed app in it
 
-Run `coq_post_bundle`: this takes some time and leaves the final result in the `./_build` directory.
+- Run `coq_post_bundle`: this takes some time and leaves the final result in the `./_build` directory.
 
 # Test the signature (optional)
 
-- Mount the new `.dmg` bundle in `_build/` (you can do so by double-clicking it in the Finder, which you can open with `open _build/`).
+- Mount the new `.dmg` bundle in `_build/`. Reminder: you can do so with the `hdiutil attach` command or by double-clicking the bundle in the Finder, which you can open with `open _build/`.
+
 - Install the application, by moving the `CoqIDE_X.X.X.app` file into the symlink to the "Applications" folder.
+
 - Run `codesign -dv --verbose=4 /Applications/CoqIDE_X.X.X.app/`.
 
 However, CoqIDE cannot be run on this version of macOS (it needs 10.13 or higher and the VM is on macOS 10.12).
 
 # Clean
 
-Export the result (e.g. by uploading it on a draft release on GitHub or by using a file service that doesn't require login if you'd rather not log into your GitHub account from this VM) and clean the `~/coq` folder (`rm -r _build/ _dmg/ bin/CoqIDE_*.app/`).
+- Export the result (e.g. by uploading it on a draft release on GitHub or by using a file sharing service or via `scp`).
 
-Quit the terminal and open a new one and check that your session hasn't been recorded (we don't want to save the password of the certificate into `~/.bash_history`). In principle, it should be the case if you have sourced `prepare.sh` at the beginning. Otherwise, delete `~/.bash_history`.
+- Clean the `~/coq` folder (`rm -r _build/ _dmg/ bin/CoqIDE_*.app/`).
 
-Log out from the VM, close the SSH tunnel, etc.
+- Quit the shell and open a new one and check that your session hasn't been recorded (we don't want to save the password of the certificate into `~/.bash_history`). In principle, it should be the case if you have sourced `prepare.sh` at the beginning. Otherwise, delete `~/.bash_history`.
+
+- Log out from the VM, close the SSH tunnel, etc.
