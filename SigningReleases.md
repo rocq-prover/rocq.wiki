@@ -95,11 +95,11 @@ Warning: if something goes wrong during this step, the machine will be in a brok
 
 - Mount the new `.dmg` bundle in `_build/`. Reminder: you can do so with the `hdiutil attach` command or by double-clicking the bundle in the Finder, which you can open with `open _build/`.
 
-- Install the application, by moving the `CoqIDE_X.X.X.app` file into the symlink to the "Applications" folder.
+- Run `codesign -dv --verbose=4 /Volumes/coq-X.X.X-installer-macos/CoqIDE_X.X.X.app/`.
 
-- Run `codesign -dv --verbose=4 /Applications/CoqIDE_X.X.X.app/`.
+- Unmount the `.dmg`. Reminder: you can do so with the `hdiutil detach` command.
 
-However, CoqIDE cannot be run on this version of macOS (it needs 10.13 or higher and the VM is on macOS 10.12).
+You can install, but you cannot run the application on this version of macOS (it needs 10.13 or higher and the VM is on macOS 10.12).
 
 # Clean
 
