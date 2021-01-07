@@ -65,6 +65,7 @@ Check that the coq-osx1 slave is running at https://ci.inria.fr/project/coq/slav
   ```
 
   The directory `bin/` shall contain `CoqIDE_X.X.X.app` and not its contents.
+  Shell autocompletion may add a trailing `/` to the source file, resulting in a copy of the contents of the `.app` (which happens to be a directory).
 
 - At this point, you can unmount the `.dmg` with the GUI or the following command in a shell:
 
