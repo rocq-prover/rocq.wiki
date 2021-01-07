@@ -49,7 +49,12 @@ Check that the coq-osx1 slave is running at https://ci.inria.fr/project/coq/slav
 
 # Getting ready
 
-- Download the unsigned `.dmg` or send it via `scp`.
+- Download the unsigned `.dmg` or send it via `scp`. Eg:
+
+  ```
+  wget -O coq-macOS-installer.zip 'https://dev.azure.com/coq/bb4af0bd-7538-469b-88fe-a614a5dc4649/_apis/build/builds/13980/artifacts?artifactName=coq-macOS-installer&api-version=6.0&%24format=zip'
+  unzip coq-macOS-installer.zip
+  ```
 
 - Mount it with a double-click (in a GUI) or `hdiutil attach coq-X.X.X-installer-macos.dmg` in a shell.
 
