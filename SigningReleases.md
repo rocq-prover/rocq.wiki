@@ -51,26 +51,32 @@ Check that the coq-osx1 slave is running at https://ci.inria.fr/project/coq/slav
 
 - Download the unsigned `.dmg` or send it via `scp`. Eg:
 
-  ```
-  wget -O coq-macOS-installer.zip 'https://dev.azure.com/coq/bb4af0bd-7538-469b-88fe-a614a5dc4649/_apis/build/builds/13980/artifacts?artifactName=coq-macOS-installer&api-version=6.0&%24format=zip'
+  ```shell
+  wget -O coq-macOS-installer.zip 'https://dev.azure.com/coq/...&%24format=zip'
   unzip coq-macOS-installer.zip
   ```
 
-- Mount it with a double-click (in a GUI) or `hdiutil attach coq-X.X.X-installer-macos.dmg` in a shell.
+- Mount it with a double-click (in a GUI) or `hdiutil attach coq-X.X.X-installer-macos.dmg` in a shell. Eg
+
+  ```shell
+  hdiutil attach coq-macOS-installer/coq-8.13.0-installer-macos.dmg
+  ```
 
 - Copy the `.app` it contains to `~/coq/bin`. E.g., in a shell, you can run a command like:
 
-  ```
-  cp -r /Volumes/coq-X.X.X-installer-macos/CoqIDE_X.X.X.app ~/coq/bin
+  ```shell
+  cp -r /Volumes/coq-8.13.0-installer-macos/CoqIDE_8.13.0.app ~/coq/bin
+  ls coq/bin
+  # CoqIDE_8.13.0.app
   ```
 
-  The directory `bin/` shall contain `CoqIDE_X.X.X.app` and not its contents.
+  The directory `bin/` shall contain `CoqIDE_X.X.X.app` and not its `Contents`.
   Shell autocompletion may add a trailing `/` to the source file, resulting in a copy of the contents of the `.app` (which happens to be a directory).
 
 - At this point, you can unmount the `.dmg` with the GUI or the following command in a shell:
 
-  ```
-  hdiutil detach /Volumes/coq-X.X.X-installer-macos/
+  ```shell
+  hdiutil detach /Volumes/coq-8.13.0-installer-macos/
   ```
 
 - In a shell, open the `~/coq/` directory and run `. prepare.sh`.
