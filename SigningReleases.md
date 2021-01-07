@@ -91,15 +91,18 @@ Check that the coq-osx1 slave is running at https://ci.inria.fr/project/coq/slav
 
 - Define the `VERSION` variable. The signing script assumes that the application to sign will be `bin/CoqIDE_${VERSION}.app`. If that's not the case, you should fix `prepare.sh`.
 
+  ```shell
+  export VERSION=8.13.0
+  ```
+
 - Then run `coq_sign`.
 
-In summary:
-
-```
-export MACOS_CERTIFICATE_PASSWORD="…"
-export VERSION="X.X.X"
-coq_sign
-```
+  ```shell
+  coq_sign
+  # Sign the dmg bundle
+  # ...
+  # bin/CoqIDE_8.13.0.app: signed app bundle with Mach-O thin (x86_64) [fr.inria.coq.coqide]
+  ```
 
 Warning: if something goes wrong during this step, the machine will be in a broken state. Please clean it carefully: reset the default keychain to its initial value (`security default-keychain -s "login.keychain"`) and remove the temporary keychain (`security delete-keychain macos-build.keychain`).
 
@@ -107,13 +110,30 @@ Warning: if something goes wrong during this step, the machine will be in a brok
 
 - Run `coq_post_bundle`: this takes some time and leaves the final result in the `./_build` directory.
 
+  ```shell
+  coq_post_bundle
+  # ..............................................................
+  # created: /Users/ci/coq/_build/coq-8.13.0-installer-macos.dmg
+  ```
+
 # Test the signature (optional)
 
-- Mount the new `.dmg` bundle in `_build/`. Reminder: you can do so with the `hdiutil attach` command or by double-clicking the bundle in the Finder, which you can open with `open _build/`.
+- Mount the new `.dmg` bundle in `_build/` and run `codesign`. Check it is happy and unmount the image.
 
-- Run `codesign -dv --verbose=4 /Volumes/coq-X.X.X-installer-macos/CoqIDE_X.X.X.app/`.
-
-- Unmount the `.dmg`. Reminder: you can do so with the `hdiutil detach` command.
+  ```shell
+  hdiutil attach _build/coq-8.13.0-installer-macos.dmg
+  # ...
+  # ... /Volumes/coq-8.13.0-installer-macos
+  codesign -dv --verbose=4 /Volumes/coq-8.13.0-installer-macos/CoqIDE_8.13.0.app
+  # ...
+  # Signature size=8918
+  # Authority=Developer ID Application: Fondation Inria (9T7GED4ND7)
+  # Authority=Developer ID Certification Authority
+  # Authority=Apple Root CA
+  # Timestamp=7 Jan 2021, 13:42:48
+  # ...
+  hdiutil detach /Volumes/coq-8.13.0-installer-macos/
+  ```
 
 You can install, but you cannot run the application on this version of macOS (it needs 10.13 or higher and the VM is on macOS 10.12).
 
