@@ -56,7 +56,7 @@ Check that the coq-osx1 slave is running at https://ci.inria.fr/project/coq/slav
   unzip coq-macOS-installer.zip
   ```
 
-- Mount it with a double-click (in a GUI) or `hdiutil attach coq-X.X.X-installer-macos.dmg` in a shell. Eg
+- Mount it with a double-click (in a GUI) or `hdiutil` in a shell. Eg
 
   ```shell
   hdiutil attach coq-macOS-installer/coq-8.13.0-installer-macos.dmg
@@ -84,6 +84,10 @@ Check that the coq-osx1 slave is running at https://ci.inria.fr/project/coq/slav
 # Sign
 
 - Define the `MACOS_CERTIFICATE_PASSWORD` environment variable to hold the password of the signing certificate (reminder you got this certificate password from a past RM).
+
+  ```shell
+  export 'MACOS_CERTIFICATE_PASSWORD=xxxxxxx'
+  ```
 
 - Define the `VERSION` variable. The signing script assumes that the application to sign will be `bin/CoqIDE_${VERSION}.app`. If that's not the case, you should fix `prepare.sh`.
 
