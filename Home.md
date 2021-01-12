@@ -19,21 +19,21 @@ You need to install Coq and either CoqIDE (recommended for beginners) or Proof G
 Coq official resources
 ======================
 
-- [The Coq Reference Manual](https://coq.inria.fr/distrib/current/refman/)
-- [The Coq Standard Library](https://coq.inria.fr/library/)
-- [The Coq Discourse Forum](https://coq.discourse.group) (see also [[Discourse]] wiki page)
-- [The Coq-Club mailing list](https://sympa.inria.fr/sympa/info/coq-club)
-- [The Coq bug tracker](https://github.com/coq/coq/issues)
-- [The Coq gitter (web chat)](https://gitter.im/coq/coq)
-- [The Coq FAQ](The-Coq-FAQ)
-- [The Coq Twitter account](https://twitter.com/CoqLang)
-- The Coq IRC channel: `irc://irc.freenode.net/#coq`
+- [Reference Manual](https://coq.inria.fr/distrib/current/refman/)
+- [Documentation of the Standard Library](https://coq.inria.fr/library/)
+- [Discourse Forum](https://coq.discourse.group) (see also [[Discourse]] wiki page)
+- [Zulip Chat](https://coq.zulipchat.com/)
+- [Coq-Club mailing list](https://sympa.inria.fr/sympa/info/coq-club)
+- [Bug tracker](https://github.com/coq/coq/issues)
+- [FAQ](The-Coq-FAQ)
+- [Twitter account](https://twitter.com/CoqLang)
 
 Coq informal resources
 ======================
 
-- [Coq's sub-reddit](https://www.reddit.com/r/Coq/)
-- [Coq's stack overflow category](https://stackoverflow.com/questions/tagged/coq)
+- IRC channel: `irc://irc.freenode.net/#coq`
+- [Sub-reddit](https://www.reddit.com/r/Coq/)
+- [Stack Overflow tag](https://stackoverflow.com/questions/tagged/coq)
 
 Coq books and tutorials
 =======================
