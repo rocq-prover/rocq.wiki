@@ -35,3 +35,35 @@ The following two environment variables
 enable us to define "overlays", i.e. tweak the definitions of OPAM packages to be used with `new_coq_commit`.
 
 They can be set when starting the bench job.
+
+Setting up new machines
+-----------------------
+
+Replace TOKEN by the one from https://gitlab.com/coq/coq/-/settings/ci_cd
+see https://docs.gitlab.com/runner/register/#linux
+
+~~~bash
+# opam, time and perf for the bench
+# perl and gmp for zarith
+# lua for timelog2html (NB it wants 5.1 specifically at time of writing this, see shebang)
+# m4, autoconf and automake for hott and others
+# jq for fiat-crypto
+sudo apt-get install -y curl opam time linux-perf perl libgmp-dev lua5.1 m4 automake autoconf jq
+
+sudo bash -c 'echo -1 > /proc/sys/kernel/perf_event_paranoid'
+sudo bash -c "echo 'kernel.perf_event_paranoid = -1' > /etc/sysctl.d/00-coq-bench.conf"
+
+curl -L "https://packages.gitlab.com/install/repositories/runner/gitlab-runner/script.deb.sh" | sudo bash
+
+sudo env GITLAB_RUNNER_DISABLE_SKEL=true apt-get install -y gitlab-runner
+
+sudo gitlab-runner register \
+     --non-interactive \
+     --url 'https://gitlab.com' \
+     --registration-token TOKEN \
+     --name "$(hostname -f)" \
+     --tag-list timing \
+     --executor shell
+
+sudo gitlab-runner start
+~~~
