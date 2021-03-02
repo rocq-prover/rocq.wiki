@@ -1,44 +1,33 @@
-Installation alternatives
--------------------------
+The recommended installation method is through the Coq platform.
 
-There are two alternatives for installing Coq on Windows:
+Note though that some features of Coq are not yet supported under Windows that should work under a Linux setup. This includes the native compiler and parallel proof processing in CoqIDE. Therefore, some Windows users may prefer installing Coq in a Linux environment on top of Windows (either WSL or a full-blown virtual machine). These methods are also described below.
 
-The simplest is to install the Windows binary directly.
+## Coq platform
 
-Alternatively, you can run a version of Linux on top of Windows and install Coq inside that environment.  Linux can be installed as a virtual machine in Windows or under WSL (Windows Subsystem for Linux).  A Linux setup may be preferable if you already use one of those environments.
+The Coq platform is a distribution of the Coq proof assistant together
+with a selection of Coq libraries. It provides a set of scripts to
+compile and install opam, Coq, external Coq libraries and Coq plugins on macOS,
+Windows and many Linux distributions in a reliable way with consistent
+results.
 
-You should consider whether you will want to use OPAM.  The OPAM package manager makes a large number of Coq-related packages available for download.  It will automatically download the dependencies of packages you request.  In most cases beginners won’t need OPAM or additional packages.  OPAM works fine in the Linux setup.  While OPAM is available under Windows, where it relies on the Cygwin package to provide Linux commands, the current 2.x version of OPAM is almost unusable on Windows because of a Cygwin bug.  (https://github.com/ocaml/opam/issues/3785 is an example of the issues.)  If you want to use OPAM then a Linux setup may be easier for you.
+### Binary package
 
-WSL provides code that emulates most but not all Linux system calls and features.  In contrast, a Linux virtual machine runs the Linux kernel, so it should be closer in behavior to running Linux standalone (i.e. without Windows).  Running the virtual machine may require more resources than WSL, such as reserving part of DRAM for the virtual machine and sufficient disk space for a complete Linux installation.  Also, while this writer has had a very good experience with WSL, note that Coq is not officially supported on WSL, so you may be more on your own to work around any issues you run into.
+Beginners are advised to use the binary installers available from: https://github.com/coq/platform/releases/latest
 
-Some features of Coq are not yet supported under Windows that should work under a Linux setup. This includes the native compiler and parallel proof processing in CoqIDE.
+### Installation from sources
 
-The most common interfaces to Coq are CoqIDE or Emacs with ProofGeneral.  With a Linux setup, you’ll need to use X-Windows to use these.  (For WSL, you will need to install X-Windows separately if you want to use CoqIDE and sometimes for Emacs/Proof General.)
+Experienced users can rely on the Coq platform interactive scripts to install the Coq platform from sources using opam.
+This will install a Cygwin environment, create an opam switch with Coq and a standard set of packages, which can then be modified, e.g., by installing additional packages.
 
-Compiling Coq from source code on Windows is somewhat complex and not recommended for beginners.  (OPAM, by the way, generally downloads source code for packages and compiles it as part of the package installation process.)  If you want to modify Coq, you will be much happier with a Linux setup.
+See the Windows specific instructions for the Coq platform scripts here: https://github.com/coq/platform/blob/2021.02/README_Windows.md#compiling-from-sources-with-cygwin-as-build-host
 
+Once the Coq platform is set up, you can install additional Coq packages by running `opam install coq-packagename`.
 
-Installation from binaries (GitHub releases)
---------------------------
+### User interfaces
 
-A binary installer for Windows is available at https://github.com/coq/coq/releases/latest.
+You will need a user interface to run Coq. The Coq platform bundles CoqIDE, which is a Coq-specific editor. Alternatively, you can install editor-support packages for VsCode, Emacs or Vim. See https://coq.inria.fr/user-interfaces.html for details.
 
-The installer also includes precompiled .vo files for the standard library. Since version 8.8, this installer also includes the possibility to install additional Coq packages. The installers for 8.8.2 and later includes these packages:
-
-> aactactics, bignums, compcert, coquelicot, equations, extlib, ltac2, mathcomp, menhir, menhirlib, mtac2, quickchick, vst
-
-If your favorite package is missing or you want a package you maintain to be included, please create an issue.
-
-### Chocolatey [![Chocolatey package](https://repology.org/badge/version-for-repo/chocolatey/coq.svg)](https://chocolatey.org/packages/Coq)
-
-[Chocolatey](https://chocolatey.org), is a Linux-style package manager for Windows.  If you are a Chocolatey user, the following command will install Coq by fetching the binaries from the GitHub release page so the end result will be the same as if you download and run the installer manually:
-
-```
-chocolatey install coq -y
-```
-
-Installation of Coq in a Linux virtual machine
-------------------------------------------
+## Installation of Coq in a Linux virtual machine
 
 1.  Install VirtualBox for Windows (open source edition).
 2.  Allocate a virtual hard disk in VirtualBox (at least 4 GB).
@@ -49,8 +38,7 @@ Installation of Coq in a Linux virtual machine
 7.  Install Coq following the [Installation of Coq on Linux](Installation%20of%20Coq%20on%20Linux) tutorial.
 
 
-Installation of Coq in WSL
---------------------------
+## Installation of Coq in WSL
 
 1. Enable WSL and install a Linux distribution (e.g., Ubuntu or Debian) from the [official WSL page](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
 1. Open a WSL terminal and make sure that you are logged in as a regular Linux user (**i.e., not root**).
