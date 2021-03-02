@@ -1,6 +1,35 @@
-You can install Coq and CoqIDE either as a package or by compiling it from sources.
+The recommended installation method is through the Coq platform. Other installation methods are also documented below.
 
-## Installation of Coq
+## Coq platform
+
+The Coq platform is a distribution of the Coq proof assistant together
+with a selection of Coq libraries. It provides a set of scripts to
+compile and install opam, Coq, external Coq libraries and Coq plugins on macOS,
+Windows and many Linux distributions in a reliable way with consistent
+results.
+
+### Binary package
+
+Binary installers for the Coq platform on macOS are not yet available. In the meantime, binary installers for just Coq + CoqIDE on macOS can be found at https://github.com/coq/coq/releases/latest.
+
+### Installation from sources
+
+Experienced users can rely on the Coq platform interactive scripts to install the Coq platform from sources using opam.
+This will create an opam switch with Coq and a standard set of packages, which can then be modified, e.g., by installing additional packages.
+
+See the macOS specific instructions for the Coq platform scripts here: https://github.com/coq/platform/blob/2021.02/README_macOS.md
+
+Once the Coq platform is set up, you can install additional Coq packages by running `opam install coq-packagename`.
+
+### User interfaces
+
+You will need a user interface to run Coq. The Coq platform bundles CoqIDE, which is a Coq-specific editor. Alternatively, you can install editor-support packages for VsCode, Emacs or Vim. See https://coq.inria.fr/user-interfaces.html for details.
+
+## Manual installation of Coq through opam
+
+Complete instructions are available at https://coq.inria.fr/opam-using.html. They can be useful if you need to manage several versions of Coq and use specific versions of the OCaml compiler. Otherwise, we advise installing Coq through the Coq platform interactive scripts (see above).
+
+## Installation from package repositories
 
 [![latest packaged version(s)](https://repology.org/badge/latest-versions/coq.svg)](https://repology.org/metapackage/coq/versions)
 
@@ -27,16 +56,4 @@ or using the [[Nix]] package manager running
 nix-env -iA nixpkgs.coq
 ```
 
-or using the opam package manager: see <https://coq.inria.fr/opam-using.html>.
-
 You can check that your installation was successful by running `coqc -v`.
-
-## Installation of CoqIDE
-
-Go to <https://github.com/coq/coq/releases/latest> to download the latest stable Coq installer for macOS.
-It includes CoqIDE.
-
-This installer is also available through `brew cask`.
-
-The Nix package mentioned above also includes CoqIDE by default.
-As for opam, it can be used to build CoqIDE, as long as you can install the build dependencies first.
