@@ -7,5 +7,5 @@ around a concrete
 
 #### Groups:
 
-
-
+- [Topic Working Group: User Interfaces](WG-UI)
+- [Topic Working Group: Document Data and Machine Learning Platform](WG-ML)
