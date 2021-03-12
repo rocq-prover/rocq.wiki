@@ -10,6 +10,8 @@ is a bit orthogonal.
 It seems that a bi-monthly meeting could work, but still to be
 discussed, we will soon add a poll.
 
+- Kick-off meeting: TBA
+
 ### Zulip Stream for Discussion
 
 - https://coq.zulipchat.com/#narrow/stream/237661-User-interfaces.20devs.20.26.20users

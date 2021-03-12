@@ -10,6 +10,8 @@ with Coq and to transform Coq documents.
 It seems that a bi-monthly meeting could work, but still to be
 discussed, we will soon add a poll.
 
+- Kick-off meeting: TBA
+
 ### Zulip Stream for Discussion
 
 - https://coq.zulipchat.com/#narrow/stream/252087-Machine-learning.20and.20automation
