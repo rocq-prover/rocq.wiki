@@ -13,5 +13,5 @@ Each group has a coordinator which is responsible of scheduling and agenda; to s
 
 #### Groups:
 
-- [Topic Working Group: User Interfaces](Coq-Topic-Working-Group:-User-Interfaces)
+- [Topic Working Group: User Interfaces](Coq-Topic-Working-Group\:-User-Interfaces)
 - [Topic Working Group: Document Data and Machine Learning Platform](Coq-Topic-Working-Group:-ML)
