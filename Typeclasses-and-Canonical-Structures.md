@@ -18,6 +18,8 @@ There is varied opinion about when to use Typeclasses versus when to use Canonic
 
 - [Hints in Unification](https://www.cs.unibo.it/~sacerdot/PAPERS/tphol09.pdf) argues for a generalization of both mechanisms.
 
+- Discussion on Discourse with many references https://coq.discourse.group/t/how-to-represent-mathematical-structures-in-coq/188/6
+
 The `mathcomp` (Mathematical Components) library uses Canonical Structures, as described in [the `mathcomp` book](https://math-comp.github.io/mcb/book.pdf).
 
 The general opinion seems to be that:
