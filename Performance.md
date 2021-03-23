@@ -9,6 +9,8 @@ Be careful with coercions. They're incredibly useful, but can lead to a great de
 
 Try using the `abstract` tactic.
 
+See [these hints for debugging a slow `Qed`](https://github.com/coq/coq/wiki/Troubleshooting#what-can-i-do-when-qed-is-slow)
+
 Memory Consumption
 ==================
 
