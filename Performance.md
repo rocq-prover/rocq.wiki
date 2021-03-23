@@ -14,7 +14,7 @@ See [these hints for debugging a slow `Qed`](https://github.com/coq/coq/wiki/Tro
 Memory Consumption
 ==================
 
-See also [this thread](http://article.gmane.org/gmane.science.mathematics.logic.coq.club/5394) regarding memory consumption.
+See also [this thread](http://article.gmane.org/gmane.science.mathematics.logic.coq.club/5394) (bad link: 522 error) regarding memory consumption.
 
 If you have your development in a single large file, try breaking it into multiple files.
 
