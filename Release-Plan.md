@@ -1,5 +1,6 @@
 Please see the specific wiki page for each Coq release:
 
+- [Release Schedule for Coq 8.14](Release-Schedule-for-Coq-8.14)
 - [Release Schedule for Coq 8.13](Release-Schedule-for-Coq-8.13)
 - [Release Plan for Coq 8.12](Release-Plan-for-Coq-8.12)
 - [Release Plan for Coq 8.11](Release-Plan-for-Coq-8.11)
