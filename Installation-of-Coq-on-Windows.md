@@ -93,7 +93,7 @@ Here are four ways to setup a prover front-end such as CoqIDE or Emacs+[ProofGen
         b                 # with no argument, to enter in WSL mode again
         ```
     * You should now be in the folder `/mnt/c/Users/YOURLOGIN` (Windows personal folder).
-    * If you already have a working Emacs configuration (an example is available [here](https://github.com/erikmd/tapfa-init-win64.el/blob/master/.emacs)), put your `.emacs` file in this folder, then launch Emacs from Windows icon.
+    * If you already have a working Emacs configuration (an example is available [here](https://github.com/erikmd/tapfa-init.el/blob/master/win64/.emacs)), put your `.emacs` file in this folder, then launch Emacs from Windows icon.
 * (D) **Use (native) graphical Visual Studio Code in Windows** (no X server required):
     * Install [Visual Studio Code](https://code.visualstudio.com/).
     * Under extensions install the VSCoq extension.
