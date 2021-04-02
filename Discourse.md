@@ -8,6 +8,11 @@ This is an alternative to mailing lists such as Coq-Club that has several advant
 
 This page will gather some tips and tricks about Discourse.
 
+## Troubleshoot
+
+- Logging in with GitHub is supported. But note that you may have to disable Adblock Plus on the Discourse site to use this feature.
+- In case you need to merge several accounts (e.g. staged accounts created by sending emails), please contact our admin (see https://coq.discourse.group/about).
+
 ## E-mail support
 
 ### Receiving new messages by e-mail
@@ -38,4 +43,4 @@ And for the language-specific categories:
 
 ## Posting in other languages than English
 
-We welcome new posts in other languages than English. For a selection of non-English languages for which we have moderators, we have created specific categories (Chinese, Spanish, French, German, Russian), but even if your language is not among those, you can use the main categories and open your post there. If we get enough people involved, we will create a category.
+We welcome new posts in other languages than English. For a selection of non-English languages for which we have moderators (see https://coq.discourse.group/about), we have created specific categories (Chinese, Spanish, French, German, Russian), but even if your language is not among those, you can use the main categories and open your post there. If we get enough people involved, we will create a category.
