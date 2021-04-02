@@ -83,7 +83,7 @@ More generally, classes could be bound variables, so that e.g. the projection fr
 
 The transitive closure of coercions could then not be computed in finite time, but it could e.g. be computed lazily, or at worst dynamically.
 
-See enhancement [#4114](../issues/4114).
+See discussion at [#4593](https://github.com/coq/coq/issues/4593#issuecomment-812716583).
 
 Tactics
 =======
