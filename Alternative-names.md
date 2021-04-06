@@ -91,6 +91,8 @@ https://en.wikipedia.org/wiki/Capon
 
 Keeping both a French name and some reference to chickens seems attractive from both historical and political points of view. (Benjamin P.)
 
+I think this chicken is less offensive because it's missing something. (T. Bourke)
+
 ### coqi (i for induction)
 
 small shift, still a joke.
@@ -141,7 +143,7 @@ A pretty bird that never upset anyone. And "p" for proof.
 
 ### Cockpit
 
-A fitting name for a tool used to assist theorem proving. Preserves a joke for people that really want to make one. Acknowledges that at some point the name was close in pronounciation, whereas this one is close in writing.
+A fitting name for a tool used to assist theorem proving. Preserves a joke for people that really want to make one. Acknowledges that at some point the name was close in pronounciation, whereas the second one is close in writing. Also is a reference to cockfights, even if it is an unethical practise.
 
 ### Côq
 
