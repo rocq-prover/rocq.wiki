@@ -169,4 +169,12 @@ Which highlights the French etymology, has the double meaning of a cook and a ro
 
 A portmanteau of "Proof" and "Roost", and also an homage to the great French writer Marcel Proust.  Also, Proust's famous "madeleine" cookie has the shape of a shell (or "coquille").
 
+### COCORICO 
+       
+Calculus
+Of
+CORrect
+Inductive
+COnstructions
+
 <!-- EOF -->
