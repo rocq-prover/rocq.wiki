@@ -145,6 +145,6 @@ A fitting name for a tool used to assist theorem proving. Preserves a joke for p
 
 ### Côq
 
-Because Côq is an extremely addictive tool. In French, it would be pronounced with a closed "o" like "coke" in English (though a short one). Good for those fond of playing with words, oh geez, these lines of high quality Côq made me so happy.
+Because Côq is an extremely addictive tool. In French, it would be pronounced with a closed "o" reminiscent of the "o" of "coke" in English. Good for those fond of playing with words, oh geez, these lines of high quality Côq made me so happy.
 
 <!-- EOF -->
