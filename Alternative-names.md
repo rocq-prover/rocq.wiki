@@ -18,6 +18,8 @@ Probably cute in English but in French, it sounds close to "cocu" which is a dec
 
 ### Use the French pronunciation "gok"
 
+Note: the French pronunciation has no "G" sound.  But if it works for native English speakers, fine.
+
 ## Alternative naming strategies
 
 ### Systematically using the dual Gallina / Coq
