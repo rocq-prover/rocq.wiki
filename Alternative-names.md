@@ -117,6 +117,8 @@ Derek notes, from Wikipedia: "Coquina (/koʊˈkiːnə/) is a sedimentary rock th
 
 Hugo: In French, Coquina is liable to be perceived as a cognate of [coquine](https://en.wiktionary.org/wiki/coquine) which can be used affectionately but not always. (Guillaume: I have not though about this link)
 
+Derek: Given the apparent sexual connotation of "coquine", it would be best to avoid Coquina (sadly).
+
 ### Coquille
 
 A scallop-based dish in English; scallop in French. In English people pronounce the "l." Also probably possible to stuff into an acronym, and same upsides as Coquina. If the French don't really enjoy being represented by a scallop, still possible to call it Coq in French.
