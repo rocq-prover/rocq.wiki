@@ -33,3 +33,7 @@ The package and command-line tools would change name (`gallinac`, `gallinatop`, 
 Coq would be viewed as an abbreviation. An advantage would be that it would avoid renaming related projects and command-line tools. Packages should probably be renamed though.
 
 ### co-Qed
+
+### Rooster
+
+A translation of the French word.
