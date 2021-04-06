@@ -81,6 +81,8 @@ To keep a French name. A less offensive chicken.
 
 https://en.wikipedia.org/wiki/Capon
 
+Keeping both a French name and some reference to chickens seems attractive from both historical and political points of view. (Benjamin P.)
+
 ### coqi (i for induction)
 
 small shift, still a joke.
