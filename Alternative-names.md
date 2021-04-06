@@ -36,6 +36,8 @@ I'm (Matthieu Sozeau) not sure it is a good idea to confuse the Coq assistant wi
 
 https://en.wikipedia.org/wiki/Gallo_language
 
+(Xavier Leroy) Gallo is a (natural) language, so it's closer to Gallina (a language) than to Coq (a tool).  Plus, as you wrote, it's "somewhat dying" as a language, which does not bode well.
+
 ### Using the creator name's Coquand as Coq full name
 
 Coq would be viewed as an abbreviation. An advantage would be that it would avoid renaming related projects and command-line tools. Packages should probably be renamed though.
