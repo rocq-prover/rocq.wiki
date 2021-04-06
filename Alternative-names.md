@@ -151,4 +151,8 @@ A fitting name for a tool used to assist theorem proving. Preserves a joke for p
 
 Because Côq is an extremely addictive tool. In French, it would be pronounced with a closed "o" reminiscent of the "o" of "coke" in English. Good for those fond of playing with words, oh geez, these lines of high quality Côq made me so happy.
 
+### Coq au vin (or coq au `x`)
+
+"Coq au vin" is already a phrase using the French word "coq" that many Anglophones will use and will highlight that it is not the English word "cock." I don't know if there are any opportunities for culinary references involving Coq, but using other French words in the phrase will highlight (in English conversation) that it is a French word.
+
 <!-- EOF -->
