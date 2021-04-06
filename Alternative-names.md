@@ -177,4 +177,8 @@ CORrect
 Inductive
 COnstructions
 
+edit: I should clarify for non-native French speakers that this
+is the onomatopoeia corresponding to the rooster's crow in French.
+So equivalent to Cock-a-doodle-do in English or Kikeriki in English.
+
 <!-- EOF -->
