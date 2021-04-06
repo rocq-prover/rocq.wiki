@@ -35,7 +35,7 @@ Disadvantages:
 
 Given that the misunderstanding often relates with the lack of context, maybe adding the context in "Coq theorem prover" will make sure the listener has the right context (even if they have no idea of what a theorem is, they understand is some complex math concept). This has the advantage of not requiring any change, just some awareness of the speaker.
 
-If that is not considered enough by Anglophones, you can use the full French version (Le Proveur Coq or le prouveur de théorèmes Coq) making it sure that you are using words from another language. (Francophones, please change this proposal so it matches the most common name in French). This works the same way as the brand le coq sportif.
+If that is not considered enough by Anglophones, you can use the full French version (Le Proveur Coq or le prouveur de théorèmes Coq or [L'Assistant de Preuve Coq](https://hal.inria.fr/hal-01645486)) making it sure that you are using words from another language. (Francophones, please change this proposal so it matches the most common name in French). This works the same way as the brand le coq sportif.
 
 Advantages: no name change, honors the French heritage and promotes more diversity.
 
