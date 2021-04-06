@@ -87,3 +87,16 @@ A scallop-based dish in English; scallop in French. In English people pronounce 
 ### Coquito
 
 A palm tree from Chile. Sounds cute in English. French could still be Coq, no need to rename packages. Could probably also backfit with features: "u" for universes, "i" for induction, what else?
+
+### CUI
+
+Calcul Universel Inductif (Universal Inductive Calculus)
+
+Sounds like a baby chick's cry.
+
+### CHICKEN
+
+Calculus Handling Inductives Completely Kernel Errors Notwithstanding
+(the second C may also be read "Competently", "Consistently", etc)
+
+<!-- EOF -->
