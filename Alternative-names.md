@@ -76,6 +76,10 @@ small shift, still a joke.
 
 small shift, still a joke.
 
+### Coiq
+
+the Calculus Of Inductive Qonstructions
+
 ### Coquina
 
 A clam, so the English could just be a different animal. French could still be Coq, no need to rename packages. Kind of sounds like "Coq" blended with "Gallina." Could probably also backfit with features: "u" for universes, "i" for induction, anything else new since Coq was mostly just CoC? 
