@@ -63,3 +63,8 @@ Something entirely different - more looking into the future than the past.
 To keep a French name. A less offensive chicken. 
 
 https://en.wikipedia.org/wiki/Capon
+
+### coqi (i for induction)
+
+small shift, still a joke.
+
