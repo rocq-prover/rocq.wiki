@@ -72,10 +72,6 @@ small shift, still a joke.
 
 small shift, still a joke.
 
-### CoqAid
-
-"Cockade" in English is an ornament worn on a hat. Also fits with Coq being a proof assistant. Can still call it "Coq" in French. No need to rename packages. Potentially very big downside: potential military connotation, especially with respect to the American civil war, but perhaps that is obscure? Would be good to know.
-
 ### Coquina
 
 A clam, so the English could just be a different animal. French could still be Coq, no need to rename packages. Kind of sounds like "Coq" blended with "Gallina." Could probably also backfit with features: "u" for universes, "i" for induction, anything else new since Coq was mostly just CoC? 
@@ -83,3 +79,7 @@ A clam, so the English could just be a different animal. French could still be C
 ### Coquille
 
 A scallop-based dish in English; scallop in French. In English people pronounce the "l." Also probably possible to stuff into an acronym, and same upsides as Coquina. If the French don't really enjoy being represented by a scallop, still possible to call it Coq in French.
+
+### Coquito
+
+A palm tree from Chile. Sounds cute in English. French could still be Coq, no need to rename packages. Could probably also backfit with features: "u" for universes, "i" for induction, what else?
