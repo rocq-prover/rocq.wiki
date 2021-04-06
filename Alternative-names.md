@@ -15,7 +15,8 @@ Advantages: Simple, not everyone has to do it.  Disadvantage: Not everyone will 
 ### Using the "coke" pronunciation
 
 Advantages: From one anglophonic perspective, it's reasonably natural, close-ish to the original, and non-offensive (of course, I [Joshua Grosso] assume there would be significant detriments for e.g. francophones, so please take these with a grain of salt). At least one anglophone I [Joshua Grosso] know uses this pronunciation already to avoid offensiveness.
-Disadvantage: Some anglophones also speak French; this suggestion may feel quite awkward to them (it does to me [BCP]).  
+
+Disadvantage: Some anglophones also speak French; this suggestion may feel quite awkward to them (it does to me [Benjamin Pierce]).  
 
 ### co-Q
 
