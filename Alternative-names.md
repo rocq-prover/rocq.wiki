@@ -115,7 +115,9 @@ The fruit of the native palm tree of Chile. Sounds cute in English. French could
 
 Calcul Universel Inductif (Universal Inductive Calculus)
 
-Sounds like a baby chick's cry.
+Sounds like a baby chick's cry. 
+
+Cuy is the the name for Guinea pigs in parts of Latin America, keeping up with naming things after animals.  
 
 ### CHICKEN
 
