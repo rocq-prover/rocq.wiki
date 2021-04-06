@@ -97,7 +97,7 @@ A scallop-based dish in English; scallop in French. In English people pronounce 
 
 ### Coquito
 
-A palm tree from Chile. Sounds cute in English. French could still be Coq, no need to rename packages. Could probably also backfit with features: "u" for universes, "i" for induction, what else?
+The fruit of the native palm tree of Chile. Sounds cute in English. French could still be Coq, no need to rename packages. Could probably also backfit with features: "u" for universes, "i" for induction, what else?
 
 ### CUI
 
