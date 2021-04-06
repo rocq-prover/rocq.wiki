@@ -71,3 +71,7 @@ small shift, still a joke.
 ### couq (u for universes)
 
 small shift, still a joke.
+
+### CoqAid
+
+"Cockade" in English is an ornament worn on a hat. Also fits with Coq being a proof assistant. Can still call it "Coq" in French. No need to rename packages.
