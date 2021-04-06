@@ -82,4 +82,4 @@ A clam, so the English could just be a different animal. French could still be C
 
 ### Coquille
 
-A scallop-based dish. Also probaly possible to stuff into an acronym, and same upsides as Coquina. 
+A scallop-based dish in English; scallop in French. In English people pronounce the "l." Also probably possible to stuff into an acronym, and same upsides as Coquina. If the French don't really enjoy being represented by a scallop, still possible to call it Coq in French.
