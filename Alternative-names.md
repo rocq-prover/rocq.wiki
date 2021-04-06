@@ -163,4 +163,8 @@ Because Côq is an extremely addictive tool. In French, it would be pronounced w
 
 Which highlights the French etymology, has the double meaning of a cook and a rooster (in addition of the scientific origin: CoC and Coquand). Liable to please also the amateurs of Estonian beer. Possible variants: LeCoq or Lecoq.
 
+### Proust
+
+A portmanteau of "Proof" and "Roost", and also an homage to the great French writer Marcel Proust.  Also, Proust's famous "madeleine" cookie has the shape of a shell (or "coquille").
+
 <!-- EOF -->
