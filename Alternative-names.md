@@ -1,0 +1,29 @@
+The name Coq comes from the French name for rooster, CoC (the Calculus of Constructions) and Coquand one of the initial authors of Coq. But it is also close to the word "cock" which is an English slang word that many English speakers consider offensive. This similarity has already led to some women turning away from Coq and others getting harassed when they said they were working on Coq. It also makes some English conversations about Coq with lay persons simply more difficult.
+
+This page is about collecting ideas for alternative names or alternative pronunciation strategies. When new ideas stop being proposed, we can start a survey of the Coq community to see what its members would think of the proposed alternatives. The existence of this page is not a commitment (from anyone) toward a naming change.
+
+Anyone is welcome to **add** to this page (new ideas, but also arguments in favor or against one idea in particular). Do not delete content added by others please.
+
+## Alternative pronunciation strategies
+
+These alternative pronunciations could be recommended to English speakers in particular, or made official.
+
+### Spelling COQ (see-oh-queue)
+
+### Using the "coke" pronunciation
+
+## Alternative naming strategies
+
+### Systematically using the dual Gallina / Coq
+
+To avoid losing the word Coq, which is already used in many academic papers but also in the names of many tools and libraries.
+
+The package and command-line tools wouldn't change name.
+
+### Switching to Gallina as the name of the tool, not only the one of the programming / specification language
+
+The package and command-line tools would change name (`gallinac`, `gallinatop`, etc.).
+
+### Using the creator name's Coquand as Coq full name
+
+Coq would be viewed as an abbreviation. An advantage would be that it would avoid renaming related projects and command-line tools. Packages should probably be renamed though.
