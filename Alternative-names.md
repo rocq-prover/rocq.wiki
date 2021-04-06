@@ -77,6 +77,8 @@ https://en.wikipedia.org/wiki/Capon
 
 small shift, still a joke.
 
+Talia: My advisor (Dan Grossman) notes this can be pronounced "cookie" in English which is really cute.
+
 ### couq (u for universes)
 
 small shift, still a joke.
