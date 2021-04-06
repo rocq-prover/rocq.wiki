@@ -36,4 +36,4 @@ Coq would be viewed as an abbreviation. An advantage would be that it would avoi
 
 ### Rooster
 
-A translation of the French word.
+A translation of the French word.  Watch out: "rooster" is also slang for "penis", e.g. https://www.urbandictionary.com/define.php?term=rooster
