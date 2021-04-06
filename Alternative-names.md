@@ -89,6 +89,8 @@ https://en.wikipedia.org/wiki/Capon
 
 Keeping both a French name and some reference to chickens seems attractive from both historical and political points of view. (Benjamin P.)
 
+I think this chicken is less offensive because it's missing something. (T. Bourke)
+
 ### coqi (i for induction)
 
 small shift, still a joke.
