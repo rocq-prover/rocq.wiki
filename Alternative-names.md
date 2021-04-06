@@ -30,6 +30,12 @@ The package and command-line tools wouldn't change name.
 
 The package and command-line tools would change name (`gallinac`, `gallinatop`, etc.).
 
+### Switching to Gallo ?
+
+I'm (Matthieu Sozeau) not sure it is a good idea to confuse the Coq assistant with the existing Gallina language. How about we use Gallo for the assistant instead? There is an obvious intendend confusion with the (somewhat dying eastearn britanny language)
+
+https://en.wikipedia.org/wiki/Gallo_language
+
 ### Using the creator name's Coquand as Coq full name
 
 Coq would be viewed as an abbreviation. An advantage would be that it would avoid renaming related projects and command-line tools. Packages should probably be renamed though.
