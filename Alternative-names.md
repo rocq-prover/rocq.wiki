@@ -17,7 +17,7 @@ Advantages: Simple, not everyone has to do it.  Disadvantage: Not everyone will 
 Advantages: 
   - From one anglophonic perspective, it's reasonably natural, close-ish to the original, and non-offensive (of course, I [Joshua Grosso] assume there would be significant detriments for e.g. francophones, so please take these with a grain of salt). At least one anglophone I [Joshua Grosso] know uses this pronunciation already to avoid offensiveness.
 
-Disadvantage: 
+Disadvantages: 
   - Some anglophones also speak French; this suggestion may feel quite awkward to them (it does to me [Benjamin Pierce]). IMO this is strictly dominated by the see-oh-queue suggestion. 
 
 ### co-Q
@@ -27,6 +27,9 @@ Probably cute in English but in French, it sounds close to "cocu" which is a dec
 ### Use the French pronunciation "gok"
 
 Note: the French pronunciation has no "G" sound.  But if it works for native English speakers, fine.
+
+Disadvantages:
+  - Seems awkward in both French and English (Benjamin Pierce).
 
 ## Alternative naming strategies
 
