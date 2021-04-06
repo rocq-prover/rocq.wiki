@@ -153,6 +153,6 @@ Because Côq is an extremely addictive tool. In French, it would be pronounced w
 
 ### Coq au vin (or coq au `x`)
 
-"Coq au vin" is already a phrase using the French word "coq" that many Anglophones will use and will highlight that it is not the English word "cock." I don't know if there are any opportunities for culinary references involving Coq, but using other French words in the phrase will highlight (in English conversation) that it is a French word.
+"Coq au vin" is already a phrase using the French word "coq" that many Anglophones use and will highlight that it is not the English word "cock." I don't know if there are any opportunities for culinary references involving Coq, but using other French words in the phrase will highlight (in English conversation) that it is a French word.
 
 <!-- EOF -->
