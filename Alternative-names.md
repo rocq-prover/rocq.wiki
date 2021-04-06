@@ -122,6 +122,7 @@ Hugo: In French, Coquina is liable to be perceived as a cognate of [coquine](htt
 A scallop-based dish in English; scallop in French. In English people pronounce the "l." Also probably possible to stuff into an acronym, and same upsides as Coquina. If the French don't really enjoy being represented by a scallop, still possible to call it Coq in French.
 
 Hugo: In French, coquille is more generally shell (of egg, snail, seashell, ...), not only scallop kept with its shell.
+JH.  It is also a "typo", with a specific story of the letter q disappearing. We could probably avoid this one ...
 
 ### Coquito
 
