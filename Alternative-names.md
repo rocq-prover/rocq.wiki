@@ -78,4 +78,8 @@ small shift, still a joke.
 
 ### Coquina
 
-A clam, so the English could just be a different animal. Could probably also backfit with features: "u" for universes, "i" for induction, anything else new since Coq was mostly just CoC? 
+A clam, so the English could just be a different animal. French could still be Coq, no need to rename packages. Kind of sounds like "Coq" blended with "Gallina." Could probably also backfit with features: "u" for universes, "i" for induction, anything else new since Coq was mostly just CoC? 
+
+### Coquille
+
+A scallop-based dish. Also probaly possible to stuff into an acronym, and same upsides as Coquina. 
