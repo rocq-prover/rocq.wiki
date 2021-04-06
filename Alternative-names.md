@@ -10,9 +10,12 @@ These alternative pronunciations could be recommended to English speakers in par
 
 ### Spelling COQ (see-oh-queue)
 
-Advantages: Simple, and not everyone has to do it.  Disadvantage: Not everyone will do it.
+Advantages: Simple, not everyone has to do it.  Disadvantage: Not everyone will do it.
 
 ### Using the "coke" pronunciation
+
+Advantages: ?? (I [Benjamin Pierce] don't actually see any, beyond simplicity but perhaps someone else?)
+Disadvantage: Some anglophones also speak French; this suggestion may feel quite awkward to them (it does to me [BCP]).  
 
 ### co-Q
 
