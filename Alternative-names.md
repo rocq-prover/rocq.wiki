@@ -68,3 +68,6 @@ https://en.wikipedia.org/wiki/Capon
 
 small shift, still a joke.
 
+### couq (u for universes)
+
+small shift, still a joke.
