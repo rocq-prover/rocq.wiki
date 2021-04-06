@@ -74,4 +74,4 @@ small shift, still a joke.
 
 ### CoqAid
 
-"Cockade" in English is an ornament worn on a hat. Also fits with Coq being a proof assistant. Can still call it "Coq" in French. No need to rename packages.
+"Cockade" in English is an ornament worn on a hat. Also fits with Coq being a proof assistant. Can still call it "Coq" in French. No need to rename packages. Downside: potential military connotation, especially with respect to the American civil war, but perhaps that is obscure? Would be good to know.
