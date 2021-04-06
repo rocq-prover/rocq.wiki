@@ -31,12 +31,6 @@ Note: the French pronunciation has no "G" sound.  But if it works for native Eng
 Disadvantages:
   - Seems awkward in both French and English (Benjamin Pierce).
 
-### Coq Theorem Prover or Le Proveur Coq 
-
-Given that the misunderstanding often relates with the lack of context, maybe adding the context in "Coq theorem prover" will make sure the listener has the right context (even if they have no idea of what a theorem is, they understand is some complex math concept). This has the advantage of not requiring any change, just some awareness of the speaker.
-
-If that is not considered enough by Anglophones, you can use the full French version (Le Proveur Coq or le prouveur de théorèmes Coq) making it sure that you are using words from another language. (Francophones, please change this proposal so it matches the most common name in French). Advantages: no name change, honors the French heritage and promotes more diversity.
-
 ## Alternative naming strategies
 
 ### Systematically using the dual Gallina / Coq
@@ -89,8 +83,6 @@ https://en.wikipedia.org/wiki/Capon
 
 Keeping both a French name and some reference to chickens seems attractive from both historical and political points of view. (Benjamin P.)
 
-I think this chicken is less offensive because it's missing something. (T. Bourke)
-
 ### coqi (i for induction)
 
 small shift, still a joke.
@@ -114,6 +106,8 @@ A clam, so the English could just be a different animal. French could still be C
 ### Coquille
 
 A scallop-based dish in English; scallop in French. In English people pronounce the "l." Also probably possible to stuff into an acronym, and same upsides as Coquina. If the French don't really enjoy being represented by a scallop, still possible to call it Coq in French.
+
+Hugo: In French, coquille is more generally shell (of egg, snail, seashell, ...), not only scallop kept with its shell.
 
 ### Coquito
 
