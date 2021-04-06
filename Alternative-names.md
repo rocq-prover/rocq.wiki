@@ -16,6 +16,8 @@ These alternative pronunciations could be recommended to English speakers in par
 
 Probably cute in English but in French, it sounds close to "cocu" which is a deceived husband.
 
+### Use the French pronunciation "gok"
+
 ## Alternative naming strategies
 
 ### Systematically using the dual Gallina / Coq
