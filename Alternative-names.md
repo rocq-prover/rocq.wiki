@@ -12,6 +12,10 @@ These alternative pronunciations could be recommended to English speakers in par
 
 ### Using the "coke" pronunciation
 
+### co-Q
+
+Probably cute in English but in French, it sounds close to "cocu" which is a deceived husband.
+
 ## Alternative naming strategies
 
 ### Systematically using the dual Gallina / Coq
@@ -27,3 +31,5 @@ The package and command-line tools would change name (`gallinac`, `gallinatop`, 
 ### Using the creator name's Coquand as Coq full name
 
 Coq would be viewed as an abbreviation. An advantage would be that it would avoid renaming related projects and command-line tools. Packages should probably be renamed though.
+
+### co-Qed
