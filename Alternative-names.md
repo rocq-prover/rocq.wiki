@@ -57,3 +57,9 @@ This is the latin word for "rooster" and the genus for assorted fowls including 
 ### UP for "Universal Prover"
 
 Something entirely different - more looking into the future than the past.
+
+### Chapon
+
+To keep a French name. A less offensive chicken. 
+
+https://en.wikipedia.org/wiki/Capon
