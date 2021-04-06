@@ -43,3 +43,7 @@ A translation of the French word.  Watch out: "rooster" is also slang for "penis
 ### Gallus
 
 This is the latin word for "rooster" and the genus for assorted fowls including _gallus gallus domesticus_, the familiar chicken/hen/rooster. It also means "Gaul", as in _nos ancêtres les Gaulois_, making a connection with France.
+
+### UP for "Universal Prover"
+
+Something entirely different - more looking into the future than the past.
