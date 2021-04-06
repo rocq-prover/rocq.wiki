@@ -116,4 +116,9 @@ Calculus Handling Inductives Completely Kernel Errors Notwithstanding
 
 A pretty bird that never upset anyone. And "p" for proof.
 
+
+### Cockpit
+
+A fitting name for a tool used to assist theorem proving. Preserves a joke for people that really want to make one. Acknowledges that at some point the name was close in pronounciation, whereas this one is close in writing.
+
 <!-- EOF -->
