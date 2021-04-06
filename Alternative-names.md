@@ -87,6 +87,8 @@ small shift, still a joke.
 
 Talia: My advisor (Dan Grossman) notes this can be pronounced "cookie" in English which is really cute.
 
+And it has "coq" as a prefix.  This one might be pretty good.  (Benjamin Pierce)
+
 ### couq (u for universes)
 
 small shift, still a joke.
