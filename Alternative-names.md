@@ -114,6 +114,6 @@ Calculus Handling Inductives Completely Kernel Errors Notwithstanding
 
 ### pCoq
 
-A pretty bird that never upset anyone.
+A pretty bird that never upset anyone. And "p" for proof.
 
 <!-- EOF -->
