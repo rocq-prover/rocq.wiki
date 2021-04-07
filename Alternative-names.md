@@ -51,6 +51,7 @@ without changing the original spirit of the name.
 
 Advantages: no change for the command names, honors the French heritage and promotes more diversity.
 
+(Luc Pellissier) It would have LCF as an acronym, which might be a clever pun, but also a bit confusing.
 
 ## Alternative naming strategies
 
