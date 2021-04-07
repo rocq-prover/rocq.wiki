@@ -22,7 +22,7 @@ Advantages:
 Disadvantages: 
   - Some anglophones also speak French; this suggestion may feel quite awkward to them (it does to me [Benjamin Pierce]). IMO this is strictly dominated by the see-oh-queue suggestion. 
   - I [Yannick Zakowski] agree with Benjamin, and would add that all options that rely on subtly pronouncing the same "word" differently (i.e. like "gok" or "coke" rather than "cock") are probably too subtle for non-native english speaker. I at least sincerely have a hard time pronouncing with confidence the differences between the proposed "gok", the French "coq" and the American "cock".
-  - Tadeusz: further down on this list there is a proposal to add the circumflex to the French spelling, which would apparently help to match the pronunciation. In combination with adding the French definite article to the official name, it might be an interesting combo. “Le Côq (Formel)”: that doped theorem-proving rooster of ours. Or perhaps “LeCôq”, as spelling the name as a single word is preferable.
+  - Tadeusz: further down on this list there is a proposal to add the circumflex to the French spelling, which would apparently help to match the pronunciation. In combination with adding the French definite article to the official name, it might be an interesting combo. “Le Côq (Formel)”: that doped theorem-proving rooster of ours. Or perhaps “LeCôq”, as spelling the name as a single word is apparently preferred by quite a few people.
 
 ### co-Q
 
@@ -148,7 +148,7 @@ I think this chicken is less offensive because it's missing something. (T. Bourk
 This actually involves reference to something that, in someone's book, might count as cruelty to animals (capons are castrated to get them
 forcibly fat).
 
-(Tadeusz) If a penis reference is offensive, but a reference to castration is harmless, I am at a loss for words. What comes next, jokes about FGM (Female Genital Mutilation)?
+(Tadeusz) If a penis reference is offensive, but a reference to castration is harmless, I am at a loss for words. What comes next, jokes about FGM?
 
 ### coqi (i for induction)
 
