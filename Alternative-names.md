@@ -71,6 +71,8 @@ Coq would be viewed as an abbreviation. An advantage would be that it would avoi
 
 A translation of the French word.  Watch out: "rooster" is also slang for "penis", e.g. https://www.urbandictionary.com/define.php?term=rooster
 
+(Jasper Hugunin) While "rooster" and "cock" are both slang for "penis", there is a large difference in frequency of use, primacy of other definitions. Used in isolation, or heard as a snippet of conversation, "cock" almost always means the male genitalia, while "rooster" first brings to mind the bird, and requires large contextual clues to change meaning. (Background: 23 year old male American, first language English, attended US public high school not too long ago.) But yes, it is possible to turn "rooster" into a vulgar joke as well, it's just much harder, while the jokes write themselves for "Coq".
+
 ### Gallus
 
 This is the latin word for "rooster" and the genus for assorted fowls including _gallus gallus domesticus_, the familiar chicken/hen/rooster. It also means "Gaul", as in _nos ancêtres les Gaulois_, making a connection with France.  There's also [a connection with gallium](https://en.wikipedia.org/wiki/Gallium#History), the chemical element number 31, and its discoverer, Mr. **Lecoq** de Boisbaudran, but it is far fetched.
