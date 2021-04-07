@@ -107,7 +107,7 @@ Gallus is also a Scottish adjective meaning bold, cheeky, or flashy.
 
 (Jasper Hugunin) A bit of a stretch, maybe not disqualifying, but as a native English speaker (and given the context of this page), Gallus reads a lot like "phallus" to me, which is again a name for male genitalia.
 
-(Tadeusz Litak): Just as above. “Gallus (Formerly Known as Coq)” hardly sounds like a PR triumph.
+(Tadeusz): Just as above. “Gallus (Formerly Known as Coq)” hardly sounds like a PR triumph.
 
 (Rémi Nollet) “Gaul” is not Gallus but Gallia. *That* is the pun. Something else: Gallium is also the former name of the Inria team developing OCaml, which is also a nice link.
 
@@ -160,7 +160,7 @@ And it has "coq" as a prefix.  This one might be pretty good.  (Benjamin Pierce)
 
 This is not a great name for a Russian speaker: it sounds like "коки" which has a slang meaning "testicles". (Anton Trunov)
 
-Some people may pronounce it as “cookie”, others as “cocky”. And again, what is so nice about “Coqi (Formerly Known As Coq)”? (Tadeusz Litak)
+Some people may pronounce it as “cookie”, others as “cocky”. And again, what is so nice about “Coqi (Formerly Known As Coq)”? (Tadeusz)
 
 ### couq (u for universes)
 
@@ -238,7 +238,7 @@ A fitting name for a tool used to assist theorem proving. Preserves a joke for p
 
 Because Côq is an extremely addictive tool. In French, it would be pronounced with a closed "o" reminiscent of the "o" of "coke" in English. Good for those fond of playing with words, oh geez, these lines of high quality Côq made me so happy.
 
-(Tadeusz Litak) Shouldn’t it be merged with the “coke” proposal above? Actually, changing the officially approved pronunciation *and* the spelling (and possibly adding “Le” in front to top it off) sounds like a powerful combo.
+(Tadeusz) Shouldn’t it be merged with the “coke” proposal above? Actually, changing the officially approved pronunciation *and* the spelling (and possibly adding “Le” in front to top it off) sounds like a powerful combo.
 
 ### Coq au vin (or coq au `x`)
 
@@ -250,7 +250,7 @@ Disadvantage: The name "Coq au vim" has already been coined, for a `vim` extensi
 
 Which highlights the French etymology, has the double meaning of a cook and a rooster (in addition of the scientific origin: CoC and Coquand). Liable to please also the amateurs of Estonian beer. Possible variants: LeCoq or Lecoq.
 
-(Tadeusz Litak): I feel that this simple proposal, which quite a few people (including myself) find appealing, should be much higher on this list.
+(Tadeusz): I feel that this simple proposal, which quite a few people (including myself) find appealing, should be much higher on this list. The “LeCoq” variant seems preferred. 
 
 ### Proust
 
