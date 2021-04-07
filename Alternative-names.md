@@ -191,10 +191,12 @@ Cuy is the the name for Guinea pigs in parts of Latin America, keeping up with n
 Calculus Handling Inductives Completely Kernel Errors Notwithstanding
 (the second C may also be read "Competently", "Consistently", etc)
 
-### pCoq
+### pCoq / PeaCoq
 
 A pretty bird that never upset anyone. And "p" for proof.
 
+Logo could be reused / adapted as it stays in the "Gallinaformes" area according to wikipedia.
+Sound is still close to the original one which would help transitioning.
 
 ### Cockpit / Coqpit
 
