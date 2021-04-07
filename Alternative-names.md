@@ -111,6 +111,10 @@ Gallus is also a Scottish adjective meaning bold, cheeky, or flashy.
 
 (Rémi Nollet) “Gaul” is not Gallus but Gallia. *That* is the pun. Something else: Gallium is also the former name of the Inria team developing OCaml, which is also a nice link.
 
+### Gallia
+
+(Rémi Nollet) See the discussion on the previous proposition (Gallus). With Gallia, we gain the fact that it does not sound like phallus, and we lose the fact that it is an actual translation of Coq. We keep the reference to Coq and to France as well as the proximity with Gallina.
+
 ### Gaul
 
 Sounds like "goal", keeps French connotation?
