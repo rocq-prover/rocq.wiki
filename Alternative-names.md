@@ -39,6 +39,11 @@ If that is not considered enough by Anglophones, you can use the full French ver
 
 Advantages: no name change, honors the French heritage and promotes more diversity.
 
+### cloq
+
+Natural English pronunciation like "clock". 
+Advantages: looks and sounds pretty similar to coq, at least in English; not too many Google clashes; one-letter change; phrases like "I'm working on cloq proofs" sound ok.
+
 ## Alternative naming strategies
 
 ### Systematically using the dual Gallina / Coq
