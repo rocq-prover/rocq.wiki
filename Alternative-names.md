@@ -337,4 +337,8 @@ Apparently they can survive nuclear explosions.
 
 An animal I like, tho it is not super-french, but seems nice for a Coq++ and sounds pretty cool. "The Cobra proof assistant"
 
+### CoqLang
+
+This is Coq's twitter handle, and actually could be a good short-term replacement, but I dunno how it sounds for native speakers.
+
 <!-- EOF -->
