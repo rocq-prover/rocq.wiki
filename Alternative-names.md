@@ -175,7 +175,7 @@ the Calculus Of Inductive Qonstructions
 Natural English pronunciation like "clock". 
 Advantages: looks and sounds pretty similar to coq, at least in English; not too many Google clashes; one-letter change; phrases like "I'm working on cloq proofs" sound ok.
 
-Disadvantages: similar to the French word "cloque" which means blister and blight, and is also used in slang expressions about pregnancy.
+Disadvantages: similar to the French word "cloque" which means blister and blight, and is also used in slang expressions about pregnancy. E.g., "Je viens de mettre ma preuve en cloq".
 
 
 ### Coquina
