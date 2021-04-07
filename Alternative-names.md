@@ -333,4 +333,8 @@ Con is French slang for vulva. This will inevitably lead to categorical jokes ab
 
 Apparently they can survive nuclear explosions.
 
+### Cobra
+
+An animal I like, tho it is not super-french, but seems nice for a Coq++ and sounds pretty cool.
+
 <!-- EOF -->
