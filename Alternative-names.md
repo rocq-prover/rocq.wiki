@@ -119,6 +119,8 @@ Gallus is also a Scottish adjective meaning bold, cheeky, or flashy.
 
 Sounds like "goal", keeps French connotation?
 
+Disadvantage: "Gaule" can be definitely used to mean "erection" in French.
+
 ### UP for "Universal Prover"
 
 Something entirely different - more looking into the future than the past.
@@ -314,5 +316,7 @@ But IMHO there are not really suitable.
 ### Coque
 
 In English, toque rhymes with "coke".  On the other hand "toque" is not a widely used word, at least in North America, as far as I know.  I believe the Canadian "tuque" originates from that, but it might be obscure enough that we would still have to tell people that it is pronounced "coke" in English.  Also, I don't know if there are any negative connotations in French.
+
+Coque and coq have the same pronunciation in French, the only difference is the gender of the noun. Also consider the standard clam (coque) metaphor for female genitalia.
 
 <!-- EOF -->
