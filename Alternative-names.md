@@ -12,7 +12,7 @@ These alternative pronunciations could be recommended to English speakers in par
 
 Advantages: Simple, not everyone has to do it.  Disadvantage: Not everyone will do it.
 
-(Tadeusz Litak) I think that we should be aware that no proposed solution will be fully universally adopted; not with a legacy stretching back four decades. What matters is to have an officially accepted and endorsed solution. 
+(Tadeusz Litak) I think that we should be aware that no proposed solution will be fully universally adopted; not with a legacy stretching back four decades. What matters is to have something that is officially accepted and endorsed... and as non-invasive as humanly possible. 
 
 ### Using the "coke" pronunciation
 
