@@ -81,6 +81,8 @@ Gallus is also a Scottish adjective meaning bold, cheeky, or flashy.
 
 [Meta-suggestion: any proposal should be checked online and in dictionaries of relevant languages]
 
+(Jasper Hugunin) A bit of a stretch, maybe not disqualifying, but as a native English speaker (and given the context of this page), Gallus reads a lot like "phallus" to me, which is again a name for male genitalia.
+
 ### UP for "Universal Prover"
 
 Something entirely different - more looking into the future than the past.
@@ -100,6 +102,8 @@ Keeping both a French name and some reference to chickens seems attractive from 
 This is probably the most honest new name since a Chapon used to be a Coq, and we might consider the avoidance of the sex joke as akin to an emasculation, so it both fixes the problem and stands witness to what happened.
 
 I think this chicken is less offensive because it's missing something. (T. Bourke)
+
+(Jasper Hugunin) Not a French speaker, don't know how common the knowledge of what makes a Chapon is, but as an English speaker Chapon sounds like a nice name.
 
 ### coqi (i for induction)
 
