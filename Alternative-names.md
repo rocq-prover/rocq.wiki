@@ -267,4 +267,16 @@ Acronym for "Coq Proof Assistant."
 Advantages: retains the original name (which may be important for the French research community), but the spelling and English pronunciation are further removed from the current name than "see oh cue" or "coke."
 
 Disadvantage: unfortunate associations with Barry Manilow and https://en.wikipedia.org/wiki/Raymond_Kopa
+
+### Naming the Coq documents
+
+Another possibility is take advantage of a current hole in the system name scheme: the tool/project is named Coq, and the functional programming language is named Gallina, but we have no name for the Coq document format as such [which is extensible]. Thus, we could use a name "Whale" and people could say "I am writing Whale proofs".
+
+Some names that were discussed for such a document format a couple years ago were:
+
+- PLoF "Protocol for Logical Formalizations"
+- YASPD "Yet Another Standard for Proof Documents"
+
+But IMHO there are not really suitable.
+
 <!-- EOF -->
