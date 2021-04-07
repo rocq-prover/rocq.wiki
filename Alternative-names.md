@@ -229,6 +229,8 @@ Offensive in French.
 Calculus Handling Inductives Completely Kernel Errors Notwithstanding
 (the second C may also be read "Competently", "Consistently", etc)
 
+(Tadeusz) The acronym is awesome. I would just replace the first word with “chicken”, making it a recursive one... or with “Coq”.
+
 ### pCoq / PeaCoq
 
 A pretty bird that never upset anyone. And "p" for proof.
