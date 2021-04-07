@@ -218,4 +218,8 @@ Might also be less confused with the former Coq wiki.
 
 A faux-French spelling of "chocolat", meaning "chocolate" in English. It's got an embedded "Coq", honoring its heritage, and who doesn't like chocolate?
 
+### Coq-a-doodle-do
+
+If kids can sing it (and Old MacDonald), you can say it!
+
 <!-- EOF -->
