@@ -121,6 +121,10 @@ Sounds like "goal", keeps French connotation?
 
 Disadvantage: "Gaule" can be definitely used to mean "erection" in French.
 
+### Galliq
+
+(Tadeusz) Proposed on the mailing list by Paolo Torrini for the Gallina-Coq combo. I have to say that of all Gallina-based name variants, I find this one most attractive. OTOH, it does rhyme with “phallic” and “Galliq (Formerly Known as Coq)” sounds unconvincing. 
+
 ### UP for "Universal Prover"
 
 Something entirely different - more looking into the future than the past.
