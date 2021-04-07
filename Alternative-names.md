@@ -229,4 +229,8 @@ A faux-French spelling of "chocolat", meaning "chocolate" in English. It's got a
 
 If kids can sing it (and Old MacDonald), you can say it!
 
+###C2
+
+Using ACL2 convention, the name "C2" or "CC" can be considered as abbreviation of "Calculus of Constructions", the logic behind Coq. 
+
 <!-- EOF -->
