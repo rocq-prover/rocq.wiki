@@ -198,6 +198,8 @@ Sounds like a baby chick's cry.
 
 Cuy is the the name for Guinea pigs in parts of Latin America, keeping up with naming things after animals.  
 
+Offensive in French.
+
 ### CHICKEN
 
 Calculus Handling Inductives Completely Kernel Errors Notwithstanding
