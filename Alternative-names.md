@@ -206,6 +206,8 @@ Which highlights the French etymology, has the double meaning of a cook and a ro
 
 A portmanteau of "Proof" and "Roost", and also an homage to the great French writer Marcel Proust.  Also, Proust's famous "madeleine" cookie has the shape of a shell (or "coquille").
 
+( n.b. possible unnecessary confusion with a Scala library also called Proust for software transactional memory - https://github.com/ScalaProust/ScalaProust/ / )
+
 ### COCORICO 
        
 Calculus
