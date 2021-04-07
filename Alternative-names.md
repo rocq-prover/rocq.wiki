@@ -91,6 +91,8 @@ Something entirely different - more looking into the future than the past.
 
 It's both a name and a word, and it's the same word in both English and French. It means dead certain, a certainty. It has positive (Positivist?) connotations. It communicates the essential purpose of the proof languages and system. Its use is established, as in "CompCert." It's not taken as the name of a language, AFAICT. It sounds good.
 
+Worth considering the French spelling "Certes"? (the anglophone reading may be a little confused, but even with a pronounced "s" it's quite charming)
+
 ### Chapon
 
 To keep a French name. A less offensive chicken. 
