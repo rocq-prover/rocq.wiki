@@ -194,6 +194,10 @@ The fruit of the native palm tree of Chile. Sounds cute in English. French could
 
 Yannick Forster: Coquito is also the name of a [Puerto Rican eggnog](https://en.wikipedia.org/wiki/Coquito). And apparently in Colombia, Puero Rico, and Venzuela colloquial for "blow to the head with bare knuckles" (if I understand the seventh meaning here correctly: https://es.wiktionary.org/wiki/coquito).
 
+Félix Fischer: Yannick, you're right. Although it is not exactly a blow to the head as in say, boxing.
+(CW: violence)
+It is a _coscorrón_, which is more like... a soft (though still painful) knuckle-hit or knuckle-rubbing at the top or sides of the head. It's part of what's hopefully a dying tradition of mothers (though sometimes other elder relatives) using physical pain to teach stuff to their children. The intent is usually of love, but **definitely** misguided. (Look up "don ramón coscorrón" in YT and you'll see an example of one. It might be slightly exaggerated, so take it with a grain of salt)
+
 ### CUI
 
 Calcul Universel Inductif (Universal Inductive Calculus)
