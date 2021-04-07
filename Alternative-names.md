@@ -250,7 +250,7 @@ Disadvantage: The name "Coq au vim" has already been coined, for a `vim` extensi
 
 Which highlights the French etymology, has the double meaning of a cook and a rooster (in addition of the scientific origin: CoC and Coquand). Liable to please also the amateurs of Estonian beer. Possible variants: LeCoq or Lecoq.
 
-(Tadeusz): I feel that this simple proposal, which quite a few people (including myself) find appealing, should be much higher on this list. The “LeCoq” variant seems preferred. 
+(Tadeusz): I feel that this simple proposal, which quite a few people (including myself) find appealing, should be much higher on this list. The “LeCoq” variant seems preferred. Also, as pointed out by Paolo Torrini: “LeCoq (especially if pronounced 'lecoke') could actually even sound like a nice, if belated, acknowledgment of an early connection with the LEGO system”
 
 ### Proust
 
