@@ -40,6 +40,16 @@ If that is not considered enough by Anglophones, you can use the full French ver
 
 Advantages: no name change, honors the French heritage and promotes more diversity.
 
+### Le Coq Formel
+
+Follow-up of the proposal above, but without an explicit English translation so English people also say it the same way
+I guess it works for "Le coq sportif", and the word "formel" is very similar in many (at least European) languages. 
+
+We can also benefit from the logo change and a careful choice of the font for the name to give Coq a fresh look
+without changing the original spirit of the name.
+
+Advantages: no change for the command names, honors the French heritage and promotes more diversity.
+
 
 ## Alternative naming strategies
 
