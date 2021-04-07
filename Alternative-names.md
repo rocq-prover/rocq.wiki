@@ -133,6 +133,8 @@ small shift, still a joke.
 
 the Calculus Of Inductive Qonstructions
 
+(Théo Zimmermann) If we adopt this one, we should make sure people pronounce it \kwa.k\
+
 ### cloq
 
 Natural English pronunciation like "clock". 
