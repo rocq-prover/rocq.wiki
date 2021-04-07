@@ -109,6 +109,8 @@ Gallus is also a Scottish adjective meaning bold, cheeky, or flashy.
 
 (Tadeusz Litak): Just as above. “Gallus (Formerly Known as Coq)” hardly sounds like a PR triumph.
 
+(Rémi Nollet) “Gaul” is not Gallus but Gallia. *That* is the pun. Something else: Gallium is also the former name of the Inria team developing OCaml, which is also a nice link.
+
 ### UP for "Universal Prover"
 
 Something entirely different - more looking into the future than the past.
