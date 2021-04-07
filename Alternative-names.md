@@ -163,6 +163,8 @@ JH.  It is also a "typo", with a specific story of the letter q disappearing. We
 
 The fruit of the native palm tree of Chile. Sounds cute in English. French could still be Coq, no need to rename packages. Could probably also backfit with features: "u" for universes, "i" for induction, what else?
 
+Yannick Forster: Coquito is also the name of a [Puerto Rican eggnog](https://en.wikipedia.org/wiki/Coquito). And apparently in Colombia, Puero Rico, and Venzuela colloquial for "blow to the head with bare knuckles" (if I understand the seventh meaning here correctly: https://es.wiktionary.org/wiki/coquito).
+
 ### CUI
 
 Calcul Universel Inductif (Universal Inductive Calculus)
