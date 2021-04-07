@@ -68,6 +68,10 @@ Coq would be viewed as an abbreviation. An advantage would be that it would avoi
 
 ### co-Qed
 
+Maybe this could also be written CoQed? Anyway, it could be understood as Co=constructively Qed=proved, a nice in-joke. 
+
+The 'coked' pronunciation is a minor variation on the 'coke' theme already used by someone. The alternative 'co-q-e-d' one seems also nice. There's hardly any drug reference (someone who's on cocaine is 'coked up', not just 'coked'). In fact, 'coked' coal is an important ingredient in steel production.
+
 ### Rooster
 
 A translation of the French word.  Watch out: "rooster" is also slang for "penis", e.g. https://www.urbandictionary.com/define.php?term=rooster
@@ -107,6 +111,9 @@ This is probably the most honest new name since a Chapon used to be a Coq, and w
 I think this chicken is less offensive because it's missing something. (T. Bourke)
 
 (Jasper Hugunin) Not a French speaker, don't know how common the knowledge of what makes a Chapon is, but as an English speaker Chapon sounds like a nice name.
+
+This actually involves reference to something that, in someone's book, might count as cruelty to animals (capons are castrated to get them
+forcibly fat).
 
 ### coqi (i for induction)
 
