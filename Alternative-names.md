@@ -228,6 +228,8 @@ Disadvantage: The name "Coq au vim" has already been coined, for a `vim` extensi
 
 Which highlights the French etymology, has the double meaning of a cook and a rooster (in addition of the scientific origin: CoC and Coquand). Liable to please also the amateurs of Estonian beer. Possible variants: LeCoq or Lecoq.
 
+(Tadeusz Litak): I feel that this simple proposal, which quite a few people (including myself) find appealing, should be much higher on this list.
+
 ### Proust
 
 A portmanteau of "Proof" and "Roost", and also an homage to the great French writer Marcel Proust.  Also, Proust's famous "madeleine" cookie has the shape of a shell (or "coquille").
