@@ -166,7 +166,6 @@ And it has "coq" as a prefix.  This one might be pretty good.  (Benjamin Pierce)
 
 This is not a great name for a Russian speaker: it sounds like "коки" which has a slang meaning "testicles". (Anton Trunov)
 
-Some people may pronounce it as “cookie”, others as “cocky”. And again, what is so nice about “Coqi (Formerly Known As Coq)”? (Tadeusz)
 
 ### couq (u for universes)
 
