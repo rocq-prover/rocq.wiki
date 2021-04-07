@@ -242,4 +242,12 @@ If kids can sing it (and Old MacDonald), you can say it!
 
 Using ACL2 convention, the name "C2" or "CC" can be considered as abbreviation of "Calculus of Constructions", the logic behind Coq. 
 
+### Copa
+
+Acronym for "Coq Proof Assistant."
+
+Advantages: retains the original name (which may be important for the French research community), but the spelling and English pronunciation are further removed from the current name than "see oh cue" or "coke."
+
+Disadvantage: unfortunate associations with Barry Manilow.
+
 <!-- EOF -->
