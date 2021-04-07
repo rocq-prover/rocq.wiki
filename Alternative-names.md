@@ -53,6 +53,8 @@ The package and command-line tools wouldn't change name.
 
 The package and command-line tools would change name (`gallinac`, `gallinatop`, etc.).
 
+(Arthur Azevedo de Amorim) The Portuguese cognate "galinha" can be offensive.
+
 ### Switching to Gallo?
 
 I'm (Matthieu Sozeau) not sure it is a good idea to confuse the Coq assistant with the existing Gallina language. How about we use Gallo for the assistant instead? There is an obvious confusion with the (somewhat declining eastearn britanny language)
