@@ -189,6 +189,6 @@ So equivalent to Cock-a-doodle-do in English or Kikeriki in German.
 
 ### Choqolat
 
-A faux-French spelling of "chocolat", meaning "chocolate" in English. It's got an embedded "Coq", and who doesn't like chocolate?
+A faux-French spelling of "chocolat", meaning "chocolate" in English. It's got an embedded "Coq", honoring its heritage, and who doesn't like chocolate?
 
 <!-- EOF -->
