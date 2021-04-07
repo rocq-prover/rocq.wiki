@@ -248,6 +248,5 @@ Acronym for "Coq Proof Assistant."
 
 Advantages: retains the original name (which may be important for the French research community), but the spelling and English pronunciation are further removed from the current name than "see oh cue" or "coke."
 
-Disadvantage: unfortunate associations with Barry Manilow.
-
+Disadvantage: unfortunate associations with Barry Manilow and https://en.wikipedia.org/wiki/Raymond_Kopa
 <!-- EOF -->
