@@ -184,6 +184,8 @@ Because Côq is an extremely addictive tool. In French, it would be pronounced w
 
 "Coq au vin" is already a phrase using the French word "coq" that many Anglophones use and will highlight that it is not the English word "cock." I don't know if there are any opportunities for culinary references involving Coq, but using other French words in the phrase will highlight (in English conversation) that it is a French word.
 
+Disadvantage: The name "Coq au vim" has already been coined, for a `vim` extension.
+
 ### Le Coq
 
 Which highlights the French etymology, has the double meaning of a cook and a rooster (in addition of the scientific origin: CoC and Coquand). Liable to please also the amateurs of Estonian beer. Possible variants: LeCoq or Lecoq.
