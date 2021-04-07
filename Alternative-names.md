@@ -115,6 +115,8 @@ Talia: My advisor (Dan Grossman) notes this can be pronounced "cookie" in Englis
 
 And it has "coq" as a prefix.  This one might be pretty good.  (Benjamin Pierce)
 
+This is not a great name for a Russian speaker: it sounds like "коки" which has a slang meaning "testicles". (Anton Trunov)
+
 ### couq (u for universes)
 
 small shift, still a joke.
