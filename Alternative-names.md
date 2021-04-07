@@ -335,6 +335,6 @@ Apparently they can survive nuclear explosions.
 
 ### Cobra
 
-An animal I like, tho it is not super-french, but seems nice for a Coq++ and sounds pretty cool.
+An animal I like, tho it is not super-french, but seems nice for a Coq++ and sounds pretty cool. "The Cobra proof assistant"
 
 <!-- EOF -->
