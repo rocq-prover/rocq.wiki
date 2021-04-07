@@ -325,6 +325,8 @@ Coque and coq have the same pronunciation in French, the only difference is the 
 
 Cocon is the French word for Cocoon. This keeps both the animal theme and the CoC joke. Could be rewritten and stylized as CoQon if we want a hybrid animal theme, and keep the rooster legacy.
 
+Con is French slang for vulva. This will inevitably lead to categorical jokes about co-con aka... the problem we started with.
+
 ### Coqroach
 
 Apparently they can survive nuclear explosions.
