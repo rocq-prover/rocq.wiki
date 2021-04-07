@@ -291,4 +291,8 @@ Some names that were discussed for such a document format a couple years ago wer
 
 But IMHO there are not really suitable.
 
+### Coque
+
+In English, toque rhymes with "coke".  On the other hand "toque" is not a widely used word, at least in North America, as far as I know.  I believe the Canadian "tuque" originates from that, but it might be obscure enough that we would still have to tell people that it is pronounced "coke" in English.  Also, I don't know if there are any negative connotations in French.
+
 <!-- EOF -->
