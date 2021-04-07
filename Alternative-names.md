@@ -321,4 +321,8 @@ In English, toque rhymes with "coke".  On the other hand "toque" is not a widely
 
 Coque and coq have the same pronunciation in French, the only difference is the gender of the noun. Also consider the standard clam (coque) metaphor for female genitalia.
 
+### CoCon
+
+Cocon is the French word for Cocoon. This keeps both the animal theme and the CoC joke. Could be rewritten and stylized as CoQon if we want a hybrid animal theme, and keep the rooster legacy.
+
 <!-- EOF -->
