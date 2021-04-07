@@ -14,8 +14,11 @@ Advantages: Simple, not everyone has to do it.  Disadvantage: Not everyone will 
 
 ### Using the "coke" pronunciation
 
-Advantages: (I [Benjamin Pierce] don't actually see any, beyond simplicity but perhaps someone else?) From one anglophonic perspective, it's reasonably natural, close-ish to the original, and non-offensive (of course, I [Joshua Grosso] assume there would be significant detriments for e.g. francophones, so please take these with a grain of salt). At least one anglophone I [Joshua Grosso] know uses this pronunciation already to avoid offensiveness.
-Disadvantage: Some anglophones also speak French; this suggestion may feel quite awkward to them (it does to me [BCP]).  
+Advantages: 
+  - From one anglophonic perspective, it's reasonably natural, close-ish to the original, and non-offensive (of course, I [Joshua Grosso] assume there would be significant detriments for e.g. francophones, so please take these with a grain of salt). At least one anglophone I [Joshua Grosso] know uses this pronunciation already to avoid offensiveness.
+
+Disadvantages: 
+  - Some anglophones also speak French; this suggestion may feel quite awkward to them (it does to me [Benjamin Pierce]). IMO this is strictly dominated by the see-oh-queue suggestion. 
 
 ### co-Q
 
@@ -24,6 +27,17 @@ Probably cute in English but in French, it sounds close to "cocu" which is a dec
 ### Use the French pronunciation "gok"
 
 Note: the French pronunciation has no "G" sound.  But if it works for native English speakers, fine.
+
+Disadvantages:
+  - Seems awkward in both French and English (Benjamin Pierce).
+
+### Coq Theorem Prover or Le Proveur Coq 
+
+Given that the misunderstanding often relates with the lack of context, maybe adding the context in "Coq theorem prover" will make sure the listener has the right context (even if they have no idea of what a theorem is, they understand is some complex math concept). This has the advantage of not requiring any change, just some awareness of the speaker.
+
+If that is not considered enough by Anglophones, you can use the full French version (Le Proveur Coq or le prouveur de théorèmes Coq or [L'Assistant de Preuve Coq](https://hal.inria.fr/hal-01645486)) making it sure that you are using words from another language. (Francophones, please change this proposal so it matches the most common name in French). This works the same way as the brand le coq sportif.
+
+Advantages: no name change, honors the French heritage and promotes more diversity.
 
 ## Alternative naming strategies
 
@@ -69,22 +83,25 @@ Gallus is also a Scottish adjective meaning bold, cheeky, or flashy.
 
 Something entirely different - more looking into the future than the past.
 
-### Cert
-
-It's a name and a word, and the same word in English and French. It means dead certain, a certainty. It has positive (Positivist?) connotations. It communicates essential purpose: nearly a manifesto. Its use and intuitive semantics are established as in CompCert. It's not taken as the name of a language, AFAICT. It sounds good.
-
-
 ### Chapon
 
 To keep a French name. A less offensive chicken. 
 
 https://en.wikipedia.org/wiki/Capon
 
+Keeping both a French name and some reference to chickens seems attractive from both historical and political points of view. (Benjamin P.)
+
+This is probably the most honest new name since a Chapon used to be a Coq, and we might consider the avoidance of the sex joke as akin to an emasculation, so it both fixes the problem and stands witness to what happened.
+
+I think this chicken is less offensive because it's missing something. (T. Bourke)
+
 ### coqi (i for induction)
 
 small shift, still a joke.
 
 Talia: My advisor (Dan Grossman) notes this can be pronounced "cookie" in English which is really cute.
+
+And it has "coq" as a prefix.  This one might be pretty good.  (Benjamin Pierce)
 
 ### couq (u for universes)
 
@@ -98,9 +115,19 @@ the Calculus Of Inductive Qonstructions
 
 A clam, so the English could just be a different animal. French could still be Coq, no need to rename packages. Kind of sounds like "Coq" blended with "Gallina." Could probably also backfit with features: "u" for universes, "i" for induction, anything else new since Coq was mostly just CoC? 
 
+Derek notes, from Wikipedia: "Coquina (/koʊˈkiːnə/) is a sedimentary rock that is composed either wholly or almost entirely of the transported, abraded, and mechanically sorted fragments of the shells of mollusks, trilobites, brachiopods, or other invertebrates." Which has lots of type theory joke potential.
+
+Hugo: In French, Coquina is liable to be perceived as a cognate of [coquine](https://en.wiktionary.org/wiki/coquine) which can be used affectionately but not always. (Guillaume: I have not though about this link)
+
+Derek: Given the apparent sexual connotation of "coquine", it would be best to avoid Coquina (sadly).
+
 ### Coquille
 
 A scallop-based dish in English; scallop in French. In English people pronounce the "l." Also probably possible to stuff into an acronym, and same upsides as Coquina. If the French don't really enjoy being represented by a scallop, still possible to call it Coq in French.
+
+Hugo: In French, coquille is more generally shell (of egg, snail, seashell, ...), not only scallop kept with its shell.
+
+JH.  It is also a "typo", with a specific story of the letter q disappearing. We could probably avoid this one ...
 
 ### Coquito
 
@@ -110,7 +137,9 @@ The fruit of the native palm tree of Chile. Sounds cute in English. French could
 
 Calcul Universel Inductif (Universal Inductive Calculus)
 
-Sounds like a baby chick's cry.
+Sounds like a baby chick's cry. 
+
+Cuy is the the name for Guinea pigs in parts of Latin America, keeping up with naming things after animals.  
 
 ### CHICKEN
 
@@ -120,5 +149,38 @@ Calculus Handling Inductives Completely Kernel Errors Notwithstanding
 ### pCoq
 
 A pretty bird that never upset anyone. And "p" for proof.
+
+
+### Cockpit
+
+A fitting name for a tool used to assist theorem proving. Preserves a joke for people that really want to make one. Acknowledges that at some point the name was close in pronounciation, whereas the second one is close in writing. Also is a reference to cockfights, even if it is an unethical practise.
+
+### Côq
+
+Because Côq is an extremely addictive tool. In French, it would be pronounced with a closed "o" reminiscent of the "o" of "coke" in English. Good for those fond of playing with words, oh geez, these lines of high quality Côq made me so happy.
+
+### Coq au vin (or coq au `x`)
+
+"Coq au vin" is already a phrase using the French word "coq" that many Anglophones use and will highlight that it is not the English word "cock." I don't know if there are any opportunities for culinary references involving Coq, but using other French words in the phrase will highlight (in English conversation) that it is a French word.
+
+### Le Coq
+
+Which highlights the French etymology, has the double meaning of a cook and a rooster (in addition of the scientific origin: CoC and Coquand). Liable to please also the amateurs of Estonian beer. Possible variants: LeCoq or Lecoq.
+
+### Proust
+
+A portmanteau of "Proof" and "Roost", and also an homage to the great French writer Marcel Proust.  Also, Proust's famous "madeleine" cookie has the shape of a shell (or "coquille").
+
+### COCORICO 
+       
+Calculus
+Of
+CORrect
+Inductive
+COnstructions
+
+I should clarify for non-native French speakers that this
+is the onomatopoeia corresponding to the rooster's crow in French.
+So equivalent to Cock-a-doodle-do in English or Kikeriki in German.
 
 <!-- EOF -->
