@@ -427,4 +427,12 @@ As the word "grok" might have already be in use (and might be difficult to trade
 
 Proof Assistant Formerly Known As "Coq"
 
+
+### Peep
+- The sound a baby chicken makes (maintains Coq:Rooster reference)
+- To take a look at something, either playfully or through a small window (the lens of proofs).
+- Short for "people", in a very friendly way (e.g., hanging out with my peeps)
+- Can backronym to "Proof Engineering and Extraction Program"
+- tasty marshmallows everyone loves, multicultural (Easter candy made by a Jewish confectionary)
+
 <!-- EOF -->
