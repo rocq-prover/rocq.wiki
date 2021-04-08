@@ -31,6 +31,8 @@ And the fact that this pronunciation has already been adopted and even promoted 
 
 Probably cute in English but in French, it sounds close to "cocu" which is a deceived husband.
 
+Himada4: Little fun fact: "Kokyu" in japanese means to breathe
+
 ### Use the French pronunciation "gok"
 
 Note: the French pronunciation has no "G" sound.  But if it works for native English speakers, fine.
