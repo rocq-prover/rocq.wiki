@@ -80,9 +80,11 @@ https://en.wikipedia.org/wiki/Gallo_language
 
 (Matthieu Sozeau) Agreed, not such a good idea.
 
-### Using the creator name's Coquand as Coq full name
+### Using the creator name's Coquand as Coq's full name
 
-Coq would be viewed as an abbreviation. An advantage would be that it would avoid renaming related projects and command-line tools. Packages should probably be renamed though.
+Coq would be viewed as an abbreviation. This has precedent, for example in programming languages that are named after persons, such as Haskell, Pascal, Ada, etc.
+
+An advantage would be that it would avoid renaming related projects and command-line tools. Packages should probably be renamed though.
 
 ### co-Qed
 
