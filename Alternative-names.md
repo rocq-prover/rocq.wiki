@@ -94,6 +94,12 @@ Coq would be viewed as an abbreviation. This has precedent, for example in progr
 
 An advantage would be that it would avoid renaming related projects and command-line tools. Packages should probably be renamed though.
 
+### Thierry
+
+The creator's first name which, in English, can be pronounced as the word "theory" which would feel appropriate. First names have been used by other programming languages, such as "Haskell."
+
+If we really wanted we could try to make it an acronym (backronym). Open to suggestions there. 
+
 ### co-Qed
 
 Maybe this could also be written CoQed? Anyway, it could be understood as Co=constructively Qed=proved, a nice in-joke. 
