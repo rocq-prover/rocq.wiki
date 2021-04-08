@@ -417,4 +417,8 @@ It's a nice name, but already used: http://coquelicot.saclay.inria.fr.
 I quite like the [invented](https://en.wikipedia.org/wiki/Grok) word "grok" whose meaning is related to Coq.
 As the word "grok" might have already be in use (and might be difficult to trademark), we might consider to use the word "Groq".
 
+### PAFKAC
+
+Proof Assistant Formerly Known As "Coq"
+
 <!-- EOF -->
