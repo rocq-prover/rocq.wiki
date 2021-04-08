@@ -123,7 +123,7 @@ But Paolo Torrini’s suggestion to use “Roost” sounds better.
 
 (Arthur AA) I don't get this point. "X (Formerly Known as Coq)" sounds bad for any value of X.
 
-(Tadeusz) Exactly. That is the point. Everybody arguing for a departure from Coq’s present name should keep it in mind.
+(Tadeusz) Exactly. That is the point. Everybody arguing for a departure from Coq’s present name should keep it in mind. Still, for some values of X it’s worse than for others.
 
 ### Gallus
 
