@@ -123,6 +123,8 @@ But Paolo Torrini’s suggestion to use “Roost” sounds better.
 
 (Arthur AA) I don't get this point. "X (Formerly Known as Coq)" sounds bad for any value of X.
 
+(Tadeusz) Exactly. That is the point. Everybody arguing for a departure from Coq’s present name should keep it in mind.
+
 ### Gallus
 
 This is the latin word for "rooster" and the genus for assorted fowls including _gallus gallus domesticus_, the familiar chicken/hen/rooster. It also means "Gaul", as in _nos ancêtres les Gaulois_, making a connection with France.  There's also [a connection with gallium](https://en.wikipedia.org/wiki/Gallium#History), the chemical element number 31, and its discoverer, Mr. **Lecoq** de Boisbaudran, but it is far fetched.
