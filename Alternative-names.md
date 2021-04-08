@@ -408,6 +408,8 @@ Keep the command line tools the same, keeps the french heritage, is tangenticall
 
 Other languages can abbreviate it to `coq` in french or `こうく｀in japanese
 
+It's a nice name, but already used: http://coquelicot.saclay.inria.fr.
+
 ### Groq
 
 I quite like the [invented](https://en.wikipedia.org/wiki/Grok) word "grok" whose meaning is related to Coq.
