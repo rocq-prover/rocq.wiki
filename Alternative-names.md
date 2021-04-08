@@ -90,6 +90,10 @@ https://en.wikipedia.org/wiki/Gallo_language
 
 (Matthieu Sozeau) Agreed, not such a good idea.
 
+(Alberto Fiori) Gallo is also the italian word for rooster, it would be a nice dual Gallina (the italian word for chicken)
+
+
+
 ### Using the creator name's Coquand as Coq's full name
 
 Coq would be viewed as an abbreviation. This has precedent, for example in programming languages that are named after persons, such as Haskell, Pascal, Ada, etc.
@@ -118,8 +122,6 @@ A translation of the French word.  Watch out: "rooster" is also slang for "penis
 But Paolo Torrini’s suggestion to use “Roost” sounds better.
 
 (Arthur AA) I don't get this point. "X (Formerly Known as Coq)" sounds bad for any value of X.
-
-(Rebane) I'm not a native English speaker, but to me “Roost” sounds too close to the Rust programming language to cause occasional mix-ups.
 
 ### Gallus
 
