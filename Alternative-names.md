@@ -143,6 +143,8 @@ Disadvantage: "Gaule" can be definitely used to mean "erection" in French.
 
 Something entirely different - more looking into the future than the past.
 
+Not so good when combined with Coq!
+
 ### Cert
 
 It's both a name and a word, and it's the same word in both English and French. It means dead certain, a certainty. It has positive (Positivist?) connotations. It communicates the essential purpose of the proof languages and system. Its use is established, as in "CompCert." It's not taken as the name of a language, AFAICT. It sounds good.
