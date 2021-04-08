@@ -378,12 +378,12 @@ This is "coq" in Esperanto. It is onomatopeic for the sound of the chicken and h
 
 Sounds like bawk (what anglophone chickens say).
 
-### Roq / Roc
-
-The Roc is a giant bird from mythology.
-
 ### Lockhart
 
 After Paul Lockhart
+
+### Roq / Roc
+
+The Roc is a giant bird from mythology.
 
 <!-- EOF -->
