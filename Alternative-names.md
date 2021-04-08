@@ -366,6 +366,6 @@ This is Coq's twitter handle, and actually could be a good short-term replacemen
 
 ### Koko
 
-This is "coq" in Esperanto. It is onomatopeic for the sound of the chicken and happens to be the name of the Gorilla that could speak the language of signs.
+This is "coq" in Esperanto. It is onomatopeic for the sound of the chicken and happens to be the name of the Gorilla that could speak the language of signs. In some sense this proposal is keeping the same name, but writes it and pronounces it in a hopefully language neutral form. It is not too far from the original, still short, and easy to explain.
 
 <!-- EOF -->
