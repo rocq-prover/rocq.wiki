@@ -64,6 +64,8 @@ Advantages: no change for the command names, honors the French heritage and prom
 
 Solves the issue, and underlines the French origin of the software. Plus, reminds of Le Lisp, a former French Lisp implementation from INRIA, too.
 
+(Tadeusz): The exact same proposal, with an extended discussion, appears further down on this list. Some cleanup & merge might be helpful.
+
 ## Alternative naming strategies
 
 ### Systematically using the dual Gallina / Coq
