@@ -382,7 +382,7 @@ Sounds like bawk (what anglophone chickens say).
 
 ### Lockhart
 
-After Paul Lockhart
+After Paul Lockhart (the mathematician)
 
 ### Roq / Roc
 
