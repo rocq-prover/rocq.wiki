@@ -433,6 +433,8 @@ As the word "grok" might have already be in use (and might be difficult to trade
 
 Proof Assistant Formerly Known As "Coq"
 
+That would work well in presentations: it amounts to a name rather than some such phrase as 'The proof assistant'.
+
 
 ### Peep
 - The sound a baby chicken makes (maintains Coq:Rooster reference)
