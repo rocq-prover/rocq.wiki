@@ -68,7 +68,7 @@ The package and command-line tools wouldn't change name.
 
 The package and command-line tools would change name (`gallinac`, `gallinatop`, etc.).
 
-(Arthur Azevedo de Amorim) The Portuguese cognate "galinha" can be offensive. (Rémi Nollet) For those who do not speak Portuguese: what would it mean?
+(Arthur Azevedo de Amorim) The Portuguese cognate "galinha" can be offensive. (Rémi Nollet) For those who do not speak Portuguese: what would it mean? (Arthur) It means "promiscuous person", usually a woman. 
 
 ### Switching to Gallo?
 
