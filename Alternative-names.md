@@ -457,4 +457,11 @@ Drawback: peeping tom means voyeur. I hope no coq user is called tom / thomas.
 
 Drawback: Too jokey.
 
+### Époque
+
+- The sound reminds that of Coq
+- It's still French but easily understandable and pronounceable by non-French speakers
+- I don't see opportunities for lame jokes
+- It does not have an obvious meaning 
+
 <!-- EOF -->
