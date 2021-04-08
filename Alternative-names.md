@@ -372,4 +372,12 @@ This is Coq's twitter handle, and actually could be a good short-term replacemen
 
 This is "coq" in Esperanto. It is onomatopeic for the sound of the chicken and happens to be the name of the Gorilla that could speak the language of signs. This proposal is keeping the same name, but writes it and pronounces it in a hopefully language neutral form. It is not too far from the original, still short, and easy to explain. Apparently `.k` is not taken (good bye Verilog).
 
+### Boq
+
+Sounds like bawk (what anglophone chickens say).
+
+### Roq / Roc
+
+The Roc is a giant bird from mythology.
+
 <!-- EOF -->
