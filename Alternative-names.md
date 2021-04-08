@@ -466,4 +466,12 @@ Drawback: Too jokey.
 - I don't see opportunities for lame jokes
 - It does not have an obvious meaning 
 
+### Pyroraptor
+
+Dinosaur discovered in France https://en.wikipedia.org/wiki/Pyroraptor
+
+Dinosaurs are similar to chicken.
+
+It sounds cool.
+
 <!-- EOF -->
