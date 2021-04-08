@@ -311,6 +311,8 @@ If kids can sing it (and Old MacDonald), you can say it!
 
 Using ACL2 convention, the name "C2" or "CC" can be considered as abbreviation of "Calculus of Constructions", the logic behind Coq. 
 
+(kf) There's a programming language with that name.
+
 ### Copa
 
 Acronym for "Coq Proof Assistant."
