@@ -321,7 +321,7 @@ No acronym, just a reference to the rooster's crow in French as COCORICO above.
 Might not need renaming of the tools, because the toolname `coq` can still be short for `Coqorico`.
 Might also be less confused with the former Coq wiki.
 
-### Choqolat (or Choqo, for short)
+### Choqolat (or Choqo)
 
 A faux-French spelling of "chocolat", or the colloquial "choco", meaning "chocolate" in English. It's got an embedded "Coq", honoring its heritage, and who doesn't like chocolate?
 
