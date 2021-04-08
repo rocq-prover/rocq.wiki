@@ -237,6 +237,10 @@ A pretty bird that never upset anyone. And "p" for proof.
 Logo could be reused / adapted as it stays in the "Gallinaformes" area according to wikipedia.
 Sound is still close to the original one which would help transitioning.
 
+Pcoq is already the name of a graphical interface to Coq, developped by the Lemme team at Inria Sophia (but no more maintained)
+https://www-sop.inria.fr/lemme/pcoq/
+
+
 ### Cockpit / Coqpit
 
 A fitting name for a tool used to assist theorem proving. Preserves a joke for people that really want to make one. Acknowledges that at some point the name was close in pronounciation, whereas the second one is close in writing. Also is a reference to cockfights, even if it is an unethical practise.
@@ -260,6 +264,8 @@ Which highlights the French etymology, has the double meaning of a cook and a ro
 (Tadeusz): I feel that this simple proposal, which quite a few people (including myself) find appealing, should be much higher on this list. The “LeCoq” variant seems preferred. Also, as pointed out by Paolo Torrini: “LeCoq (especially if pronounced 'lecoke') could actually even sound like a nice, if belated, acknowledgment of an early connection with the LEGO system”
 
 (Grosso): It feels a bit weird to me as an anglophone to have "The" be part of the name proper (the first thing that comes to mind is "The Batman"). But not the end of the world either way, especially given that English is not the only audience here :-)
+
+In the same vein as "Le Lisp" https://en.wikipedia.org/wiki/Le_Lisp  
 
 ### Proust
 
