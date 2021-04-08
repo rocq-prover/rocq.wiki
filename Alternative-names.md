@@ -58,7 +58,7 @@ Advantages: no change for the command names, honors the French heritage and prom
 
 (Luc Pellissier) It would have LCF as an acronym, which might be a clever pun, but also a bit confusing.
 
-## Le CoQ
+### Le CoQ
 
 Solves the issue, and underlines the French origin of the software. Plus, reminds of Le Lisp, a former French Lisp implementation from INRIA, too.
 
