@@ -347,7 +347,7 @@ Advantages: retains the original name (which may be important for the French res
 
 Disadvantage: unfortunate associations with Barry Manilow and https://en.wikipedia.org/wiki/Raymond_Kopa
 
-(Tadeusz) Don’t know if there is something problematic about Barry Manilow, but who has issues with Raymond Kopa?
+(Tadeusz) Don’t know if there is something problematic about Barry Manilow, but who has issues with Raymond Kopa? Coq can even officially adopt “Kopaszewski” as its full name.
 
 ### Coqueluche
 
