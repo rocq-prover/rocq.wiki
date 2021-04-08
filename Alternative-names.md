@@ -1,6 +1,6 @@
 The name Coq comes from the French name for rooster, CoC (the Calculus of Constructions) and Coquand one of the initial authors of Coq. But it is also close to the word "cock" which has a slang meaning that some English speakers consider offensive (it also means a male bird or the firing lever in a gun). This similarity has already led to some women turning away from Coq and others getting harassed when they said they were working on Coq. It also makes some English conversations about Coq with lay persons simply more difficult.
 
-This page is about collecting ideas for alternative names or alternative pronunciation strategies. When new ideas stop being proposed, we can start a survey of the Coq community to see what its members would think of the proposed alternatives. The existence of this page is not a commitment (from anyone) toward a naming change.
+This page is about collecting ideas for alternative names or alternative pronunciation strategies. When new ideas stop being proposed, we can start a survey of the Coq community to see what its members would think of the proposed alternatives. The existence of this page is not yet a commitment toward a renaming. This will all depend on the community feedback (especially with the survey).
 
 Anyone is welcome to **add** to this page (new ideas, but also arguments in favor or against one idea in particular). Do not delete content added by others please.
 
