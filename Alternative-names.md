@@ -347,6 +347,8 @@ Advantages: retains the original name (which may be important for the French res
 
 Disadvantage: unfortunate associations with Barry Manilow and https://en.wikipedia.org/wiki/Raymond_Kopa
 
+(Tadeusz) Don’t know if there is something problematic about Barry Manilow, but who has issues with Raymond Kopa?
+
 ### Coqueluche
 
 French for "whooping cough", with a secondary meaning of a highly fashionable trend.
