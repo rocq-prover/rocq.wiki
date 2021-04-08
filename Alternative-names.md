@@ -443,4 +443,12 @@ Proof Assistant Formerly Known As "Coq"
 
 Drawback: peeping tom means voyeur. I hope no coq user is called tom / thomas.
 
+### De Rigueur
+- Sounds like "rigor".  You could drop the "De", my French isn't good enough to know if that makes any sense or not.
+- Suggests formalization should obviously be used.
+- Irritating to spell for Americans.
+- Definitely French.
+
+Drawback: Too jokey.
+
 <!-- EOF -->
