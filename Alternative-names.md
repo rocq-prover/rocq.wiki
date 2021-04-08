@@ -402,5 +402,10 @@ One thing I always like to play with is just adding a constant to the value of e
 
 For Coq this generates some fantastic other inappropriate ones (Frt would likely be pronounced “fart,” and Dpr “diaper”) but some OK ones like “Mya” and “Ugi” and some really amazing ones like “Seg” and “Amo.” The first one of these leads to delightful puns when things are “not Seg’s fault” and the second is, y’know, “We love Amo,” this Latin root connected to romance.
 
+### Coquelicot
+
+Keep the command line tools the same, keeps the french heritage, is tangentically related to its origin since it's from a very common flower in Europe. The logo becomes quite obvious too and it is a documented word in english too for a [shade of red](https://en.wikipedia.org/wiki/Coquelicot , the spelling might seem difficult but it's reasonably easy to pronounce in english as "caw cli cawt".
+
+Other languages can abbreviate it to `coq` in french or `こうく｀in japanese
 
 <!-- EOF -->
