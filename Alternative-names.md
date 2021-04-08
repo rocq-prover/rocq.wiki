@@ -388,4 +388,11 @@ After Paul Lockhart (the mathematician)
 
 The Roc is a giant bird from mythology.
 
+### Caesar-shift it
+
+One thing I always like to play with is just adding a constant to the value of each letter, base 26.
+
+For Coq this generates some fantastic other inappropriate ones (Frt would likely be pronounced “fart,” and Dpr “diaper”) but some OK ones like “Mya” and “Ugi” and some really amazing ones like “Seg” and “Amo.” The first one of these leads to delightful puns when things are “not Seg’s fault” and the second is, y’know, “We love Amo,” this Latin root connected to romance.
+
+
 <!-- EOF -->
