@@ -437,4 +437,6 @@ Proof Assistant Formerly Known As "Coq"
 - Can backronym to "Proof Engineering and Extraction Program"
 - tasty marshmallows everyone loves, multicultural (Easter candy made by a Jewish confectionary)
 
+Drawback: peeping tom means voyeur. I hope no coq user is called tom / thomas.
+
 <!-- EOF -->
