@@ -70,6 +70,8 @@ The package and command-line tools would change name (`gallinac`, `gallinatop`, 
 
 (Arthur Azevedo de Amorim) The Portuguese cognate "galinha" can be offensive. (Rémi Nollet) For those who do not speak Portuguese: what would it mean? (Arthur) It means "promiscuous person", usually a woman. 
 
+Note: `gallinac` is a cute pun in French ("Gallinacées" is a common name for the order of [Galliformes](https://en.wikipedia.org/wiki/Galliformes)); `gallinatop` also sounds rather nice.
+
 ### Switching to Gallo?
 
 I'm (Matthieu Sozeau) not sure it is a good idea to confuse the Coq assistant with the existing Gallina language. How about we use Gallo for the assistant instead? There is an obvious confusion with the (somewhat declining eastearn britanny language)
