@@ -441,6 +441,8 @@ Proof Assistant Formerly Known As "Coq"
 
 That would work well in presentations: it amounts to a name rather than some such phrase as 'The proof assistant'.
 
+Tadeusz: It is actually an interesting way to address the awkwardness of “... Formerly Known As Coq” head-on. The subtext of a crazy-yet-talented rock star is also rather entertaining. 
+
 
 ### Peep
 - The sound a baby chicken makes (maintains Coq:Rooster reference)
