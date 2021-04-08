@@ -232,6 +232,8 @@ Calculus Handling Inductives Completely Kernel Errors Notwithstanding
 
 (Tadeusz) The acronym is awesome. I would just replace the first word with “chicken”, making it a recursive one... or with “Coq”.
 
+(Arthur AA) There is already a Scheme compiler called Chicken (https://www.call-cc.org/).
+
 ### pCoq / PeaCoq
 
 A pretty bird that never upset anyone. And "p" for proof.
