@@ -259,7 +259,7 @@ Which highlights the French etymology, has the double meaning of a cook and a ro
 
 (Tadeusz): I feel that this simple proposal, which quite a few people (including myself) find appealing, should be much higher on this list. The “LeCoq” variant seems preferred. Also, as pointed out by Paolo Torrini: “LeCoq (especially if pronounced 'lecoke') could actually even sound like a nice, if belated, acknowledgment of an early connection with the LEGO system”
 
-(Grosso): It feels a bit weird to me as an anglophone to have "The" be part of the name proper (the first thing that comes to mind is "The Batman"). Not the end of the world either way, of course :-)
+(Grosso): It feels a bit weird to me as an anglophone to have "The" be part of the name proper (the first thing that comes to mind is "The Batman"). Not the end of the world either way, of course, given that English is not the only audience here :-)
 
 ### Proust
 
