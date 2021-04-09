@@ -569,4 +569,8 @@ A clever respelling of Korean "꼬끼오 *Kkokkio*", an onomatopoeia for cock-a-
 * Not only related to birds but also roosters.
 * At the time of writing, Google returns about 30 results, all seem harmless. Probably no cognates as well.
 
+### Freedom Prover
+
+https://en.wikipedia.org/wiki/Freedom_fries
+
 <!-- EOF -->
