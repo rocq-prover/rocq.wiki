@@ -27,6 +27,14 @@ Disadvantages:
   - (Tadeusz) further down on this list there is a proposal to add the circumflex to the French spelling, which would apparently help to match the pronunciation. In combination with adding the French definite article to the official name, it might be an interesting combo. “Le Côq (Formel)”: that doped theorem-proving rooster of ours. Or perhaps “LeCôq”, as spelling the name as a single word is apparently preferred by quite a few people.
 And the fact that this pronunciation has already been adopted and even promoted by some people should be also taken into account.
 
+### Using the "cook" pronunciation
+
+Advantages: 
+  - Mostly the same as coke, feels more natural to me (Robert Rand). 
+  - Doesn't sound like a drug or like it was sponsored by a soda company.
+  - Cook is a relatively common name; born by at least one famous computer scientist (of Cook-Levin theorem fame).
+
+
 ### co-Q
 
 Probably cute in English but in French, it sounds close to "cocu" which is a deceived husband.
@@ -95,6 +103,8 @@ https://en.wikipedia.org/wiki/Gallo_language
 (Matthieu Sozeau) Agreed, not such a good idea.
 
 (Alberto Fiori) Gallo is also the italian word for rooster, it would be a nice dual Gallina (the italian word for chicken)
+
+(Robert Rand) I don't think enough people are familiar with the Gallo language for this to be a concern.
 
 ### "Rocq" 
 
