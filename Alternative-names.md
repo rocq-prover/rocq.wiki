@@ -463,6 +463,14 @@ A strong monster from the nethack games.
 
 https://nethackwiki.com/wiki/Cockatrice
 
+### Coqatrice
+
++: Sounds pretty [powerful](https://www.thefreedictionary.com/Cocatrice).
++: Its relationship to Coq is nicely explained in the definition (above).
++: Also connotes an animal, like Coq, OCaml, etc.
+
+-: People may prefer to abbreviate it to Coq.
+
 ### Naming the Coq documents
 
 Another possibility is take advantage of a current hole in the system name scheme: the tool/project is named Coq, and the functional programming language is named Gallina, but we have no name for the Coq document format as such [which is extensible]. Thus, we could use a name "Whale" and people could say "I am writing Whale proofs".
