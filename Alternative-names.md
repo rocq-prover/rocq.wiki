@@ -129,6 +129,8 @@ Coq would be viewed as an abbreviation. This has precedent, for example in progr
 
 An advantage would be that it would avoid renaming related projects and command-line tools. Packages should probably be renamed though.
 
+Talia: I really like this. The only slightly weird thing about it is that he is alive, which makes it maybe a bit awkward. But maybe not; I think naming theorems and algorithms after people often happens while they are still alive.
+
 ### Thierry
 
 The creator's first name which, in English, can be pronounced as the word "theory" which would feel appropriate. First names have been used by other programming languages, such as "Haskell."
