@@ -105,6 +105,8 @@ Short for "Rocquencourt", the place Coq was started at (from the manual: "Coq is
 - Keeps the letters c, o, q
 - Closest English and French words are "rock" and "roc" (hard stones), with no bad connotations.
 
+(See below for note that Roc / Rok / Rokh is also [a mythical bird](https://en.wikipedia.org/wiki/Roc_(mythology)))
+
 ### Using the creator name's Coquand as Coq's full name
 
 Coq would be viewed as an abbreviation. This has precedent, for example in programming languages that are named after persons, such as Haskell, Pascal, Ada, etc.
