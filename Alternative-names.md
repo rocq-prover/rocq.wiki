@@ -123,6 +123,8 @@ Short for "Rocquencourt", the place Coq was started at (from the manual: "Coq is
 
 (See below for note that Roc / Rok / Rokh is also [a mythical bird](https://en.wikipedia.org/wiki/Roc_(mythology)))
 
+Talia: I like this too; it's meaningful and a really easy switch to make verbally. 
+
 ### Using the creator name's Coquand as Coq's full name
 
 Coq would be viewed as an abbreviation. This has precedent, for example in programming languages that are named after persons, such as Haskell, Pascal, Ada, etc.
