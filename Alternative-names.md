@@ -458,6 +458,8 @@ Sounds like bawk (what anglophone chickens say).
 
 After Paul Lockhart (the mathematician)
 
+(Andreas: In certain Asian pronounciation, "Rockhard", and we are back to the initial problem.)
+
 ### Roq / Roc
 
 The Roc is a giant bird from mythology.
