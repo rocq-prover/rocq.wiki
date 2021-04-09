@@ -520,4 +520,9 @@ It sounds cool.
 
 - Collection of roosters in portuguese.
 
+### CQ
+
+ - The letters used by amateur radio operators to indicate they want to talk with another operator. I suppose 
+   it came from "seek you". The English and French pronunciations would differ, there's the charm.
+
 <!-- EOF -->
