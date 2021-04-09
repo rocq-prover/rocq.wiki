@@ -65,7 +65,7 @@ Check that the coq-osx1 slave is running at https://ci.inria.fr/project/coq/slav
 - Copy the `.app` it contains to `~/coq/bin`. E.g., in a shell, you can run a command like:
 
   ```shell
-  cp -r /Volumes/coq-8.13.0-installer-macos/CoqIDE_8.13.0.app ~/coq/bin
+  cp -R /Volumes/coq-8.13.0-installer-macos/CoqIDE_8.13.0.app ~/coq/bin
   ls coq/bin
   # CoqIDE_8.13.0.app
   ```
