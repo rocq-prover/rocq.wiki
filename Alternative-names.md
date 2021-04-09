@@ -96,7 +96,14 @@ https://en.wikipedia.org/wiki/Gallo_language
 
 (Alberto Fiori) Gallo is also the italian word for rooster, it would be a nice dual Gallina (the italian word for chicken)
 
+### "Rocq" 
 
+Short for "Rocquencourt", the place Coq was started at (from the manual: "Coq is the result of more than 30 years of research. It started in 1984 from an implementation of the Calculus of Constructions at INRIA-Rocquencourt by Thierry Coquand and Gérard Huet.")
+
+- Short name, doesn't seem to be in use
+- Close connection to the history of the system
+- Keeps the letters c, o, q
+- Closest English and French words are "rock" and "roc" (hard stones), with no bad connotations.
 
 ### Using the creator name's Coquand as Coq's full name
 
