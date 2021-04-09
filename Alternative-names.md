@@ -550,7 +550,7 @@ It sounds cool.
 
 As in pure functional programming and refuses to say "Coq". Although, it does seem that puritanism can have side effects.
 
-### Prover McProvyFace
+### Prover McProovyFace
 
 No comment.
 
