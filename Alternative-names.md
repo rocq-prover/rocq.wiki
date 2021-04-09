@@ -465,11 +465,11 @@ https://nethackwiki.com/wiki/Cockatrice
 
 ### Coqatrice
 
-+: Sounds pretty [powerful](https://www.thefreedictionary.com/Cocatrice).  
-+: Its relationship to Coq is nicely explained in the definition (above).  
-+: Also connotes an animal, like Coq, OCaml, etc.  
++ : Sounds pretty [powerful](https://www.thefreedictionary.com/Cocatrice).  
++ : Its relationship to Coq is nicely explained in the definition (above).  
++ : Also connotes an animal, like Coq, OCaml, etc.  
 
--: People may prefer to abbreviate it to Coq.
+- : People may prefer to abbreviate it to Coq.
 
 ### Naming the Coq documents
 
