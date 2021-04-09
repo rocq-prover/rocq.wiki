@@ -478,4 +478,9 @@ Dinosaurs are similar to chicken.
 
 It sounds cool.
 
+### Coqulus
+
+- Sounds like "calculus" as in "calculus of constructions".
+- Has "Coq" as prefix.
+
 <!-- EOF -->
