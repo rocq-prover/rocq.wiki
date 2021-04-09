@@ -230,6 +230,7 @@ Positive connotations:
 - "Kick it!"
 - "I get a kick out of doing CIC proofs!"
 
+Like GNU, this can be viewed as a recursive acronym: CIC is Coq
 
 ### coqi (i for induction)
 
