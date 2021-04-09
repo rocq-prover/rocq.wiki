@@ -235,6 +235,7 @@ I think this chicken is less offensive because it's missing something. (T. Bourk
 This actually involves reference to something that, in someone's book, might count as cruelty to animals (capons are castrated to get them
 forcibly fat).
 
+(Matthieu Sozeau) I wouldn't want the software to be identified with mutilated X
 
 ### CIC
 
