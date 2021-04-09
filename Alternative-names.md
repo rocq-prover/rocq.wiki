@@ -523,6 +523,7 @@ It sounds cool.
 ### CQ
 
  - The letters used by amateur radio operators to indicate they want to talk with another operator. I suppose 
-   it came from "seek you". The English and French pronunciations would differ, there's the charm.
+   it came from "seek you". The English and French pronunciations would differ, there's the charm. Wikipedia 
+   notes: "The letters CQ, when pronounced in French, resemble the first two syllables of sécurité".
 
 <!-- EOF -->
