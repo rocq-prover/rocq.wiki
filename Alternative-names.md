@@ -320,6 +320,22 @@ Sound is still close to the original one which would help transitioning.
 Pcoq is already the name of a graphical interface to Coq, developped by the Lemme team at Inria Sophia (but no more maintained)
 https://www-sop.inria.fr/lemme/pcoq/
 
+### paon
+
+French for "peacock", similar reasoning to pCoq/PeaCoq
+
+Keeps the French animal tradition, uses a bird 
+
+short
+
+can't find any existing languages using it
+
+How do you pronounce it in English?
+  - sort of like "paun" or "pawn"
+  - IPA: [pɑ̃]
+  - google pronunciation: https://www.google.com/search?q=comment+prononcer+paon
+
+ It can sound a little bit like "porn".
 
 ### Cockpit / Coqpit
 
@@ -574,15 +590,7 @@ It sounds cool.
    notes: "The letters CQ, when pronounced in French, resemble the first two syllables of sécurité", which is a
    slang way of saying "Social Security" (Sécurité Sociale).
 
-### paon
 
-- French for "peacock"
-- Keeps the bird theme
-- can't find any existing languages using it
-- short
-- hopefully no horrible false cognates
-- How do you pronounce it in English?
-- It can sound a little bit like "porn".
 
 ### Quand
 
