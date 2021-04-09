@@ -561,4 +561,12 @@ As in pure functional programming and refuses to say "Coq". Although, it does se
 
 No comment.
 
+### Coqqio
+
+A clever respelling of Korean "꼬끼오 *Kkokkio*", an onomatopoeia for cock-a-doodle-doo.
+
+* Contains "coq" as a prefix.
+* Not only related to birds but also roosters.
+* At the time of writing, Google returns about 30 results, all seem harmless. Probably no cognates as well.
+
 <!-- EOF -->
