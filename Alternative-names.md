@@ -627,7 +627,7 @@ https://en.wikipedia.org/wiki/Freedom_fries
 ### Qiff
 
 A "Q" from the end of Coq with a combinator that goes both ways.
-Could be used in verb form: "I really Qiff doing formal proofs".
+Could be used in verb form: "I Qiff formal proofs".
 
 ### Phenix
 
