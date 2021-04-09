@@ -48,6 +48,8 @@ If that is not considered enough by Anglophones, you can use the full French ver
 
 Advantages: no name change, honors the French heritage and promotes more diversity.
 
+Disadvantages: would probably still be shortened to "Coq" in conversation, and a lot of anglophones will probably butcher the French pronuncation :-P
+
 ### Le Coq Formel
 
 Follow-up of the proposal above, but without an explicit English translation so English people also say it the same way
