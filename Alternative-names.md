@@ -573,4 +573,20 @@ A clever respelling of Korean "꼬끼오 *Kkokkio*", an onomatopoeia for cock-a-
 
 https://en.wikipedia.org/wiki/Freedom_fries
 
+### CalCo
+
+#### Advantages
+
+* Can be read as a shortening of “Calculus of Constructions”.
+* Can also be read as “Calculus of \[Thierry] Coquand”.
+* Sounds similar to “calculate” and “Calculus”.
+
+#### Disadvantages
+
+* Most domain names seem to be taken.
+
+#### Neutral points
+
+* Sounds a bit like “calque”.
+
 <!-- EOF -->
