@@ -114,6 +114,7 @@ Short for "Rocquencourt", the place Coq was started at (from the manual: "Coq is
 - Close connection to the history of the system
 - Keeps the letters c, o, q
 - Closest English and French words are "rock" and "roc" (hard stones), with no bad connotations.
+- In fact, multiple good connotations (bedrock) and opportunity for wordplay (Coq hacker => Rocq star)
 
 (See below for note that Roc / Rok / Rokh is also [a mythical bird](https://en.wikipedia.org/wiki/Roc_(mythology)))
 
