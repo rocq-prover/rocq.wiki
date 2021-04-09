@@ -335,7 +335,9 @@ How do you pronounce it in English?
   - IPA: [pɑ̃]
   - google pronunciation: https://www.google.com/search?q=comment+prononcer+paon
 
- It can sound a little bit like "porn".
+It can sound a little bit like "porn".
+
+"**P**roof **A**ssistant" could be the start an English backronym 
 
 ### Cockpit / Coqpit
 
