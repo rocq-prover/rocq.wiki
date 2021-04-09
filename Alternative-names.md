@@ -544,5 +544,10 @@ It sounds cool.
 
 ### Add an alias
 
- - leave the official name unchanged, but allow an alias, taken from one of the suggestions above.  Then bad puns can be avoided with minimum disruption to the community. By the way, this is why Puritans invented the word "rooster". 
+ - leave the official name unchanged, but allow an alias, taken from one of the suggestions above.  Then bad puns can be avoided with minimum disruption to the community. By the way, this is why Puritans invented the word "rooster".
+
+### Puritan
+
+As in pure functional programming and refuses to say "Coq". Although, it does seem that puritanism can have side effects.
+
 <!-- EOF -->
