@@ -699,5 +699,6 @@ Disadvantages:
 * Maintains the reference to Thierry Coquand 
 * The sound a rooster makes (when it's not crowing) 
 * Doesn't seem to have any innapropriate connotations or conflicting meanings.
+* Sounds like 'toque' (Dutch word for jockstrap)
 
 <!-- EOF -->
