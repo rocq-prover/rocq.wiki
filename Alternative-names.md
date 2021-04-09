@@ -59,6 +59,8 @@ Advantages: no name change, honors the French heritage and promotes more diversi
 
 Disadvantages: would probably still be shortened to "Coq" in conversation, and a lot of anglophones will probably butcher the French pronuncation (in the case of "Le Proveur Coq", although maybe this isn't an issue in-and-of-itself).
 
+Hugo: note that the exact French word for "prover" is "prouveur"
+
 ### Le Coq Formel
 
 Follow-up of the proposal above, but without an explicit English translation so English people also say it the same way
