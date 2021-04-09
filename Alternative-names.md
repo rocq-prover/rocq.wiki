@@ -390,6 +390,20 @@ Advantage: The meaning is quite obvious, it is not a French word, but the french
 
 Disadvantage: The "co" root is preserved, but not the association with French symbols.
 
+### froussard
+
+Exploring other chicks.
+
+### poussin
+
+Anothe translation of chicken
+
+### Chickatrice
+
+A strong monster from the nethack games.
+
+https://nethackwiki.com/wiki/Cockatrice
+
 ### Naming the Coq documents
 
 Another possibility is take advantage of a current hole in the system name scheme: the tool/project is named Coq, and the functional programming language is named Gallina, but we have no name for the Coq document format as such [which is extensible]. Thus, we could use a name "Whale" and people could say "I am writing Whale proofs".
