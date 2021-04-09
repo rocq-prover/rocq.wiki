@@ -70,6 +70,14 @@ Advantages: no change for the command names, honors the French heritage and prom
 
 (Luc Pellissier) It would have LCF as an acronym, which might be a clever pun, but also a bit confusing.
 
+### Le Coq
+
+Solves the issue, and underlines the French origin of the software. Plus, reminds of Le Lisp, a former French Lisp implementation from INRIA, too.
+
+(Tadeusz): The exact same proposal, with an extended discussion, appears further down on this list. Some cleanup & merge might be helpful.
+
+Disadvantages: This runs the risk of worsening the probem instead of improving it since "Le" has been used in 4chan a lot [(info)](https://knowyourmeme.com/memes/le). To people fammiliar with meme culture "Le Coq" could be understood as an invocation of the rage comics context which – as it is juvenile and masculine – could strengthen the anatomical association instead of weakening it.
+
 ## Alternative naming strategies
 
 ### Systematically using the dual Gallina / Coq
@@ -309,13 +317,13 @@ Disadvantage: The name "Coq au vim" has already been coined, for a `vim` extensi
 
 ### Le Coq
 
-Solves the issue, and underlines the French origin of the software. Plus, reminds of Le Lisp, a former French Lisp implementation from INRIA, too. In the same vein as "Le Lisp" https://en.wikipedia.org/wiki/Le_Lisp. Which highlights the French etymology, has the double meaning of a cook and a rooster (in addition of the scientific origin: CoC and Coquand). Liable to please also the amateurs of Estonian beer. Possible variants: LeCoq or Lecoq.
+Which highlights the French etymology, has the double meaning of a cook and a rooster (in addition of the scientific origin: CoC and Coquand). Liable to please also the amateurs of Estonian beer. Possible variants: LeCoq or Lecoq.
 
 (Tadeusz): I feel that this simple proposal, which quite a few people (including myself) find appealing, should be much higher on this list. The “LeCoq” variant seems preferred. Also, as pointed out by Paolo Torrini: “LeCoq (especially if pronounced 'lecoke') could actually even sound like a nice, if belated, acknowledgment of an early connection with the LEGO system”
 
 (Grosso): It feels a bit weird to me as an anglophone to have "The" be part of the name proper (the first thing that comes to mind is "The Batman"). But not the end of the world either way, especially given that English is not the only audience here :-)
 
-(Max) "Le <something>" was/is used in the meme community to humorously inject sophistication into their jokes, so to many it may sound equivalent to "The Coq" which has very similar problems to the original name. (https://knowyourmeme.com/memes/le).
+In the same vein as "Le Lisp" https://en.wikipedia.org/wiki/Le_Lisp  
 
 ### Proust
 
@@ -566,21 +574,5 @@ A clever respelling of Korean "꼬끼오 *Kkokkio*", an onomatopoeia for cock-a-
 ### Freedom Prover
 
 https://en.wikipedia.org/wiki/Freedom_fries
-
-### CalCo
-
-#### Advantages
-
-* Can be read as a shortening of “Calculus of Constructions”.
-* Can also be read as “Calculus of \[Thierry] Coquand”.
-* Sounds similar to “calculate” and “Calculus”.
-
-#### Disadvantages
-
-* Most domain names seem to be taken.
-
-#### Neutral points
-
-* Sounds a bit like “calque”.
 
 <!-- EOF -->
