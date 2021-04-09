@@ -125,6 +125,8 @@ Short for "Rocquencourt", the place Coq was started at (from the manual: "Coq is
 
 Talia: I like this too; it's meaningful and a really easy switch to make verbally. 
 
+(Tadeusz) Apart from the fact that it would often get referred to as “Rocq/Coq”, it paves the way for other puns such as “Rocq-hard proofs”. But it depends whether native speakers see a problem in this.
+
 ### Using the creator name's Coquand as Coq's full name
 
 Coq would be viewed as an abbreviation. This has precedent, for example in programming languages that are named after persons, such as Haskell, Pascal, Ada, etc.
