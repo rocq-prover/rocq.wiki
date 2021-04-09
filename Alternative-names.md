@@ -483,4 +483,10 @@ It sounds cool.
 - Sounds like "calculus" as in "calculus of constructions".
 - Has "Coq" as prefix.
 
+### Cogito
+
+- Latin for "I think"; reference to Descartes's "cogito, ergo sum"
+- "Cog" has to do with machines.
+- "Cog" kinda sounds like Coq, and the g could evoke Gallina.
+
 <!-- EOF -->
