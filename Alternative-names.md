@@ -679,6 +679,8 @@ Only one letter difference from Coq.
 
 Similar to the CPA / Copa proposal above but as a French acronym.
 
+It's also a well-known Parisian fashion [brand](https://en.apc.fr).
+
 ### Chanticleer
 
 Also a rooster, and a famous one at that. Character in the Medieval _Reynard_ cycle and perhaps more famously still, The Canterbury Tales.
