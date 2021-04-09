@@ -535,7 +535,7 @@ It sounds cool.
 - can't find any existing languages using it
 - short
 - hopefully no horrible false cognates
-- How do you pronounce it in English.
+- How do you pronounce it in English?
 - It can sound a little bit like "porn".
 
 
