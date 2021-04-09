@@ -489,4 +489,13 @@ It sounds cool.
 - "Cog" has to do with machines.
 - "Cog" kinda sounds like Coq, and the g could evoke Gallina.
 
+### Voo (or Revoada)
+
+- Portuguese for "Flight", what a 🐔 cannot do.
+- Think beyond.
+
+### Bando
+
+- Collection of roosters in portuguese.
+
 <!-- EOF -->
