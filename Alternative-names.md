@@ -212,6 +212,14 @@ This actually involves reference to something that, in someone's book, might cou
 forcibly fat).
 
 
+### CIC
+
+Used to be the calculus before it became the unpronouncible PCUIC.
+Can be pronounced "see-I-see" or "kick".
+Positive connotations: 
+- "Kick it!"
+- "I get a kick out of doing CIC proofs!"
+
 
 ### coqi (i for induction)
 
