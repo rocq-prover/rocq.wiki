@@ -639,4 +639,8 @@ A mythical, magestic bird, that gets re-born from its ashes.
 
 Simply because it is about checking .v files!
 
+### μdq
+
+Let us assume that μ is a function of q; It's upto you to decide what those variables mean. It sounds like calculus but I don't know how much it relates to logic or proof. No way to pronounce as a word, must pronounce it letter by letter. "I am working on mu-dee-que" doesn't seem to have any bad connotations, at least to me. I don't know French; thanks for teaching us vulgar/offensive French words.
+
 <!-- EOF -->
