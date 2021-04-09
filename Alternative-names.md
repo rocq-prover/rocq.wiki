@@ -147,6 +147,8 @@ Maybe this could also be written CoQed? Anyway, it could be understood as Co=con
 
 The 'coked' pronunciation is a minor variation on the 'coke' theme already used by someone. The alternative 'co-q-e-d' one seems also nice. There's hardly any drug reference (someone who's on cocaine is 'coked up', not just 'coked'). In fact, 'coked' coal is an important ingredient in steel production.
 
+Can alternatively be pronounced with two distinctive syllables: "Ko Ked"
+
 ### Rooster
 
 A translation of the French word.  Watch out: "rooster" is also slang for "penis", e.g. https://www.urbandictionary.com/define.php?term=rooster
@@ -700,5 +702,12 @@ Disadvantages:
 * The sound a rooster makes (when it's not crowing) 
 * Doesn't seem to have any innapropriate connotations or conflicting meanings.
 * Sounds like 'toque' (Dutch word for jockstrap)
+
+### Rococo
+
+* https://en.wikipedia.org/wiki/Rococo
+* The French architectural design style that abandons the cleanliness of classical styles (as Gallina abandons classical LEM)
+* The architectural fusion of nature and East Asian themes (Coq fuses Gallina, Ltac, Ltac2, notations, ssreflect, vernacular)
+* Still retains "Coq" - can emphasize this by misspelling it as "Rocoqo"
 
 <!-- EOF -->
