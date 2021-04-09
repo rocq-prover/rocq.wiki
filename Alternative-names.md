@@ -409,6 +409,12 @@ Using ACL2 convention, the name "C2" or "CC" can be considered as abbreviation o
 
 (kf) There's a programming language with that name.
 
+### CC
+
+Using ACL2 convention, the name "C2" or "CC" can be considered as abbreviation of "Calculus of Constructions", the logic behind Coq. 
+
+(el) There's no programming language with this name.
+
 ### Copa
 
 Acronym for "Coq Proof Assistant."
