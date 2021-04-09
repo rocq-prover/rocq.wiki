@@ -522,7 +522,8 @@ It sounds cool.
 
 ### Bando
 
-- Collection of roosters in portuguese.
+- Collection of roosters in Portuguese.
+- Similar to French slang for "to have an erection".
 
 ### CQ
 
