@@ -12,7 +12,7 @@ These alternative pronunciations could be recommended to English speakers in par
 
 Advantages: Simple, not everyone has to do it.  Disadvantage: Not everyone will do it.  The sound in French is not great.  Hint: in French it is better to avoid spelling out the letter 'Q'.
 
-(Tadeusz Litak) I think that we should be aware that no proposed solution will be fully universally adopted; not with a legacy stretching back four decades. What matters is to have something that is officially accepted and endorsed... and as non-invasive as humanly possible.
+(Tadeusz Litak) If the French sound is not great and would lead to Q being dropped, it’s not a good proposal. A solution which would not go down well in France is a non-starter. As for “Not everyone will do it”: let us not fool ourselves that _any_ change will be fully universally adopted; not with a legacy stretching back four decades. 
 
 (kf) Maybe have a relevant backronym to go alongside it?
 
