@@ -70,12 +70,6 @@ Advantages: no change for the command names, honors the French heritage and prom
 
 (Luc Pellissier) It would have LCF as an acronym, which might be a clever pun, but also a bit confusing.
 
-### Le Coq
-
-Solves the issue, and underlines the French origin of the software. Plus, reminds of Le Lisp, a former French Lisp implementation from INRIA, too.
-
-(Tadeusz): The exact same proposal, with an extended discussion, appears further down on this list. Some cleanup & merge might be helpful.
-
 ## Alternative naming strategies
 
 ### Systematically using the dual Gallina / Coq
@@ -315,13 +309,13 @@ Disadvantage: The name "Coq au vim" has already been coined, for a `vim` extensi
 
 ### Le Coq
 
-Which highlights the French etymology, has the double meaning of a cook and a rooster (in addition of the scientific origin: CoC and Coquand). Liable to please also the amateurs of Estonian beer. Possible variants: LeCoq or Lecoq.
+Solves the issue, and underlines the French origin of the software. Plus, reminds of Le Lisp, a former French Lisp implementation from INRIA, too. In the same vein as "Le Lisp" https://en.wikipedia.org/wiki/Le_Lisp. Which highlights the French etymology, has the double meaning of a cook and a rooster (in addition of the scientific origin: CoC and Coquand). Liable to please also the amateurs of Estonian beer. Possible variants: LeCoq or Lecoq.
 
 (Tadeusz): I feel that this simple proposal, which quite a few people (including myself) find appealing, should be much higher on this list. The “LeCoq” variant seems preferred. Also, as pointed out by Paolo Torrini: “LeCoq (especially if pronounced 'lecoke') could actually even sound like a nice, if belated, acknowledgment of an early connection with the LEGO system”
 
 (Grosso): It feels a bit weird to me as an anglophone to have "The" be part of the name proper (the first thing that comes to mind is "The Batman"). But not the end of the world either way, especially given that English is not the only audience here :-)
 
-In the same vein as "Le Lisp" https://en.wikipedia.org/wiki/Le_Lisp  
+(Max) "Le <something>" was/is used in the meme community to humorously inject sophistication into their jokes, so to many it may sound equivalent to "The Coq" which has very similar problems to the original name. (https://knowyourmeme.com/memes/le).
 
 ### Proust
 
