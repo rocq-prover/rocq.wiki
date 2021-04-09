@@ -423,6 +423,8 @@ Using ACL2 convention, the name "C2" or "CC" can be considered as abbreviation o
 
 (el) There's no programming language with this name.
 
+(kf) But traditionally Unix systems have `cc` symlinked to the C compiler. If the binary name changes as well this will be a problem.
+
 ### Copa
 
 Acronym for "Coq Proof Assistant."
