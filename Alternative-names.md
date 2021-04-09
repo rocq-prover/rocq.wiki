@@ -622,4 +622,9 @@ https://en.wikipedia.org/wiki/Freedom_fries
 
 * Sounds a bit like “calque”.
 
+### Qiff
+
+A "Q" from the end of Coq with a combinator that goes both ways.
+Could be used in verb form: "I really Qiff doing formal proofs".
+
 <!-- EOF -->
