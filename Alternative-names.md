@@ -627,4 +627,8 @@ https://en.wikipedia.org/wiki/Freedom_fries
 A "Q" from the end of Coq with a combinator that goes both ways.
 Could be used in verb form: "I really Qiff doing formal proofs".
 
+### Phenix
+
+A mythical, magestic bird, that gets re-born from its ashes.
+
 <!-- EOF -->
