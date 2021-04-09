@@ -611,6 +611,12 @@ A clever respelling of Korean "꼬끼오 *Kkokkio*", an onomatopoeia for cock-a-
 
 (Dan) I like this name, especially the rooster connection :) Albeit I am not sure how to actually pronounce it correctly.
 
+* Alternative spelling: Coqio. This will remind Danes (and maybe other Scandinavians) of the [popular chocolate milk Cocio](https://en.wikipedia.org/wiki/Cocio)
+
+### Faisan / Pheasant
+
+Another bird in the Galliformes order which is of some national pride for the French, historically important (e.g., [Pheasant Island](https://en.wikipedia.org/wiki/Pheasant_Island)), and generally well-liked.
+
 ### Freedom Prover
 
 https://en.wikipedia.org/wiki/Freedom_fries
