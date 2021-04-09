@@ -206,6 +206,9 @@ A short portmanteau of Gallina + Coq.
 
 Another short portmanteau of Gallina + Coq.
 
++: A minimal diff from Coq.  
++: Apparently the [french pronounciation of Coq](https://github.com/coq/coq/wiki/Alternative-names#use-the-french-pronunciation-gok)  
+
 ### UP for "Universal Prover"
 
 Something entirely different - more looking into the future than the past.
