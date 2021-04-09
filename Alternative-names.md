@@ -679,4 +679,11 @@ Only one letter difference from Coq.
 
 Similar to the CPA / Copa proposal above but as a French acronym.
 
+### Thoq (or ThoQ) 
+
+* Similar to old name
+* Maintains the reference to Thierry Coquand 
+* The sound a rooster makes (when it's not crowing) 
+* Doesn't seem to have any innapropriate connotations or conflicting meanings.
+
 <!-- EOF -->
