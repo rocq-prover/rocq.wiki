@@ -230,7 +230,6 @@ Positive connotations:
 - "Kick it!"
 - "I get a kick out of doing CIC proofs!"
 
-Like GNU, this can be viewed as a recursive acronym: CIC is Coq.
 
 ### coqi (i for induction)
 
@@ -663,5 +662,20 @@ If one feels the need to spell it out in words, either do so in French (good pra
 (So that Thierry's name be thereby retained as a legacy, as many seem to wish to do in discussing/justifying/explaining the old name)
 
 (*) But perhaps the old-timers like myself who remember the various iterations of the 'QED' manifesto might be upset; but I don't think we should be. After all, mathematical custom and practice makes 'CQFD' and 'QED' cognate, even though grammatically/semantically they function entirely differently. The system, and its proof scripts, are what 'furnish the demonstration'. 
+
+### Constructions
+
+The Calculus of (Inductive) Constructions would be the calculus of the system :-)  So it would be "the Constructions system",
+"the Constructions proof assistant," etc.  An advantage is that the word is the same in French and in English.
+
+### Cov
+
+For "**Co**nstructive **v**ernacular".
+
+Only one letter difference from Coq.
+
+### APC (Assistant de Preuve Coq)
+
+Similar to the CPA / Copa proposal above but as a French acronym.
 
 <!-- EOF -->
