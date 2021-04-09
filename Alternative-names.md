@@ -636,7 +636,7 @@ Could be used in verb form: "I Qiff formal proofs".
 
 ### Phenix
 
-A mythical, magestic bird, that gets re-born from its ashes.
+A mythical, magestic bird, that gets re-born from its ashes. (Also the name of a nuclear reactor near Orange, France)
 
 ### VChecker
 
@@ -679,11 +679,17 @@ Only one letter difference from Coq.
 
 Similar to the CPA / Copa proposal above but as a French acronym.
 
-### Thoq (or ThoQ) 
+### Chanticleer
 
-* Similar to old name
-* Maintains the reference to Thierry Coquand 
-* The sound a rooster makes (when it's not crowing) 
-* Doesn't seem to have any innapropriate connotations or conflicting meanings.
+Also a rooster, and a famous one at that. Character in the Medieval _Reynard_ cycle and perhaps more famously still, The Canterbury Tales.
+
+Advantages:
+* Bereft of any negative connotations or unfortunate false cognates as far as I'm aware
+* (Norman) French
+* still a rooster!
+
+Disadvantages:
+* bit of a mouthful
+
 
 <!-- EOF -->
