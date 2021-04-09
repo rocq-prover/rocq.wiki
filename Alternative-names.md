@@ -594,7 +594,7 @@ As in pure functional programming and refuses to say "Coq". Although, it does se
 
 ### Prover McProovyFace
 
-No comment.
+[This is the way](https://en.wikipedia.org/wiki/Boaty_McBoatface).
 
 ### Coqqio
 
