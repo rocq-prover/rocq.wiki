@@ -505,7 +505,7 @@ It sounds cool.
 - Sounds like "calculus" as in "calculus of constructions".
 - Has "Coq" as prefix.
 
-### Cogito
+### Cogito / Cog
 
 - Latin for "I think"; reference to Descartes's "cogito, ergo sum"
 - "Cog" has to do with machines.
@@ -524,7 +524,8 @@ It sounds cool.
 
  - The letters used by amateur radio operators to indicate they want to talk with another operator. I suppose 
    it came from "seek you". The English and French pronunciations would differ, there's the charm. Wikipedia 
-   notes: "The letters CQ, when pronounced in French, resemble the first two syllables of sécurité".
+   notes: "The letters CQ, when pronounced in French, resemble the first two syllables of sécurité", which is a
+   slang way of saying "Social Security" (Sécurité Sociale).
 
 ### paon
 
