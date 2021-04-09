@@ -645,4 +645,22 @@ Simply because it is about checking .v files!
 
 Let us assume that μ is a function of q; It's upto you to decide what those variables mean. It sounds like calculus but I don't know how much it relates to logic or proof. No way to pronounce as a word, must pronounce it letter by letter. "I am working on mu-dee-que" doesn't seem to have any bad connotations, at least to me. I don't know French; thanks for teaching us vulgar/offensive French words.
 
+### CQFD
+
+Means "Ce Qu'il Fallait Démontrer", i.e., Qed in French.
+
+(An appropriate accompanying logo might be harder to come up with)
+
+Justification: Not 'playful' (technical/'boring', even). Not offensive. Distinctively French.
+
+For the francophone user, the meaning is clear, and is more than faithful to any intentions as regards theorem proving (*). It also is distinctively/decisively French, so national pride need not be diminished in this signature gift of INRIA funded research to the world. Nor should there be any anxiety (I hope) about any (perceived) anglophone hegemony in any proposed  renaming (even if it's a native English speaker making the proposal ;-))
+
+For the non-francophone user (I hope!), the name is a  'blank' signifier, even if (perhaps) a mouthful to say. But as we have all without (much?) difficulty incorporated 'xkcd' as a word/enunciation into our shared vocabulary, I don't, at first blush, see why this proposed name should be any worse. 
+
+If one feels the need to spell it out in words, either do so in French (good practice; appropriately honouring cultural legacy etc.), or say something like 
+"CoQuand's Functional (language of) Demonstration"
+(So that Thierry's name be thereby retained as a legacy, as many seem to wish to do in discussing/justifying/explaining the old name)
+
+(*) But perhaps the old-timers like myself who remember the various iterations of the 'QED' manifesto might be upset; but I don't think we should be. After all, mathematical custom and practice makes 'CQFD' and 'QED' cognate, even though grammatically/semantically they function entirely differently. The system, and its proof scripts, are what 'furnish the demonstration'. 
+
 <!-- EOF -->
