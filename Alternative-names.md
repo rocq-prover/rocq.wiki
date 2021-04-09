@@ -726,4 +726,8 @@ Disadvantages:
 * The architectural fusion of nature and East Asian themes (Coq fuses Gallina, Ltac, Ltac2, notations, ssreflect, vernacular)
 * Still retains "Coq" - can emphasize this by misspelling it as "Rocoqo"
 
+### Lightbringer
+
+Not really a good name, but it retains one other feature of the Coq, it chases the night and brings about the daylight, which can be a symbol of knowledge.
+
 <!-- EOF -->
