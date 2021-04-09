@@ -748,4 +748,10 @@ Disadvantages:
 
 Not really a good name, but it retains one other feature of the Coq, it chases the night and brings about the daylight, which can be a symbol of knowledge.
 
+### coqR
+
+- Pronounced 'cocker', another animal
+- 'R' for 'R'evival
+- Very close connection to the existing name
+
 <!-- EOF -->
