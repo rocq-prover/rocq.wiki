@@ -526,4 +526,13 @@ It sounds cool.
    it came from "seek you". The English and French pronunciations would differ, there's the charm. Wikipedia 
    notes: "The letters CQ, when pronounced in French, resemble the first two syllables of sécurité".
 
+### paon
+
+- French for "peacock"
+- Keeps the bird theme
+- can't find any existing languages using it
+- short
+- hopefully no horrible false cognates
+
+
 <!-- EOF -->
