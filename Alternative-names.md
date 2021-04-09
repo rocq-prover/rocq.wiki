@@ -198,6 +198,14 @@ Disadvantage: "Gaule" can be definitely used to mean "erection" in French.
 
 (Tadeusz) Proposed on the mailing list by Paolo Torrini for the Gallina-Coq combo. I have to say that of all Gallina-based name variants, I find this one most attractive. OTOH, it does rhyme with “phallic” and “Galliq (Formerly Known as Coq)” sounds unconvincing. 
 
+### Gaq
+
+A short portmanteau of Gallina + Coq.
+
+### Goq
+
+Another short portmanteau of Gallina + Coq.
+
 ### UP for "Universal Prover"
 
 Something entirely different - more looking into the future than the past.
