@@ -510,6 +510,7 @@ It sounds cool.
 - Latin for "I think"; reference to Descartes's "cogito, ergo sum"
 - "Cog" has to do with machines.
 - "Cog" kinda sounds like Coq, and the g could evoke Gallina.
+- "Cog: A coq with a cough." (i.e., the French pronunciation of Coq when one's nose is blocked.)
 
 ### Voo (or Revoada)
 
