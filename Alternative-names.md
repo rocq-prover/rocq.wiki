@@ -542,6 +542,10 @@ It sounds cool.
 - How do you pronounce it in English?
 - It can sound a little bit like "porn".
 
+### Quand
+
+Substring from Coquand.
+
 ### Add an alias
 
  - leave the official name unchanged, but allow an alias, taken from one of the suggestions above.  Then bad puns can be avoided with minimum disruption to the community. By the way, this is why Puritans invented the word "rooster".
@@ -549,6 +553,7 @@ It sounds cool.
 ### Puritan
 
 As in pure functional programming and refuses to say "Coq". Although, it does seem that puritanism can have side effects.
+
 
 ### Prover McProovyFace
 
