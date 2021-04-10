@@ -110,7 +110,7 @@ Related to the above suggestion of switching to Gallina: the trailing "o" reflec
 
 In English, it will probably be heard as "cocoa" as in "hot cocoa", a delicious winter beverage, or perhaps bring to mind Coco Chanel, the famous French fashion designer.
 
-Coco is a French name (or nickname, I'm not sure), so French speakers will find it familiar I suppose? Though reading below on "Koko", it sounds like it may be slang for "communist" in France as well? Would a French speaker assume it refers to communism rather than the nickname "Coco"?
+Coco is a French name (or nickname, I'm [Cyrus Omar] not sure), so French speakers will find it familiar I suppose? Though reading below on "Koko", it sounds like it may be slang for "communist" in France as well? Would a French speaker assume it refers to communism rather than the nickname "Coco"?
 
 One possibility is to pronounce it as "Coco" when speaking English and "Coq-o" in French.
 
