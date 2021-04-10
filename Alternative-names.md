@@ -506,6 +506,9 @@ https://nethackwiki.com/wiki/Cockatrice
 
 -: (Matthieu) WOW that's intense!
 
++: (Tadeusz) I see the two minuses above as pluses! I am firmly of the opinion that it should be something that still _can_ be abbreviated to Coq. And there is nothing wrong with the name being intense. The only question is French spelling. The French wikipedia gives the following options: *cocatrix*, *coquatrix*, *caucatrix* ou *cocatrice*. “Coquatrix” is fantastic: not only it abbreviates to Coq, but it shares most of its part with Coquand!
+
+
 ### Naming the Coq documents
 
 Another possibility is take advantage of a current hole in the system name scheme: the tool/project is named Coq, and the functional programming language is named Gallina, but we have no name for the Coq document format as such [which is extensible]. Thus, we could use a name "Whale" and people could say "I am writing Whale proofs".
