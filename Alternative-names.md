@@ -388,7 +388,12 @@ It can sound a little bit like "porn".
 
 ### Cockpit / Coqpit
 
-A fitting name for a tool used to assist theorem proving. Preserves a joke for people that really want to make one. Acknowledges that at some point the name was close in pronounciation, whereas the second one is close in writing. Also is a reference to cockfights, even if it is an unethical practise.
+A fitting name for a tool used to assist theorem proving. Preserves a joke for people that really want to make one. Acknowledges that at some point the name was close in pronunciation, whereas the second one is close in writing. Also is a reference to cockfights, even if it is an unethical practise.
+
+(Tadeusz) I really like the Coqpit idea (with this spelling). Some sets of slides introducing UPenn’s lecture on Software Foundations are illustrating progress that one makes when studying Coq starting from a joystick, through a game console, up to a full-blown plane cockpit after years of study. The only confusion that I see is:
+
+https://github.com/LumaKernel/coqpit.vim
+
 
 ### Côq
 
