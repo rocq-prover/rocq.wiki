@@ -177,6 +177,8 @@ But Paolo Torrini’s suggestion to use “Roost” sounds better.
 
 (Dan Frumin) It worked for Prince, at least. The Proof Assistant Formerly Known as Coq (TPAFKAC).
 
+(Tadeusz) Yes, and this proposal is actually discussed below. I rather like it. Unlike the “X (Formerly Known As Coq)” approach, it tackles the problem head-on.
+
 (Rebane) I'm not a native English speaker, but to me “Roost” sounds too close to the Rust programming language to cause occasional mix-ups.
 
 ### Gallus
