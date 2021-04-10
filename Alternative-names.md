@@ -16,6 +16,8 @@ Advantages: Simple, not everyone has to do it.  Disadvantage: Not everyone will 
 
 (kf) Maybe have a relevant backronym to go alongside it?
 
+I don't see that any alternative pronunciation strategy can work well. The point of the change is to ease communication with those _outside_ the community, whose default (English) pronunciation would still be "cock", and one also doesn't want to have to explain a non-standard pronunciation whenever introducing it. Spelling COQ is the least bad of these options, but rather clunky.
+
 ### Using the "coke" pronunciation
 
 Advantages: 
