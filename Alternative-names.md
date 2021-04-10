@@ -705,6 +705,8 @@ https://en.wikipedia.org/wiki/Freedom_fries
 
 * Most domain names seem to be taken.
 
+(Théo Zimmermann) I don't think we should worry about domain names, because we'll likely want to keep using a subdomain of inria.fr.
+
 #### Neutral points
 
 * Sounds a bit like “calque”.
