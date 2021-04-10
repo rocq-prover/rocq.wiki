@@ -601,6 +601,8 @@ That would work well in presentations: it amounts to a name rather than some suc
 
 Drawback: peeping tom means voyeur. I hope no coq user is called tom / thomas.
 
+Drawback: "peep" also has a strong sexual connotation in French. Should really be avoided.
+
 ### De Rigueur
 - Sounds like "rigor".  You could drop the "De", my French isn't good enough to know if that makes any sense or not.
 - Suggests formalization should obviously be used.
