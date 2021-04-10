@@ -805,4 +805,13 @@ Not really a good name, but it retains one other feature of the Coq, it chases t
 - Refers to the current 8.* version of Coq.
 - May bump to Coq9 in the future.
 
+### Œuf-coque / Œuf-coq
+
+French for [boiled eggs (wikipedia)](https://en.wikipedia.org/wiki/Boiled_egg), eaten inside the shell.
+Contains 'egg' and 'coq' (really it's 'coque' meaning 'shell').
+
+### Coq n'œuf (Coq neuf)
+
+Could mean both Coq version 9 or the new Coq.
+
 <!-- EOF -->
