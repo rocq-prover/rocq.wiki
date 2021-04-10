@@ -476,6 +476,8 @@ Advantage: retains the original name, quite positive association in French
 
 Disadvantage: maybe hard to pronounce for English speakers?
 
+(Tadeusz) Is a potentially deadly disease against which  people are vaccinated really such a good brand?
+
 ### copilot
 
 Advantage: The meaning is quite obvious, it is not a French word, but the french translation is only one letter away (and could be taken alternatively).  It connotes of professionalism and assistance in doing something elaborate.
@@ -496,7 +498,7 @@ A strong monster from the nethack games.
 
 https://nethackwiki.com/wiki/Cockatrice
 
-### Coqatrice
+### Coqatrice (or Coquatrix)
 
 +: Sounds pretty [powerful](https://www.thefreedictionary.com/Cocatrice).  
 +: Its relationship to Coq is nicely explained in the definition (above).  
@@ -506,7 +508,9 @@ https://nethackwiki.com/wiki/Cockatrice
 
 -: (Matthieu) WOW that's intense!
 
-+: (Tadeusz) I see the two minuses above as pluses! I am firmly of the opinion that it should be something that still _can_ be abbreviated to Coq. And there is nothing wrong with the name being intense. The only question is French spelling. The French wikipedia gives the following options: *cocatrix*, *coquatrix*, *caucatrix* ou *cocatrice*. “Coquatrix” is fantastic: not only it abbreviates to Coq, but it shares most of its part with Coquand!
++: (Tadeusz) I see the two minuses above as pluses. I am firmly of the opinion that it should be something that still _can_ be abbreviated to Coq. And there is nothing wrong with the name being intense. The only question is French spelling. The French wikipedia gives the following options: *cocatrix*, *coquatrix*, *caucatrix* ou *cocatrice*. “Coquatrix” is nice: not only it abbreviates to Coq, but it shares most of its part with Coquand. It can be thus understood as “the monster begot by Coquand”. The only possible confusion I see:
+
+https://en.wikipedia.org/wiki/Bruno_Coquatrix
 
 
 ### Naming the Coq documents
