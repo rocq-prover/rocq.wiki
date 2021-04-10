@@ -715,7 +715,7 @@ Could be used in verb form: "I Qiff formal proofs".
 
 ### Phenix
 
-A mythical, magestic bird, that gets re-born from its ashes. (Also the name of a nuclear reactor near Orange, France)
+A mythical, majestic bird, that gets re-born from its ashes. (Also the name of a nuclear reactor near Orange, France)
 
 ### VChecker
 
