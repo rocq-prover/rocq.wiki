@@ -75,11 +75,18 @@ Advantages: no change for the command names, honors the French heritage and prom
 
 ### Le Coq
 
-Solves the issue, and underlines the French origin of the software. Plus, reminds of Le Lisp, a former French Lisp implementation from INRIA, too.
+Solves the issue, and underlines the French origin of the software. Plus, reminds of Le Lisp: https://en.wikipedia.org/wiki/Le_Lisp , a former French Lisp implementation from INRIA, too.
 
-(Tadeusz): The exact same proposal, with an extended discussion, appears further down on this list. Some cleanup & merge might be helpful.
+Has the double meaning of a cook and a rooster (in addition of the scientific origin: CoC and Coquand). Liable to please also the amateurs of Estonian beer. Possible variants: LeCoq or Lecoq.
 
-Disadvantages: This runs the risk of worsening the probem instead of improving it since "Le" has been used in 4chan a lot [(info)](https://knowyourmeme.com/memes/le). To people fammiliar with meme culture "Le Coq" could be understood as an invocation of the rage comics context which – as it is juvenile and masculine – could strengthen the anatomical association instead of weakening it.
+(Tadeusz): The “LeCoq” variant seems preferred. Also, as pointed out by Paolo Torrini: “LeCoq (especially if pronounced 'lecoke') could actually even sound like a nice, if belated, acknowledgment of an early connection with the LEGO system”
+
+(Grosso): It feels a bit weird to me as an anglophone to have "The" be part of the name proper (the first thing that comes to mind is "The Batman"). But not the end of the world either way, especially given that English is not the only audience here :-)
+
+
+Disadvantages: This runs the risk of worsening the problem instead of improving it since "Le" has been used in 4chan a lot [(info)](https://knowyourmeme.com/memes/le). To people familiar with meme culture "Le Coq" could be understood as an invocation of the rage comics context which – as it is juvenile and masculine – could strengthen the anatomical association instead of weakening it.
+
+(Tadeusz): An interesting point, but I think it overestimates the familiarity with 4chan meme culture among both academics and the general public. If  one takes such objections seriously, I think that “... Formerly Known As Coq” issue is a bigger concern. Several people claimed that the goal shouldn’t be something that *can’t* be misinterpreted or abused at all, but just something that doesn’t invite puns on more or less every occasion.
 
 ## Alternative naming strategies
 
@@ -373,15 +380,8 @@ Because Côq is an extremely addictive tool. In French, it would be pronounced w
 
 Disadvantage: The name "Coq au vim" has already been coined, for a `vim` extension.
 
-### Le Coq
 
-Which highlights the French etymology, has the double meaning of a cook and a rooster (in addition of the scientific origin: CoC and Coquand). Liable to please also the amateurs of Estonian beer. Possible variants: LeCoq or Lecoq.
 
-(Tadeusz): I feel that this simple proposal, which quite a few people (including myself) find appealing, should be much higher on this list. The “LeCoq” variant seems preferred. Also, as pointed out by Paolo Torrini: “LeCoq (especially if pronounced 'lecoke') could actually even sound like a nice, if belated, acknowledgment of an early connection with the LEGO system”
-
-(Grosso): It feels a bit weird to me as an anglophone to have "The" be part of the name proper (the first thing that comes to mind is "The Batman"). But not the end of the world either way, especially given that English is not the only audience here :-)
-
-In the same vein as "Le Lisp" https://en.wikipedia.org/wiki/Le_Lisp  
 
 ### Proust
 
