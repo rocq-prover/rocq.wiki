@@ -273,6 +273,8 @@ Positive connotations:
 
 Like GNU, this can be viewed as a recursive acronym: CIC is Coq
 
+(mmalter) It's the name of a bank in France...
+
 ### coqi (i for induction)
 
 small shift, still a joke.
