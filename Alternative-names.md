@@ -722,6 +722,9 @@ https://en.wikipedia.org/wiki/Freedom_fries
 #### Disadvantages
 
 * Most domain names seem to be taken.
+* (Tadeusz) There is already a conference under this name:
+
+https://www.coalg.org/calco-mfps2021/calco/
 
 (Théo Zimmermann) I don't think we should worry about domain names, because we'll likely want to keep using a subdomain of inria.fr.
 
@@ -830,9 +833,11 @@ Not really a good name, but it retains one other feature of the Coq, it chases t
 French for [boiled eggs (wikipedia)](https://en.wikipedia.org/wiki/Boiled_egg), eaten inside the shell.
 Contains 'egg' and 'coq' (really it's 'coque' meaning 'shell').
 
-### Coq n'œuf (Coq neuf)
+### Coq n'œuf (Coq neuf, Coq9)
 
 Could mean both Coq version 9 or the new Coq.
+
+(Tadeusz) A nice idea, especially that I’ve been wondering for how long Coq is going to get stuck on 8.x. It’s a bit like with MacOS stuck for two decades on the version 10.x, but even Apple finally took the plunge. Renaming could be a good idea to try some changes you’ve been always thinking about yet afraid of (such as removing modules from the kernel?). To ensure that “neuf”/“n'œuf” doesn’t get dropped, you could try “Coq9” (added).
 
 ### Quokka
 
