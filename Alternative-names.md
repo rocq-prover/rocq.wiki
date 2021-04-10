@@ -104,7 +104,7 @@ The package and command-line tools would change name (`gallinac`, `gallinatop`, 
 
 Note: `gallinac` is a cute pun in French ("Gallinacées" is a common name for the order of [Galliformes](https://en.wikipedia.org/wiki/Galliformes)); `gallinatop` also sounds rather nice.
 
-### Coqo (pronounced "coco" or "coocoo")?
+### Coqo (pronounced "coco" or perhaps "coco"/"Coq-o" depending on language context)?
 
 Related to the above suggestion of switching to Gallina: the trailing "o" reflects that there is no formal definition of what Coq (the Proof Assistant as a whole, distinct from Gallina, Ltac, and the rest, which already have fine names) is, apart from its OCaml implementation.
 
