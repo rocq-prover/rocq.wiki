@@ -820,4 +820,8 @@ Contains 'egg' and 'coq' (really it's 'coque' meaning 'shell').
 
 Could mean both Coq version 9 or the new Coq.
 
+### Quokka
+
+A cute marsupial indigenous to parts of Australia. It sounds a bit like "Coq", and retains a distinctive "q". In English, it's fun to say.
+
 <!-- EOF -->
