@@ -405,6 +405,9 @@ A portmanteau of "Proof" and "Roost", and also an homage to the great French wri
 
 ( n.b. possible unnecessary confusion with a Scala library also called Proust for software transactional memory - https://github.com/ScalaProust/ScalaProust/ / )
 
+( Also possible confusion with ASAP compile-time memory management, which is sometimes called Proust for short. - https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-908.pdf - https://github.com/doctorn/micro-mitten#how-can-i-use-it
+)
+
 ### COCORICO 
        
 Calculus
