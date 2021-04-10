@@ -73,7 +73,7 @@ Advantages: no change for the command names, honors the French heritage and prom
 
 (Luc Pellissier) It would have LCF as an acronym, which might be a clever pun, but also a bit confusing.
 
-### Le Coq
+### Le Coq (or LeCoq)
 
 Solves the issue, and underlines the French origin of the software. Plus, reminds of Le Lisp: https://en.wikipedia.org/wiki/Le_Lisp , a former French Lisp implementation from INRIA, too.
 
@@ -86,9 +86,7 @@ Has the double meaning of a cook and a rooster (in addition of the scientific or
 
 Disadvantages: This runs the risk of worsening the problem instead of improving it since "Le" has been used in 4chan a lot [(info)](https://knowyourmeme.com/memes/le). To people familiar with meme culture "Le Coq" could be understood as an invocation of the rage comics context which – as it is juvenile and masculine – could strengthen the anatomical association instead of weakening it.
 
-(Tadeusz): An interesting point, but I think it overestimates the familiarity with 4chan meme culture among both academics and the general public. If  one takes such objections seriously, I think that “... Formerly Known As Coq” issue is a bigger concern. Several people claimed that the goal shouldn’t be something that *can’t* be misinterpreted or abused at all, but just something that doesn’t invite puns on more or less every occasion. Plus, it seems it does not affect so much the “LeCoq” spelling: from what I’m seeing, 4Chan uses “Le” as a proper article. 
-
-BTW: I took the liberty of merging the two different occurrences of “Le Coq” on this list.
+(Tadeusz): An interesting point, but I think it overestimates the familiarity with 4chan meme culture among both academics and the general public. If  one takes such objections seriously, I think that “... Formerly Known As Coq” issue is a bigger concern. Several people claimed that the goal shouldn’t be something that *can’t* be misinterpreted or abused at all, but just something that doesn’t invite puns on more or less every occasion. Plus, it seems it does not affect so much the “LeCoq” spelling: from what I’m seeing, 4Chan uses “Le” as a proper article. BTW, I took the liberty of merging the two different occurrences of “Le Coq” on this list.
 
 ## Alternative naming strategies
 
