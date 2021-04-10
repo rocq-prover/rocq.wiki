@@ -450,6 +450,8 @@ Using ACL2 convention, the name "C2" or "CC" can be considered as abbreviation o
 
 (kf) But traditionally Unix systems have `cc` symlinked to the C compiler. If the binary name changes as well this will be a problem.
 
+(unk) But wouldn't the binary name be `ccc`, short for 'CC Compiler'?
+
 ### Copa
 
 Acronym for "Coq Proof Assistant."
