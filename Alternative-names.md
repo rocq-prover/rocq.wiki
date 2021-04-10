@@ -104,6 +104,18 @@ The package and command-line tools would change name (`gallinac`, `gallinatop`, 
 
 Note: `gallinac` is a cute pun in French ("Gallinacées" is a common name for the order of [Galliformes](https://en.wikipedia.org/wiki/Galliformes)); `gallinatop` also sounds rather nice.
 
+### Coqo (pronounced "coco" or "coocoo")?
+
+Related to the above suggestion of switching to Gallina: the trailing "o" reflects that there is no formal definition of what Coq (the Proof Assistant as a whole, distinct from Gallina, Ltac, and the rest, which already have fine names) is, apart from its OCaml implementation.
+
+In English, it will probably be heard as "cocoa" as in "hot cocoa", a delicious winter beverage, or perhaps bring to mind Coco Chanel, the famous French fashion designer.
+
+Coco is a French name (or nickname, I'm not sure), so French speakers will find it familiar I suppose? Though reading below on "Koko", it sounds like it may be slang for "communist" in France as well? Would a French speaker assume it refers to communism rather than the nickname "Coco"?
+
+One possibility is to pronounce it as "Coco" when speaking English and "Coq-o" in French.
+
+Coqo as spelled still embeds "Coq" so it will probably be clear when someone reads a prior paper mentioning Coq that it is connected to what is now known as Coqo.
+
 ### Switching to Gallo?
 
 I'm (Matthieu Sozeau) not sure it is a good idea to confuse the Coq assistant with the existing Gallina language. How about we use Gallo for the assistant instead? There is an obvious confusion with the (somewhat declining eastearn britanny language)
