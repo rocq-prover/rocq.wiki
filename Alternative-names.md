@@ -797,4 +797,9 @@ Not really a good name, but it retains one other feature of the Coq, it chases t
 - 'R' for 'R'evival
 - Very close connection to the existing name
 
+### Coq8
+- Pronounced "cok-eight".
+- Refers to the current 8.* version of Coq.
+- May bump to Coq9 in the future.
+
 <!-- EOF -->
