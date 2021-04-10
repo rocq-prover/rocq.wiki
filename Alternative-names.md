@@ -269,6 +269,7 @@ forcibly fat).
 
 (Matthieu Sozeau) I wouldn't want the software to be identified with mutilated X
 
+
 ### CIC
 
 Used to be the calculus before it became the unpronouncible PCUIC.
@@ -551,6 +552,8 @@ Con is French slang for vulva. This will inevitably lead to categorical jokes ab
 ### Coqroach
 
 Apparently they can survive nuclear explosions.
+
+(Tadeusz) Just like with the Chapon proposal, this one seems to go against Marketing 101.
 
 ### Cobra
 
@@ -837,7 +840,7 @@ Contains 'egg' and 'coq' (really it's 'coque' meaning 'shell').
 
 Could mean both Coq version 9 or the new Coq.
 
-(Tadeusz) A nice idea, especially that I’ve been wondering for how long Coq is going to get stuck on 8.x. It’s a bit like with MacOS stuck for two decades on 10.x, but even Apple finally took the plunge. Renaming could be a good idea to try some changes you’ve been always thinking about yet afraid of (such as removing modules from the kernel?). To ensure that “neuf”/“n'œuf” doesn’t get dropped, you could try “Coq9” (added).
+(Tadeusz) A nice idea, especially that I’ve been wondering for how long Coq is going to stay stuck on 8.x. It’s a bit like with MacOS stuck for two decades on 10.x, but even Apple finally took the plunge. Renaming could be a good idea to try some changes you’ve been always thinking about yet afraid of (such as removing modules from the kernel?). To ensure that “neuf”/“n'œuf” doesn’t get dropped, you could try “Coq9” (added).
 
 ### Quokka
 
