@@ -822,6 +822,6 @@ Could mean both Coq version 9 or the new Coq.
 
 ### Quokka
 
-A cute marsupial indigenous to parts of Australia. It sounds a bit like "Coq", and retains a distinctive "q". In English, it's fun to say.
+A cute marsupial indigenous to parts of Australia. It sounds a bit like "Coq", and retains a distinctive "q". In English, it's fun to say. There are a couple of other software projects that use this name, though.
 
 <!-- EOF -->
