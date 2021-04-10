@@ -88,6 +88,8 @@ Disadvantages: This runs the risk of worsening the problem instead of improving 
 
 (Tadeusz): An interesting point, but I think it overestimates the familiarity with 4chan meme culture among both academics and the general public. If  one takes such objections seriously, I think that “... Formerly Known As Coq” issue is a bigger concern. Several people claimed that the goal shouldn’t be something that *can’t* be misinterpreted or abused at all, but just something that doesn’t invite puns on more or less every occasion.
 
+BTW: I took the liberty of merging the two different occurrences of “Le Coq” on this list.
+
 ## Alternative naming strategies
 
 ### Systematically using the dual Gallina / Coq
