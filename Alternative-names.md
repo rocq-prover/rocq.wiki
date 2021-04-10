@@ -458,6 +458,8 @@ Using ACL2 convention, the name "C2" or "CC" can be considered as abbreviation o
 
 (unk) But wouldn't the binary name be `ccc`, short for 'CC Compiler'?
 
+(el) As Unix is case-sensitive, it's difficult to confuse a c compiler `cc` w/ a proof assistant `CC`.
+
 ### Copa
 
 Acronym for "Coq Proof Assistant."
