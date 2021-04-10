@@ -798,7 +798,7 @@ Not really a good name, but it retains one other feature of the Coq, it chases t
 - Very close connection to the existing name
 
 ### Coq8
-- Pronounced "cok-eight".
+- Pronounced "cok-eight" in English.
 - Refers to the current 8.* version of Coq.
 - May bump to Coq9 in the future.
 
