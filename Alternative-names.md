@@ -148,6 +148,8 @@ Talia: I like this too; it's meaningful and a really easy switch to make verball
 
 (Tadeusz) Apart from the fact that it would often get referred to as “Rocq/Coq”, it paves the way for other puns such as “Rocq-hard proofs”. But it’s up to native speakers to decide if they see a problem in this.
 
+This sounds good in spoken English. "Rock" generally has good connotations of solidity and strength, the Rocquencourt connection is nice, the "Rocq" spelling is rare on Google, and there's no problem with "Rocq-hard" that I can see.
+
 ### Using the creator name's Coquand as Coq's full name
 
 Coq would be viewed as an abbreviation. This has precedent, for example in programming languages that are named after persons, such as Haskell, Pascal, Ada, etc.
