@@ -683,6 +683,7 @@ A clever respelling of Korean "꼬끼오 *Kkokkio*", an onomatopoeia for cock-a-
 (Dan) I like this name, especially the rooster connection :) Albeit I am not sure how to actually pronounce it correctly.
 
 * Alternative spelling: Coqio. This will remind Danes (and maybe other Scandinavians) of the [popular chocolate milk Cocio](https://en.wikipedia.org/wiki/Cocio)
+* (Guillaume) I have the domain name http://coq.io/ , which is also the name of a project to encode IOs in Coq (I can leave the domain name if chosen)
 
 ### Faisan / Pheasant
 
@@ -759,6 +760,8 @@ Only one letter difference from Coq.
 Similar to the CPA / Copa proposal above but as a French acronym.
 
 It's also a well-known Parisian fashion [brand](https://en.apc.fr).
+
+(Guillaume) This also means armoured personnel carrier in military jargon https://en.wikipedia.org/wiki/Armoured_personnel_carrier
 
 ### Chanticleer
 
