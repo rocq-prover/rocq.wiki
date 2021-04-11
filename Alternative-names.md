@@ -867,5 +867,8 @@ When trying to add a letter to Coq to alter the pronunciation, I found that Corq
 quite ok. I think it is similar enough to Coq and connected either to Ireland or wine bottles. After a google research I've also seen that it seems an acrononym for 
 "chaotic organized rich of qualities". 
 
+### Coquelet
+
+It's a small coq.
 
 <!-- EOF -->
