@@ -160,6 +160,9 @@ This sounds good in spoken English. "Rock" generally has good connotations of so
 
 Regarding the spelling, some native speakers reported in the Zulip chat that they’d find it confusing to pronounce. 
 
+In case one tried to read it as an acronym, here's a try: Real-world maths, Objective-camel implemented, CQ based proof assistant (where CQ would stand for the appropriate extension of Coquand/Huet's CoC).
+
+
 ### Using the creator name's Coquand as Coq's full name
 
 Coq would be viewed as an abbreviation. This has precedent, for example in programming languages that are named after persons, such as Haskell, Pascal, Ada, etc.
