@@ -517,7 +517,7 @@ A strong monster from the nethack games.
 
 https://nethackwiki.com/wiki/Cockatrice
 
-### Coqatrice 
+### Coqatrice (or Coqatrix or Coquatrix)
 
 +: Sounds pretty [powerful](https://www.thefreedictionary.com/Cocatrice).  
 +: Its relationship to Coq is nicely explained in the definition (above).  
