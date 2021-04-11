@@ -517,7 +517,7 @@ A strong monster from the nethack games.
 
 https://nethackwiki.com/wiki/Cockatrice
 
-### Coqatrice (or Coqatrix or Coquatrix)
+### Coqatrice
 
 +: Sounds pretty [powerful](https://www.thefreedictionary.com/Cocatrice).  
 +: Its relationship to Coq is nicely explained in the definition (above).  
@@ -534,9 +534,16 @@ https://en.wikipedia.org/wiki/Bruno_Coquatrix
 
 A variant of the above proposal. The monster begot by Coquand and hatched from Coq’s egg. The glance of its eye sufficeth to turn to a rocq-solid proof any living thing that standeth before it. An attempt to look at itself in the mirror (prove its own consistency) would immediately kill it though.
 
-https://fr.wikipedia.org/wiki/Cocatrix
-
+https://fr.wikipedia.org/wiki/Cocatrix  
 https://en.wikipedia.org/wiki/Cockatrice
+
+### Coqatrix
+
+The shortest version of all
+
+### Coquatrix
+
+Tadeusz' original French version
 
 ### Naming the Coq documents
 
