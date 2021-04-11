@@ -506,7 +506,7 @@ A strong monster from the nethack games.
 
 https://nethackwiki.com/wiki/Cockatrice
 
-### Coqatrice (or Coquatrix)
+### Coqatrice 
 
 +: Sounds pretty [powerful](https://www.thefreedictionary.com/Cocatrice).  
 +: Its relationship to Coq is nicely explained in the definition (above).  
@@ -516,10 +516,16 @@ https://nethackwiki.com/wiki/Cockatrice
 
 -: (Matthieu) WOW that's intense!
 
-+: (Tadeusz) I see the two minuses above as pluses. I am firmly of the opinion that it should be something that still _can_ be abbreviated to Coq. And there is nothing wrong with the name being intense. The only question is French spelling. The French wikipedia gives the following options: *cocatrix*, *coquatrix*, *caucatrix* ou *cocatrice*. “Coquatrix” is nice: not only it abbreviates to Coq, but it shares most of its part with Coquand. It can be thus understood as “the monster begot by Coquand”. The only possible confusion I see:
++: (Tadeusz) I see the two minuses above as pluses. I am firmly of the opinion that it should be something that still _can_ be abbreviated to Coq. And there is nothing wrong with the name being intense. The only question is French spelling. The French wikipedia gives the following options: *cocatrix*, *coquatrix*, *caucatrix* or *cocatrice*. “Coquatrix” is nice: not only it abbreviates to Coq, but it shares most of its part with Coquand (see below for my next proposal based on a variant of this one). The only possible confusion I see:
 
 https://en.wikipedia.org/wiki/Bruno_Coquatrix
 
+### Coquandrix
+
+A variant of the above proposal. The monster begot by Coquand and hatched from Coq’s egg. The glance of its eye sufficeth to turn to rocq-solid proof any living thing that standeth before it. Attempts to look at itself in the mirror (prove its own consistency) would immediately kill it though.
+
+https://fr.wikipedia.org/wiki/Cocatrix
+https://en.wikipedia.org/wiki/Cockatrice
 
 ### Naming the Coq documents
 
