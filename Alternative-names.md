@@ -853,4 +853,11 @@ Could mean both Coq version 9 or the new Coq.
 
 A cute marsupial indigenous to parts of Australia. It sounds a bit like "Coq", and retains a distinctive "q". In English, it's fun to say. There are a couple of other software projects that use this name, though.
 
+### Corq
+
+When trying to add a letter to Coq to alter the pronunciation, I found that Corq sounded
+quite ok. I think it is similar enough to Coq and connected either to Ireland or wine bottles. After a google research I've also seen that it seems an acrononym for 
+"chaotic organized rich of qualities". 
+
+
 <!-- EOF -->
