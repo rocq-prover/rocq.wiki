@@ -537,13 +537,13 @@ A variant of the above proposal. The monster begot by Coquand and hatched from C
 https://fr.wikipedia.org/wiki/Cocatrix  
 https://en.wikipedia.org/wiki/Cockatrice
 
-### Coqatrix
-
-The shortest version of all
-
 ### Coquatrix
 
 Tadeusz' original French version
+
+### Coqatrix
+
+The shortest version of all
 
 ### Naming the Coq documents
 
