@@ -522,9 +522,10 @@ https://en.wikipedia.org/wiki/Bruno_Coquatrix
 
 ### Coquandrix
 
-A variant of the above proposal. The monster begot by Coquand and hatched from Coq’s egg. The glance of its eye sufficeth to turn to rocq-solid proof any living thing that standeth before it. Attempts to look at itself in the mirror (prove its own consistency) would immediately kill it though.
+A variant of the above proposal. The monster begot by Coquand and hatched from Coq’s egg. The glance of its eye sufficeth to turn to a rocq-solid proof any living thing that standeth before it. An attempt to look at itself in the mirror (prove its own consistency) would immediately kill it though.
 
 https://fr.wikipedia.org/wiki/Cocatrix
+
 https://en.wikipedia.org/wiki/Cockatrice
 
 ### Naming the Coq documents
