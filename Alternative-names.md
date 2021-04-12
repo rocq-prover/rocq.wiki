@@ -162,6 +162,7 @@ Regarding the spelling, some native speakers reported in the Zulip chat that the
 
 In case one tried to read it as an acronym, here's a try: Real-world maths, Objective-camel implemented, CQ based proof assistant (where CQ would stand for the appropriate extension of Coquand/Huet's CoC).
 
+Downside: The name Rocq could be confused with the ML-family functional programming language Roc (named after the mythical bird) - https://roc-lang.org
 
 ### Using the creator name's Coquand as Coq's full name
 
