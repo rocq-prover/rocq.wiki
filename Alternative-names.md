@@ -881,4 +881,14 @@ quite ok. I think it is similar enough to Coq and connected either to Ireland or
 
 It's a small coq.
 
+### ANC
+
+ANC is not Coq
+Acronyme auto-référent, à la mode GNU (GNU is not Unix).
+
+### QED
+
+Quod Era Demonstratum.
+(see also the proposal above for CQFD)
+
 <!-- EOF -->
