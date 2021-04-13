@@ -183,6 +183,7 @@ If we really wanted we could try to make it an acronym (backronym). Open to sugg
 
 Pioneer and visionary.  Possibly the guy responsible for the mess.
 
+(Alain : Oui, on programme en Haskell et on prouve en Gérard !)
 
 ### co-Qed
 
@@ -883,12 +884,16 @@ It's a small coq.
 
 ### ANC
 
-ANC is not Coq
-Acronyme auto-référent, à la mode GNU (GNU is not Unix).
+* ANC = ANC is Not Coq
+* Acronyme auto-référent, à la mode GNU (GNU is Not Unix).
 
 ### QED
 
-Quod Era Demonstratum.
-(see also the proposal above for CQFD)
+* QED = Quod Era Demonstratum
+* (see also the proposal above for CQFD)
+
+### Descartes
+
+* En référence au grand savant, mathématicien, philosophe.
 
 <!-- EOF -->
