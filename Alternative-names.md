@@ -682,6 +682,7 @@ It sounds cool.
 - "Cog" has to do with machines.
 - "Cog" kinda sounds like Coq, and the g could evoke Gallina.
 - "Cog: A coq with a cough." (i.e., the French pronunciation of Coq when one's nose is blocked.)
+- Coq General and Interactive Theorem Opener 
 
 ### Voo (or Revoada)
 
