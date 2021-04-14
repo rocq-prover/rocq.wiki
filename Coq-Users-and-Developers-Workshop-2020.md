@@ -253,5 +253,7 @@ Discussions summaries / notes
 - [Breakout 2020/11/30 11:00 am on Tactician and Coq's API integration](BreakOut-2020-11-30-Lasse)
 - [Breakout 2020/12/01 11:00 am on Dune + Linter API for document servers](BreakOut-2020-12-01-Karl)
 - [Breakout 2020/12/01 13:00 pm on low level proof and constant internals](BreakOut-2020-12-01-envs)
+- [Breakout 2020/12/03 10:00 pm on silent Coq builds](BreakOut-2020-12-02-Ali)
+- [Breakout 2020/12/03 13:00 pm on build system problematics](BreakOut-2020-12-03-Paolo)
 - [Breakout 2020/12/03 2pm on MetaCoq](BreakOut-2020-12-03-MetaCoq)
 <!--- EOF --->

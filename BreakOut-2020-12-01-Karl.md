@@ -1,6 +1,6 @@
 Two topics discussed:
 
-Present: Gaëtan, Karl, Emilio
+**attending**: Emilio Gallego, Gaëtan Gilbert, Karl Palmskog
 
 ## Dune for Coq Projects
 

@@ -1,15 +1,21 @@
-Main problem: keeping per-plugin and per-tactic state in the summary.
+# Main problem: keeping per-plugin and per-tactic state in the summary.
 
-As of now: hack to redefine every tactic as a "side-effect" that is to say, modifying the Summary. This creates many problems.
+**attending**: Emilio Gallego, Gaëtan Gilbert, Lasse Blaauwbroek
 
-Suggestion: Keep tactic state in the evar_map
+As of now: hack to redefine every tactic as a "side-effect" that is to
+say, modifying the `Summary`. This creates many problems.
 
-First try, modify `Declare`, such that:
+Suggestion: Keep tactic state in the `evar_map`, a first-try PR would go like this:
 
-Proof.start reads from the summary and updates the evar_map with the custom state.
-add a field to `proof_object` to keep the custom state at end of proof.
-update `close_proof`and `close_delayed_proof` to put the state in the new field.
-last: update `save` and `save_lemma_proved_delayed` to push the state into summary.
++ modify `Declare`, such that:
++ `Proof.start` reads from the summary and updates the `evar_map` with
+  the custom state.
++ Add a field to `proof_object` to keep the custom
+  state at end of proof.
++ update `close_proof`and `close_delayed_proof` to put the state in
+  the new field.
++ update `save` and `save_lemma_proved_delayed` to push the state
+  into summary.
 
 Comments:
 
@@ -31,5 +37,5 @@ Qed. (* summary set to state 1', not accounting for state 1 *)
 
 EJGA: see `inject_non_pstate`
 
-Some extra discussion about comTactim, suitability of API for
+Some extra discussion about `comTactic`, suitability of API for
 multicore , incremental checking.

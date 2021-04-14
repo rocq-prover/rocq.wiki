@@ -1,6 +1,6 @@
 [Link to Gaëtan's notes](https://github.com/coq/coq/wiki/Notes-on-side-effects,-universes-and-proof-closing)
 
-present: Gaëtan, Emilio, Enrico, PMP
+**present**: Gaëtan, Emilio, Enrico, PMP
 
 We discussed how kernel environments are handled in interactive proofs.
 
