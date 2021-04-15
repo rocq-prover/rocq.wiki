@@ -900,4 +900,8 @@ It's a small coq.
 
 * En référence au grand savant, mathématicien, philosophe.
 
+### Canari
+
+Another bird, was used to point out when something was wrong in the mines, also studied for its language/song.
+
 <!-- EOF -->
