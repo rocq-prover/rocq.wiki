@@ -67,6 +67,16 @@ Disadvantages: would probably still be shortened to "Coq" in conversation, and a
 
 Hugo: note that the exact French word for "prover" is "prouveur"
 
+### Coq Proving Interactive Tool, to be pronounced "cockpit" or "the cockpit" in English
+
+Variant of the above, with possible French alternative: Coq, le Prouveur Interactif de Théorèmes. New papers referring to Coq would write "the Coq PIT".
+
+See also below Coqpit as a new name.
+
+### Coq ITP
+
+Another variant, with English pronounciation "kok'ai-ti-pi".
+
 ### Le Coq Formel
 
 Follow-up of the proposal above, but without an explicit English translation so English people also say it the same way
