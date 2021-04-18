@@ -45,7 +45,9 @@ The only advice the author of this section (Jason Gross) has to offer here is to
 
 #### The guard checker
 
-This will likely come up if you define a `Fixpoint` (or `CoFixpoint`) in proof mode, or use the `fix` or `cofix` tactics.  You can check whether or not this is your problem by inserting `Time Guarded.` before `Qed`.  If `Guarded` is slow, then this is the culpret.  A common issue is that fixpoint refolding is slow, especially on fixpoints with large bodies (see [Issue #11887](https://github.com/coq/coq/issues/11887)).  An easy first step to fixing a `Qed` that is slow due to the guard checker is to factor out the body of the fixpoint.  Instead of writing
+If your fixpoint has many arguments and no annotation which one is the structurally decreasing argument, it might take the guardedness checker a long time to figure it out by itself. If that is your problem a quick fix is to add an annotation like `{struct x}` to the end of the Fixpoint declaration where x is the relevant argument that gets smaller.
+
+Otherwise this will likely come up if you define a `Fixpoint` (or `CoFixpoint`) in proof mode, or use the `fix` or `cofix` tactics.  You can check whether or not the guard checker is your problem by inserting `Time Guarded.` before `Qed`.  If `Guarded` is slow, then this is the culprit (but even if the command is fast the guard checker might still be responsible because they behave slightly different, see [message on Zulip](https://coq.zulipchat.com/#narrow/stream/237977-Coq-users/topic/How.20to.20Debug.20slow.20QED.3F/near/234059407)).  A common issue is that fixpoint refolding is slow, especially on fixpoints with large bodies (see [Issue #11887](https://github.com/coq/coq/issues/11887)).  An easy first step to fixing a `Qed` that is slow due to the guard checker is to factor out the body of the fixpoint.  Instead of writing
 ```coq
 Fixpoint F (args : argsT) : T.
 Proof. <tactic script> Qed.
