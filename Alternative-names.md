@@ -914,7 +914,7 @@ It's a small coq.
 
 Another bird, was used to point out when something was wrong in the mines, also studied for its language/song.
 
-### Perelman
+### Grigori
 
 After Grigori Perelman
 
