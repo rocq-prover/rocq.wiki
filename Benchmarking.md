@@ -39,7 +39,7 @@ They can be set when starting the bench job.
 Choosing opam package
 ---------------------
 
-The variable `coq_opam_packages` can be set to a list of a restrict list of opam packages to bench.
+The variable `coq_opam_packages` can be set to restrict the list of opam packages to bench.
 
 Setting up new machines
 -----------------------
