@@ -918,4 +918,9 @@ Another bird, was used to point out when something was wrong in the mines, also 
 
 After Grigori Perelman
 
+### Coqret
+* Closest English and French words are "concrete" and "concret", with no bad connotations.
+* It starts with `Coq`
+* Doesn't seem to be in use
+
 <!-- EOF -->
