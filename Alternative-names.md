@@ -923,4 +923,8 @@ After Grigori Perelman
 * It starts with `Coq`
 * Doesn't seem to be in use
 
+### Fier
+
+Meaning "proud" in French. Reference to the phrase "Fier comme un coq" meaning "proud as a rooster".
+
 <!-- EOF -->
