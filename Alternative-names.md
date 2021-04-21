@@ -927,10 +927,10 @@ After Grigori Perelman
 
 Meaning "proud" in French. Reference to the phrase "Fier comme un coq" meaning "proud as a rooster".
 
-### C<sub>r</sub>o<sup>a</sup>q
-* Pays homage to L<sub>a</sub>T<sup>e</sup>X.
+### Cᵣoᵃq
+* Pays homage to LₐTᵉX.
 * Does **not** rhyme with _croak_ - I am sorry, it just doesn't. The "q" _must_ be articulated as a voiceless velar fricative (e.g., the _ch_ in _loch_) or you will not be listened to.
 * Equally and universally uncomfortable to typeset and pronounce.
-* If you have bad vision like most computer users, you will not notice the name change due to the visual acuity required to detect the additional squeezed-in letters. This is in fact the same reasoning that Leslie Lamport used when naming his tool LaTeX after Tex. The results speak for themselves, and soon C<sub>r</sub>o<sup>a</sup>q will be as successful as L<sub>a</sub>T<sup>e</sup>X.
+* If you have bad vision like most computer users, you will not notice the name change due to the visual acuity required to detect the additional squeezed-in letters. This is in fact the same reasoning that Leslie Lamport used when naming his tool LaTeX after Tex. The results speak for themselves, and soon Cᵣoᵃq will be as successful as LₐTᵉX.
 
 <!-- EOF -->
