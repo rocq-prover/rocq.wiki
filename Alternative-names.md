@@ -658,6 +658,9 @@ Drawback: peeping tom means voyeur. I hope no coq user is called tom / thomas.
 
 Drawback: "peep" also has a strong sexual connotation in French. Should really be avoided.
 
+### Penis
+Removes the ambiguity of "cock" or "dick", and simply makes the reference to male genitalia explicit.
+
 ### De Rigueur
 - Sounds like "rigor".  You could drop the "De", my French isn't good enough to know if that makes any sense or not.
 - Suggests formalization should obviously be used.
