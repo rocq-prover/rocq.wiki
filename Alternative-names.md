@@ -933,4 +933,8 @@ Meaning "proud" in French. Reference to the phrase "Fier comme un coq" meaning "
 * Equally and universally uncomfortable to typeset and pronounce.
 * If you have bad vision like most computer users, you will not notice the name change due to the visual acuity required to detect the additional squeezed-in letters. This is in fact the same reasoning that Leslie Lamport used when naming his tool LaTeX after Tex. The results speak for themselves, and soon Cᵣoᵃq will be as successful as LₐTᵉX.
 
+### Coquette
+
+Self-justifying.
+
 <!-- EOF -->
