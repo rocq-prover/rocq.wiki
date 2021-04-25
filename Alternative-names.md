@@ -937,4 +937,8 @@ Meaning "proud" in French. Reference to the phrase "Fier comme un coq" meaning "
 
 Self-justifying.
 
+### Croquette
+
+Because the experience is delicious.
+
 <!-- EOF -->
