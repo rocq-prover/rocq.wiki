@@ -67,6 +67,8 @@ Disadvantages: would probably still be shortened to "Coq" in conversation, and a
 
 Hugo: note that the exact French word for "prover" is "prouveur"
 
+Endgame: I don't really work with Coq, so my opinion isn't worth much. But I like that Le Prouveur Coq respects the French heritage. As an Anglophone who butchers every language, I'd probably just call it "LPC" ("ell pee see").
+
 ### Coq Proving Interactive Tool, to be pronounced "cockpit" or "the cockpit" in English
 
 Variant of the above, with possible French alternative: Coq, le Prouveur Interactif de Théorèmes. New papers referring to Coq would write "the Coq PIT".
@@ -221,6 +223,10 @@ But Paolo Torrini’s suggestion to use “Roost” sounds better.
 (Tadeusz) Yes, and this proposal is actually discussed below. I rather like it. Unlike the “X (Formerly Known As Coq)” approach, it tackles the problem head-on.
 
 (Rebane) I'm not a native English speaker, but to me “Roost” sounds too close to the Rust programming language to cause occasional mix-ups.
+
+#### "Chook"
+
+"Chook" is Australian slang for a chicken, and might be close enough to Coq by being a similar animal.
 
 ### Gallus
 
