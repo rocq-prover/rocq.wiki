@@ -66,7 +66,7 @@ tactic. { easy. }
 tactic. { easy. }
 auto.
 ```
-If you use ssreflect, the `//` operator can be used to get rid of trivial goals, and the `;last by` and `;fist by` tactical to close side conditions. Example
+If you use ssreflect, the `//` operator can be used to get rid of trivial goals, and the `;last by` and `;fist by` tactical to close side conditions. Example:
 ```
 tactic => //.
 rewrite rule1 rule2 //.
