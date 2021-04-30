@@ -951,4 +951,9 @@ Because the experience is delicious.
 
 Alouette (a lark, a nice bird) + Huet
 
+### Jacana
+* Another [rooster-like bird](https://en.wikipedia.org/wiki/Jacanidae) 🐔
+* The French pronunciation is close to the English one
+* I don't know if there are any negative connotations in French or English
+
 <!-- EOF -->
