@@ -10,7 +10,7 @@ There are different kinds of anti-patterns including (but not limited to):
 
 ### Too much syntactic sugar
 Overuse of syntactic sugar via `Notation`, `Coercion`, `Class/Instance`, `Implicit Insertion` can lead to an incomprehensible proof state.
-A common issue is that verbatim automatization (e.g. `lia`) gets stuck on notationally equal (and possibly convertible) terms which are syntactically different.
+A common issue is that verbatim automation (e.g. `lia`) gets stuck on notationally equal (and possibly convertible) terms which are syntactically different.
 Troubleshooting in presence of too much heuristic syntactic sugar can be laborious.
 
 # Module structure anti-patterns
@@ -20,7 +20,7 @@ It is disadvantageous to put definitions, auxiliary tactics, auxiliary lemmas, a
 
 For example see [List.v](https://coq.inria.fr/library/Coq.Lists.List.html).
 Say another module just requires the head/tail functions on lists.
-Unfortunately, `Require List` will also introduce into the environment facts/hints/tactics for lists, and transitively facts/hints/tactics for natural numbers, setoids, etc... This quickly results in unpredictable automatization (e.g. `auto`) behavior.
+Unfortunately, `Require List` will also introduce into the environment facts/hints/tactics for lists, and transitively facts/hints/tactics for natural numbers, setoids, etc... This quickly results in unpredictable automation (e.g. `auto`) behavior.
 Another downside is that the compilation of said module cannot happen in parallel with the unwanted dependencies.
 
 For a better layout see *Relations* in [Coq Standard Library](https://coq.inria.fr/library/index.html).
@@ -77,10 +77,10 @@ Consider the proof script `inversion H. apply H0. rewrite H1. exact (H2 H3)`, wh
 Not only is such a proof script hard to read, it also is quite likely to break if the naming heuristics are changed/improved.
 Generally, it is a good idea to use proper, manually assigned names.
 
-### Non-monotone automatization
+### Non-monotone automation
 Consider the proof script `tactic; try lia. tactic'.`, where `tactic` creates five subgoals, the first four of which are solved by `lia` and one by `tactic'`.
-If the automatization tactic `lia` gets stronger (and solves all five subgoals), then such a proof script will break.
-It is often a good idea write proof scripts that continue to function with stronger automatization.
+If the automation tactic `lia` gets stronger (and solves all five subgoals), then such a proof script will break.
+It is often a good idea write proof scripts that continue to function with stronger automation.
 For example `tactic; (lia + tactic').`, `tactic; [lia ..| tactic'].`, or by manual goal selection.
 
 Particularly bad offenders are `tactic; auto with arith. tactic'.` and `tactic; intuition. tactic'.`
