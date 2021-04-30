@@ -23,9 +23,10 @@ This FAQ is the sum of the questions that came to mind as we developed proofs in
 12. [Publishing Tools](Publishing-Tools)
 13. [CoqIde](CoqIde)
 14. [Extraction](Extraction)
-15. [Glossary](Glossary)
-16. [Troubleshooting](Troubleshooting)
-17. [More questions](#more-questions)
+15. [Anti-patterns](Anti-patterns)
+16. [Glossary](Glossary)
+17. [Troubleshooting](Troubleshooting)
+18. [More questions](#more-questions)
 
 # More questions
 
