@@ -947,6 +947,8 @@ Self-justifying.
 
 Because the experience is delicious.
 
+Théo W: As a French speaker, I think the first thing that comes to mind is dog/cat food, or a dog's name.
+
 ### Aluet
 
 Alouette (a lark, a nice bird) + Huet
