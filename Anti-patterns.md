@@ -13,6 +13,12 @@ Overuse of syntactic sugar via `Notation`, `Coercion`, `Class/Instance`, `Implic
 A common issue is that verbatim automation (e.g. `lia`) gets stuck on notationally equal (and possibly convertible) terms which are syntactically different.
 Troubleshooting in presence of too much heuristic syntactic sugar can be laborious.
 
+### Overpopulated `core` hint database
+It is unfavorable to put every `Hint` (especially domain-specific ones) globally into the `core` hint database.
+Also, `Hint Extern` with no pattern (or a too general pattern) in `core` can cause slowdowns.
+Consider that global hints in `core` are loaded on (transitive) `Require` and decrease `auto`/`eauto` predictability/reliability.
+Instead, a good idea is partition domain-specific hints into separate, domain-specific hint databases.
+
 # Module structure anti-patterns
 
 ### One-big-file approach
