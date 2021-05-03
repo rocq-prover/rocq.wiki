@@ -2,9 +2,18 @@ Coq provides a plethora of approaches to formalization.
 However, some design patterns are less concise, intelligible, robust, or maintainable than others.
 Such **anti-patterns** often overcomplicate proof scripts, commonly break with Coq updates, and are greatly discouraged.
 There are different kinds of anti-patterns including (but not limited to): 
-- specification
-- module structure
-- proof structure
+- [Specification](#Specification-anti-patterns)
+  - [Too much syntactic sugar](#Too-much-syntactic-sugar)
+  - [Overpopulated `core` hint database](#Overpopulated-core-hint-database)
+- [Module structure](#Module-structure-anti-patterns)
+  - [One-big-file approach](#One-big-file-approach)
+  - [Unscoped global top-level notations](#Unscoped-global-top-level-notations)
+- [Proof structure](#Proof-structure-anti-patterns)
+  - [Linear multi-goal proofs](#Linear-multi-goal-proofs)
+  - [Overnesting bullets](#Overnesting-bullets)
+  - [No names](#No-names)
+  - [Non-monotone automation](#Non-monotone-automation)
+
 
 # Specification anti-patterns
 
