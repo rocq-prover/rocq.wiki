@@ -9,8 +9,8 @@ As a consequence, the extraction might need to perform a **renaming**. And this 
 ## Monolithic renaming ##
 
 The historical approach was simply to (un)capitalize as needed, and in case of clash with a keyword or previous name, to insert or increase a numeral postfix at the end of the name, e.g. `f` to `f0`, or `f1` if `f0` is already used, etc. This approach is still used in the so-called "monolithic" extraction (**Recursive Extraction** or **Extraction "file"**) when no inner modules or functors are involved. In this case, the extracted code is a simple sequence of definitions, whose names haven't already been used before.
-    -   Pros: the generated names are close to their Coq counterparts and almost of the same length.
-    -   Cons: we cannot easily predict whether some name `f` will become `f`, `f0` or `f27`, since this depends on the "context" of `f` after extraction, e.g. the amount of other `f` constants in other libraries that will be incorporated in the extracted code. In particular, this method cannot be used for extracting modules with signatures : there would be no guarantee that a name is translated similarly in the implementation and in the signature.
+-   Pros: the generated names are close to their Coq counterparts and almost of the same length.
+-   Cons: we cannot easily predict whether some name `f` will become `f`, `f0` or `f27`, since this depends on the "context" of `f` after extraction, e.g. the amount of other `f` constants in other libraries that will be incorporated in the extracted code. In particular, this method cannot be used for extracting modules with signatures : there would be no guarantee that a name is translated similarly in the implementation and in the signature.
 
 ## Modular renaming ##
 
