@@ -958,4 +958,10 @@ Alouette (a lark, a nice bird) + Huet
 * The French pronunciation is close to the English one
 * I don't know if there are any negative connotations in French or English
 
+### Croque
+* Rhymes with Coq
+* Preserves French heritage of project
+* Has fun sandwich connotations (croque monsieur/madame) - good for logos?
+* No known negative connotations as a native English speaker
+
 <!-- EOF -->
