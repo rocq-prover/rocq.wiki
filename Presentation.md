@@ -21,7 +21,7 @@ Coq comes with decision and semi-decision procedures (propositional calculus, Pr
 
 ### What are the other theorem provers?
 
-Many other theorem provers are available for use nowadays. Isabelle, HOL, HOL Light, Lego, Nuprl, PVS are examples of provers that are fairly similar to Coq by the way they interact with the user. Other relatives of Coq are ACL2, Agda/Alfa, Twelf, Kiv, Mizar, NqThm, Omega...
+Many other theorem provers are available for use nowadays. Lean, Isabelle, HOL, HOL Light, Lego, Nuprl, PVS are examples of provers that are fairly similar to Coq by the way they interact with the user. Other relatives of Coq are  Agda/Alfa, Idris, Twelf, F*, ACL2, Kiv, Mizar, NqThm, Omega...
 
 ###  What do I have to trust when I see a proof checked by Coq?
 
