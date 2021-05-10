@@ -968,4 +968,10 @@ Alouette (a lark, a nice bird) + Huet
 
 Linked with the rooster's sing
 
+### ≡quival / Equival
+* Short for équivalent/equivalent
+* Refers to mathematics
+* Doesn't seem to have any inappropriate connotations or conflicting meanings.
+* Doesn't seem to be in use
+
 <!-- EOF -->
