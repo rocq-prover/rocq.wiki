@@ -7,6 +7,11 @@ to create it by duplicating a previous one and adding your topics there.
 For last-minute details about who will be available for a call or whether a call will be postponed, see
 [Zulip](https://coq.zulipchat.com/#narrow/stream/237656-Coq-devs.20.26.20plugin.20devs/topic/Coq.20Call).
 
+### Joining the call
+
+Lately, we have been using https://rdv2.rendez-vous.renater.fr/coq-call. Check on the top of the page for the current call for most up-to-date information.
+
+
 List of Calls:
 --------------
 
@@ -79,8 +84,3 @@ Format for the page is `YYYY-MM-DD.md`:
 - [Coq-Call-2019-10-16](Coq-Call-2019-10-16)
 - [Coq-Call-2019-09-25](Coq-Call-2019-09-25)
 - [Coq-Call-2019-09-18](Coq-Call-2019-09-18)
-
-Joining the call:
------------------
-
-Lately, we have been using https://rdv2.rendez-vous.renater.fr/coq-call. Check on the top of the page for the current call for most up-to-date information.
