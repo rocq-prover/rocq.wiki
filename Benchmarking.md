@@ -52,7 +52,7 @@ see https://docs.gitlab.com/runner/register/#linux
 # perl and gmp for zarith
 # lua for timelog2html (NB it wants 5.1 specifically at time of writing this, see shebang)
 # m4, autoconf and automake for hott and others
-# jq for fiat-crypto
+# jq for fiat-crypto and zulip posting
 sudo apt-get install -y curl opam time linux-perf perl libgmp-dev lua5.1 m4 automake autoconf jq
 
 sudo bash -c 'echo -1 > /proc/sys/kernel/perf_event_paranoid'
