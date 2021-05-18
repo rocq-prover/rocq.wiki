@@ -110,6 +110,10 @@ Disadvantages: This runs the risk of worsening the problem instead of improving 
 
 Other disadvantage: Adding "Le" in front of something is a very non-French way of making something sound French, why not add "baguette" to be even more cliché?
 
+### P/Coq (pronounced peacock)
+could be interpreted as "proving with Coq", "proofs in Coq" or similar.
+This would keep the original name while suggesting a (hopefully) nonoffensive pronounciation.
+
 ## Alternative naming strategies
 
 ### Systematically using the dual Gallina / Coq
