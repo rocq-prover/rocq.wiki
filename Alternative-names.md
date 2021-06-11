@@ -975,5 +975,10 @@ Reason for discarding: it's an almost-homonym of "croak", which is slang for "di
 Reason for discarding: (Dmitry Borzov) Reason language already [exists](https://reasonml.github.io/)
 
 ## Late ideas
+### Poulet
+* Bonus point: Keeps the French heritage: will confuse Americans on correct pronunciation. French speakers will thus be able to point out it's pronounced "pouleh" not "poulette".
+* No known negative connotations as a native English speaker.
+* Literally means "chicken" in French, whereas Coq means "rooster".
+* Has the slang meaning of "cop" in French, and, indeed, this reflects the experience of the proof assistant as some kind of gatekeeper or police force stopping bad proofs from being accepted.
 
 <!-- EOF -->
