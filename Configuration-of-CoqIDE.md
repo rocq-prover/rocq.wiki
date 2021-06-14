@@ -35,6 +35,8 @@ Configuring the alternative set of bindings
 
 (3) Edit the file `coqiderc` and make the following change:
 
+|       |     |
+|-------|-----|
 |before | `modifier_for_navigation = "<Control>" ` |
 |after  | `modifier_for_navigation = "" ` |
 
