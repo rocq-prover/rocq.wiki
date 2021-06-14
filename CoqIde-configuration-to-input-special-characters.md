@@ -1,5 +1,9 @@
 (Part of [[the Coq FAQ]])
 
+NOTE: CoqIDE now offers builtin support for non-ASCII characters, superseeding most of the contents of this page.
+
+See [[https://coq.inria.fr/refman/practical-tools/coqide.html#using-unicode-symbols]]
+
 ### What is CoqIde?
 
 CoqIde is a GTK-based GUI for Coq.
