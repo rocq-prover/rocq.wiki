@@ -981,4 +981,11 @@ Reason for discarding: (Dmitry Borzov) Reason language already [exists](https://
 * Literally means "chicken" in French, whereas Coq means "rooster".
 * Has the slang meaning of "cop" in French, and, indeed, this reflects the experience of the proof assistant as some kind of gatekeeper or police force stopping bad proofs from being accepted.
 
+### Coprover
+* Wouldn't that be a great name for a proof-assistant?
+* Which keeps the first two of three letters of coq!
+* Bonus: contains the word 'cop' as a truth-gatekeeper
+* Bonus: not an acronym with multiple potentially dangerous meanings
+* Bonus: not reserved in the Wipo brand database
+
 <!-- EOF -->
