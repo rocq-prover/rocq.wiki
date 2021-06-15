@@ -990,7 +990,7 @@ Reason for discarding: (Dmitry Borzov) Reason language already [exists](https://
 
 ### Hasch
 * Coq in French slang means cocaine. Hasch means in Englisch hashish, which is also some substance that makes you addictive.
-* Hasch in French also means hashish. There is song "Dans mon H.L.M." by Renaud Pierre Manuel Séchan, wher it says: "La fille du huitieme, le hasch elle aime" 
+* There is this song "Dans mon H.L.M." by Renaud Pierre Manuel Séchan, where it says: "La fille du huitieme, le hasch elle aime" 
 * Hasch has some resemblance to hash, which is also used in computer science a lot and therefore would stick well in people's minds.
 
 <!-- EOF -->
