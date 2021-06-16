@@ -993,4 +993,8 @@ Reason for discarding: (Dmitry Borzov) Reason language already [exists](https://
 * There is this song "Dans mon H.L.M." by Renaud Pierre Manuel Séchan, where it says: "La fille du huitieme, le hasch elle aime" 
 * Hasch has some resemblance to hash, which is also used in computer science a lot and therefore would stick well in people's minds.
 
+### Coq
+The name is entirely unproblematic, it just needs clarification: a warning should be added for english speaking people who, for the life of them, couldn't understand that certain words from a different culture just don't mean what *they* think they mean. This should be supplemented by the advice to
+* A) grow up.
+* B) not use this software.
 <!-- EOF -->
