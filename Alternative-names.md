@@ -1,4 +1,4 @@
-**Important note: if you had never heard of Coq before reading the article on theregister.com, then your opinion on this matter is not relevant to us. Please don't interfere, thank you very much!**
+**Important note: if you had never heard of Coq before reading the article on theregister.com, then your opinion on this matter is probably not relevant to us. Please consider staying out of this process, thank you very much!**
 
 The name Coq comes from the French word for rooster, CoC (the Calculus of Constructions) and Thierry Coquand, one of the initial authors of Coq. But it is also close to the word "cock" which has a slang meaning that some English speakers consider offensive (it also means a male bird or the firing lever in a gun). This similarity has already led to some women turning away from Coq and others getting harassed when they said they were working on Coq. It also makes some English conversations about Coq with lay persons simply more difficult.
 
@@ -119,6 +119,8 @@ Since it was already said that Coq was named after Coquand.
 This has precedent, for example in programming languages that are named after persons, such as Haskell, Pascal, Ada, etc.
 
 Talia: I really like this. The only slightly weird thing about it is that he is alive, which makes it maybe a bit awkward. But maybe not; I think naming theorems and algorithms after people often happens while they are still alive.
+
+Disadvantage: anglophone outsiders who have never heard of Coq and Coquand can mispronounce "Coquand" as "Coq and", which has led to several commenters on theregister.com joking with "Coquand Balls". Nevertheless, this would still avoid the main issue with the current name which occurs when outsiders *hear* someone talk to them about Coq (as long as the person talking knows how to pronunce "Coquand" correctly).
 
 #### co-Qed
 
