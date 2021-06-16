@@ -1,3 +1,5 @@
+**Important note: if you had never heard of Coq before reading the article on theregister.com, then your opinion on this matter is not relevant to us. Please don't interfere, thank you very much!**
+
 The name Coq comes from the French word for rooster, CoC (the Calculus of Constructions) and Thierry Coquand, one of the initial authors of Coq. But it is also close to the word "cock" which has a slang meaning that some English speakers consider offensive (it also means a male bird or the firing lever in a gun). This similarity has already led to some women turning away from Coq and others getting harassed when they said they were working on Coq. It also makes some English conversations about Coq with lay persons simply more difficult.
 
 This page was created to collect ideas for alternative names or alternative pronunciation strategies. We intend to run a survey of the Coq community to see what its members would think of the proposed alternatives. The existence of this page is not yet a commitment toward a renaming. This will all depend on the community feedback (especially with the survey).
@@ -993,8 +995,4 @@ Reason for discarding: (Dmitry Borzov) Reason language already [exists](https://
 * There is this song "Dans mon H.L.M." by Renaud Pierre Manuel Séchan, where it says: "La fille du huitieme, le hasch elle aime" 
 * Hasch has some resemblance to hash, which is also used in computer science a lot and therefore would stick well in people's minds.
 
-### Coq
-The name is entirely unproblematic, it just needs clarification: a warning should be added for english speaking people who, for the life of them, couldn't understand that certain words from a different culture just don't mean what *they* think they mean. This should be supplemented by the advice to
-* A) grow up.
-* B) not use this software.
 <!-- EOF -->
