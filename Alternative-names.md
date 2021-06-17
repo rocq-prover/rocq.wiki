@@ -613,6 +613,8 @@ Like GNU, this can be viewed as a recursive acronym: CIC is Coq
 
 Reason for discarding: This is not a great name for a Russian speaker: it sounds like "коки" which has a slang meaning "testicles". (Anton Trunov)
 
+I would disagree with discarding the proposal based on the Russian slang point. The word seems to be used extremely infrequently and enjoyed its limited popularity in 80s-90s and 00s, then waned completely. I did not know this interpretation as a native speaker, and quick survey of my contacts (age 20-40) from Belarus and Russia revealed that they didn't know it either, or encountered it in old books or from their grandparents. It's safe to say that this interpretation will not be the first, second or even third association for the vast majority of Russian speaking folks. It is therefore unwise to discard this proposal due to mere existence of such interpretation. I believe that **coqi** is a terrific name due to its simplicity and closeness to the original. I suggest that the decision be amended. (AK)
+
 small shift, still a joke.
 
 Talia: My advisor (Dan Grossman) notes this can be pronounced "cookie" in English which is really cute.
