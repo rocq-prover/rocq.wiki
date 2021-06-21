@@ -93,6 +93,8 @@ Consider the proof script `inversion H. apply H0. rewrite H1. exact (H2 H3)`, wh
 Not only is such a proof script hard to read, it also is quite likely to break if the naming heuristics are changed/improved.
 Generally, it is a good idea to use proper, manually assigned names.
 
+It might still be interesting to use such tactics as `inversion`, only then the following proof script should not *assume* the name of the generated hypotheses. Instead one can use tactics that do not require to mention the names such as `assumption` or more complex constructions using `lazymatch goal` for instance.
+
 ### Non-monotone automation
 Consider the proof script `tactic; try lia. tactic'.`, where `tactic` creates five subgoals, the first four of which are solved by `lia` and one by `tactic'`.
 If the automation tactic `lia` gets stronger (and solves all five subgoals), then such a proof script will break.
