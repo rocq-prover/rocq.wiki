@@ -10,7 +10,7 @@ There are different kinds of anti-patterns including (but not limited to):
   - [Unscoped global top-level notations](#Unscoped-global-top-level-notations)
 - [Proof structure](#Proof-structure-anti-patterns)
   - [Linear multi-goal proofs](#Linear-multi-goal-proofs)
-  - [Overnesting bullets](#Overnesting-bullets)
+  - [Over-nesting bullets](#Over-nesting-bullets)
   - [No names](#No-names)
   - [Non-monotone automation](#Non-monotone-automation)
 
@@ -55,7 +55,7 @@ Second, if `auto` gets stronger (which is part of `intuition`), then possibly th
 
 Instead, a good idea is to use [bullets](https://coq.inria.fr/distrib/current/refman/proofs/writing-proofs/proof-mode.html#bullets).
 
-### Overnesting bullets
+### Over-nesting bullets
 Consider the following proof script where `tactic` creates two subgoals of which the first one is easy to show
 ```
 tactic.
@@ -86,6 +86,21 @@ If you use ssreflect, the `//` operator can be used to get rid of trivial goals,
 tactic => //.
 rewrite rule1 rule2 //.
 tactic; last by tactic.
+```
+
+Another approach, rather than separating *easy* from *complex* goals, would be to separate the main matter and the side conditions. Only the main matters is chained using bullets and the side conditions are handled using goal selectors.
+```coq
+intros x y z.
+split.
+- assert (h : True -> x = y).
+  { (* ... *) }
+  rewrite h. 2: auto.
+  rewrite lemma_with_complex_side_condition.
+  2:{
+    (* complex proof *)
+  }
+  reflexivity. (* simpler than the side condition, but the main matter, what the reader cares about *)
+- auto.
 ```
 
 ### Using semicolons when they are not necessary
