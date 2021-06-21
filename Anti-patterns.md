@@ -117,7 +117,7 @@ Consider the proof script `inversion H. apply H0. rewrite H1. exact (H2 H3)`, wh
 Not only is such a proof script hard to read, it also is quite likely to break if the naming heuristics are changed/improved.
 Generally, it is a good idea to use proper, manually assigned names.
 
-It might still be interesting to use such tactics as `inversion`, only then the following proof script should not *assume* the name of the generated hypotheses. Instead one can use tactics that do not require to mention the names such as `assumption` or more complex constructions using `lazymatch goal` for instance.
+It might still be interesting to use such tactics as `inversion`, only then the following proof script should not *assume* the name of the generated hypotheses. Instead one can use tactics that do not require to mention the names such as `assumption` or more complex constructions using `lazymatch goal` for instance. Alternatively, similar to other tactics the `inversion` tactic [allows specifying explicit names to be generated](https://coq.github.io/doc/v8.13/refman/proof-engine/tactics.html#coq:tacv.inversion) using `inversion ... as [ ... | ... ]`.
 
 ### Non-monotone automation
 Consider the proof script `tactic; try lia. tactic'.`, where `tactic` creates five subgoals, the first four of which are solved by `lia` and one by `tactic'`.
