@@ -1,3 +1,4 @@
+```coq
     Require Image.
     Require Import List.
     Set Implicit Arguments.
@@ -137,3 +138,4 @@
     destruct (FinInjectionInjection H).
     firstorder.
     Qed.
+```
