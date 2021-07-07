@@ -31,7 +31,7 @@ Coq official resources
 Coq informal resources
 ======================
 
-- IRC channel: `irc://irc.freenode.net/#coq`
+- IRC channel: `irc://irc.libera.chat/#coq`
 - [Sub-reddit](https://www.reddit.com/r/Coq/)
 - [Stack Overflow tag](https://stackoverflow.com/questions/tagged/coq)
 
