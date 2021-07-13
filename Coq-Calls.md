@@ -16,6 +16,7 @@ List of Calls:
 --------------
 
 Format for the page is `YYYY-MM-DD.md`:
+- [Coq-Call-2021-xx-xx](Coq-Call-Next) (Next Call to happen after the summer holidays)
 - [Coq-Call-2021-07-13](Coq-Call-2021-07-13) (NB: the date is not a typo, this is on Tuesday as the 14th is a French holiday)
 - [Coq-Call-2021-07-07](Coq-Call-2021-07-07)
 - [Coq-Call-2021-06-30](Coq-Call-2021-06-30)
