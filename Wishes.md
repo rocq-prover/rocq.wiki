@@ -146,7 +146,7 @@ Prune the proof terms produced by tauto/intuition/omega (by removal of unnecessa
 Unification
 -----------
 
-See [UnificationProblems](../UnificationProblems).
+See [UnificationProblems](https://github.com/coq/coq/wiki/UnificationProblems).
 
 Inversion combined with recursion
 ---------------------------------
