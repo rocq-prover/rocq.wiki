@@ -11,5 +11,6 @@
 - [Coq *weekly* Calls](Coq-Calls)
 - [Coq *monthly* Working Groups](Coq-Working-Groups)
 - [Coq *yearly* Users and Developers Workshops](CoqImplementorsWorkshop)
+- [Release Plan](Release-Plan)
 
 <!-- newlines are nice for git diff -->
