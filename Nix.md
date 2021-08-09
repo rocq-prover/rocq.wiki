@@ -27,7 +27,8 @@ nix-shell -p coq coqPackages.bignums
 
 ## Coq Nix Toolbox
 
-A Nix toolbox is available at https://github.com/coq-community/coq-nix-toolbox to simplify setting up a project for use with Nix and generating CI configuration files. See the documentation on this repository to learn more.
+A Nix toolbox is available at https://github.com/coq-community/coq-nix-toolbox to simplify setting up a project for use with Nix and generating CI configuration files. See the documentation on this repository to learn more. See also:
+<https://github.com/coq-community/manifesto/wiki/Continuous-Integration-with-Nix>.
 
 Thanks to this toolbox, it is easy to test the current development version of Coq:
 
