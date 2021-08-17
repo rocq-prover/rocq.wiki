@@ -999,4 +999,8 @@ Reason for discarding: (Dmitry Borzov) Reason language already [exists](https://
 * There is this song "Dans mon H.L.M." by Renaud Pierre Manuel Séchan, where it says: "La fille du huitieme, le hasch elle aime" 
 * Hasch has some resemblance to hash, which is also used in computer science a lot and therefore would stick well in people's minds.
 
+### Coqu
+* Very short extension of existing name, but new name doesn't resemble any "difficult" words in English
+
+
 <!-- EOF -->
