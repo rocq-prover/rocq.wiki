@@ -1002,5 +1002,7 @@ Reason for discarding: (Dmitry Borzov) Reason language already [exists](https://
 ### Coqu
 * Very short extension of existing name, but new name doesn't resemble any "difficult" words in English
 
+Reason for discarding (same as co-Q): In French, it sounds close to "cocu" which is a deceived husband.
+
 
 <!-- EOF -->
