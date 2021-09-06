@@ -33,13 +33,13 @@ A Nix toolbox is available at https://github.com/coq-community/coq-nix-toolbox t
 Thanks to this toolbox, it is easy to test the current development version of Coq:
 
 ```
-nix-shell https://coq.inria.fr/nix/toolbox --argstr job coq --arg override '{coq = "master";}'
+nix-shell https://coq.inria.fr/nix/toolbox --arg override '{coq = "master";}'
 ```
 
 or even the version in an open PR:
 
 ```
-nix-shell https://coq.inria.fr/nix/toolbox --argstr job coq --arg override '{coq = "#NNNNN";}'
+nix-shell https://coq.inria.fr/nix/toolbox --arg override '{coq = "#NNNNN";}'
 ```
 
 [Nix]: https://nixos.org/nix/
