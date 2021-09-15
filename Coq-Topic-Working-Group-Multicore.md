@@ -2,7 +2,6 @@
 - bugs: https://github.com/ocaml-multicore/ocaml-multicore/issues/646
 
 - functional / thread-safe handling of state
-- porting vm / native to the multicore / OCaml 5.0 runtime
 
 - https://github.com/ocaml-multicore/multicore-opam#install-multicore-ocaml
 - https://github.com/ocaml-multicore/ocaml-multicore/
@@ -12,3 +11,10 @@
 
 - sandmark link?
 
+- porting vm / native to the multicore / OCaml 5.0 runtime
+  what are the limitations?
+
+  + should we split the vm to its own lib, so we can provide fallbacks
+    linking wise?
+
+  + what's a strategy to port?
