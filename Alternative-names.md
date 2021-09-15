@@ -6,6 +6,8 @@ This page was created to collect ideas for alternative names or alternative pron
 
 The ideation phase is now over, but if you still want to add to this page, do it in the "Late ideas" section.
 
+The page https://github.com/coq/coq/wiki/Implications-of-changing-the-name gathers expected implications of changing the name.
+
 # Proposals that are still under consideration
 
 ## Proposals that would not require changing the name of the tools (coqtop, coqc, etc.)
