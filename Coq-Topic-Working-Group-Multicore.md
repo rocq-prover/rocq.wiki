@@ -40,30 +40,22 @@ The primary goals are:
 
     Alloc_small needs some more parameters, not sure. Do we have bug
     for that in Coq already?
-
   - `native  seems more complex:
     + set_tag: PMP "easy" to solve
     + naked_pointers: No current solution
-
   - PMP proposes to target "malfunction" as FL
 
 #### How can Coq profit from threads?
 
   - Could we delay QED?
-
     + what does the kernel w.r.t. universes constraints?
     + measure time spent in QED
     + seems not easy right now, kernel checking 100% sequential
-
   - https://github.com/ppedrot/coq/tree/no-opaque-transitive-univs
-
   - maybe use heuristics w.r.t. similar to STM?
-
   - GG: make other tools to profit from multicore, for example coqdep
-
   - Qed annotations?
     => Emilio doesn't like annotations.
-
   - hashconsing et multicore? Weak hash table, how would it work?
     => Coq timings, fig 4 and 5
        https://kcsrk.info/papers/retro-concurrency_pldi_21.pdf
@@ -73,12 +65,9 @@ The primary goals are:
 
   - branch at
     https://github.com/ppedrot/coq/tree/move-opaque-out-of-kernel
-
   - problem is how to design the API, so it is still "safe"
-
   - at some point we need some safe async programming paradigm, let it
     be algebraic effects, monads, or anything else; hard choice to
     make, and pervades the system
-
   - in general technical debt is a problem, maybe we should take Coq
     9.0 more seriously?
