@@ -1007,5 +1007,7 @@ Reason for discarding: (Dmitry Borzov) Reason language already [exists](https://
 
 Reason for discarding (same as co-Q): In French, it sounds close to "cocu" which is a deceived husband.
 
+### Gestalt 
+* Because the organized whole is truly greater than the sum of its individual...libraries, contributors, plugins...   
 
 <!-- EOF -->
