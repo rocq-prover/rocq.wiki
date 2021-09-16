@@ -1008,6 +1008,7 @@ Reason for discarding: (Dmitry Borzov) Reason language already [exists](https://
 Reason for discarding (same as co-Q): In French, it sounds close to "cocu" which is a deceived husband.
 
 ### Gestalt 
-* Because the organized whole is truly greater than the sum of its individual...libraries, contributors, plugins...   
+* Because the organized whole is truly greater than the sum of its individual...libraries, contributors, plugins...
+* As a woman I'm tired of saying Coq in work settings; Gestalt won't become slang anytime soon.    
 
 <!-- EOF -->
