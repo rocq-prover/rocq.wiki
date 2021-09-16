@@ -1009,6 +1009,5 @@ Reason for discarding (same as co-Q): In French, it sounds close to "cocu" which
 
 ### Gestalt 
 * Because the organized whole is truly greater than the sum of its individual...libraries, contributors, plugins...
-* (Ariel Kellison) I'm tired of saying Coq in work settings; Gestalt won't become slang anytime soon.    
 
 <!-- EOF -->
