@@ -1,5 +1,7 @@
 Guillaume Melquiond is the release manager for 8.14.
 
+The following issue can be used to track the release process: https://github.com/coq/coq/issues/14893
+
 ## Schedule
 
 - Branching date / feature freeze: May 31th, 2021
