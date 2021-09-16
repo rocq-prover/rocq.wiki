@@ -945,6 +945,8 @@ Reason for discarding: Sounds like 'toque' (Dutch word for jockstrap)
 
 Reason for discarding: sounds like "cocard" in French.
 
+(Martin Bodin) It’s actually how we named our Coq formalisation of the R programming language, but I guess we can easily update this name too if it’s any trouble.
+
 ### Quokka
 
 A cute marsupial indigenous to parts of Australia. It sounds a bit like "Coq", and retains a distinctive "q". In English, it's fun to say. 
