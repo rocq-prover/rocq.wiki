@@ -5,5 +5,6 @@ What can we except(sic?) to have to do if we change the name:
   e.g think about google searches
 
 - Changes the imagery around Coq, logos, website, derived works as well
-- References in papers would also change.
+- Changes in the ecosystem: some projects whose name contains "coq" may require a renaming as well.
+- References in (future) papers would also change.
 - ...
