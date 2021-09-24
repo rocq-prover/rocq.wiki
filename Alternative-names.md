@@ -1013,4 +1013,8 @@ Reason for discarding (same as co-Q): In French, it sounds close to "cocu" which
 ### Gestalt 
 * Because the organized whole is truly greater than the sum of its individual...libraries, contributors, plugins...
 
+### TAPA : The Automated Proof Assistant
+* Because it is!
+* Easy to pronounce, at least in English and French.
+
 <!-- EOF -->
