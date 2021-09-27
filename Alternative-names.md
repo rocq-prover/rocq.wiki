@@ -786,7 +786,8 @@ Reason for discarding: too bland
 
 ### Koko / Coqo (or perhaps "Coq-o"?)
 
-Reason for discarding: raises strong reactions (see below).
+Reason for discarding: raises strong reactions (see reaction by Tadeusz below).
+→ His reaction was against the name “coco”, and doesn’t affect koko or coqo. Should we split this proposal into three (koko / Coqo / coco) instead?
 
 The trailing "o" reflects that there is no formal definition of what Coq (the Proof Assistant as a whole, distinct from Gallina, Ltac, and the rest, which already have fine names) is, apart from its OCaml implementation.
 
@@ -798,7 +799,7 @@ Koko is "coq" in Esperanto. It is onomatopeic for the sound of the chicken and h
 
 (Tadeusz) Even if one ignores that it apparently means “vagina” in Haitian Creole (as pointed out by Lélio), the fact that phonetically, it's apparently slang for “a communist” in French (as pointed out by Matthieu) should be a non-starter, regardless of one’s political beliefs, the attitude towards governing elites, big corporations and banks (negative on all accounts in my case). Many people, many ethnicities wouldn't appreciate at all if Coq's developers deliberately chose a new name with such connotations. And, if I may say so, the French academia, having brought up a monster like Pol Pot and having hosted for decades the most Stalinist variant of a communist party west of the Iron Curtain, should show just a little bit more sense on this issue. Perhaps even more than on the issue of forcing Anglophones into penis jokes.
 
-(Martin Bodin) The meaning “a comunist” for “coco” in French is extremely rare: be assured that Disney and Pixar would never have translated their movie [https://fr.wikipedia.org/wiki/Coco_(film,_2017)] like that if there were any strong association with comunism. I would be slightly more concerned by the fact that in portuguese children language, “coco” is a slang for defecation (at least in some parts of Brazil). I don’t know whether this is the reason why they changed the title in Brazil to “Viva: A Vida É uma Festa”.
+(Martin Bodin) The meaning “a comunist” for “coco” in French is extremely rare: be assured that Disney and Pixar would never have translated their movie [https://fr.wikipedia.org/wiki/Coco_(film,_2017)] like that if there were any strong association with comunism. I would be slightly more concerned by the fact that in portuguese children language, “coco” is a slang for defecation (at least in some parts of Brazil). I don’t know whether this is the reason why they changed the title in Brazil to “Viva: A Vida É uma Festa”. It’s a minor concern, but technically still a negative association.
 
 ### Caesar-shift it
 
