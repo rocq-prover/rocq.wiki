@@ -1,4 +1,4 @@
-Gaëtan Gilbert is the release manager for 8.14.
+Gaëtan Gilbert is the release manager for 8.15.
 
 The following issue can be used to track the release process: TODO
 
