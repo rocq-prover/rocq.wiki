@@ -19,6 +19,8 @@ Axiom streicher_K : forall (A : Type) (x : A) (P : x = x -> Prop),
 
 The axiom K is needed for performing non-trivial inversions on definitions involving dependent types. Proof irrelevance is needed for proving equalities between values of types of the form `{x | P x}` (especially when P is not decidable).
 
+Proof irrelevance is derivable from propositional extensionality.
+
 Functional extensionality
 =========================
 
@@ -61,7 +63,7 @@ The excluded middle asserts that any proposition is either true or false. The ex
 Axiom classic : forall (P : Prop), P \/ ~ P.
 ```
 
-The above axiom is provable from indefinite description and proof irrelevance. With propositional extensionality, the excluded middle can also be stated in the following way.
+The above axiom is provable form indefinite description and proof irrelevance. With propositional extensionality, the excluded middle can also be stated in the following way.
 
 ```coq
 Axiom prop_degeneracy : forall (P : Prop),
@@ -131,9 +133,8 @@ Class Inhab (A : Type) : Prop :=
 Summary
 =======
 
-All the axioms listed above can be derived from the four following axioms:
+All the axioms listed above can be derived from the three following axioms:
 
 - dependent functional extensionality,
 - propositional extensionality,
-- indefinite description,
-- proof irrelevance.
+- indefinite description.
