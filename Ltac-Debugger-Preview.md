@@ -13,8 +13,7 @@ values for each stack frame are shown in a new panel.
 
 The debugger is based on the non-visual Ltac debugger.
 We'd like to eventually support other scripting facilities such as Ltac2,
-but that will be addressed later.  (Since Ltac2 shares tactic evaluation
-logic with Ltac, it may already work to some extent.)
+but that will be addressed later.
 
 Even though the debugger is incomplete, we believe it can already provide
 some value to users.  You may encounter bugs or usability issues.  The behavior
