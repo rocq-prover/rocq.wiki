@@ -28,9 +28,7 @@ This screenshot shows the debugger stopped at a breakpoint in the Ltac tactic
 shown with a dark blue background.  `Set Ltac Debug.` enables stopping in the
 debugger.
 
-
-  .. image:: ../_static/debugger.png 
-     :alt: CoqIDE Debugger
+![CoqIDE Ltac Debugger](https://user-images.githubusercontent.com/1253341/137446488-39516426-3cd7-4036-9450-0ba5ddf1d8c1.png)
 
 You can control the debugger with function and control keys.  Some
 messages are shown in the Messages panel.  You can type
@@ -43,8 +41,7 @@ will be stopped at the left hand edge of its range.
 
 The function keys are listed, with one exception, in the `Debug` menu:
 
-  .. image:: ../_static/debugger-menu.png
-     :alt: Debugger function keys
+![Debugger function keys](https://user-images.githubusercontent.com/1253341/137446640-e96b193d-ff97-4fe0-b98c-20a489d626e2.png)
 
 **Toggle breakpoint (F8)**
   Position the cursor on the first character of the tactic name in an Ltac
