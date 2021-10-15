@@ -89,11 +89,11 @@ The function keys are listed, with one exception, in the `Debug` menu:
 If you step through the script shown in first screenshot
 in this section, you'll notice that the steps for `my_tac` are:
 
-  | `idtac "A"; idtac "B"; idtac "C"`
-  | `idtac "A"; idtac "B"`
-  | `idtac "A"`
-  | `idtac "B"`
-  | `idtac "C"`
+    idtac "A"; idtac "B"; idtac "C"
+    idtac "A"; idtac "B"
+    idtac "A"
+    idtac "B"
+    idtac "C"
 
 which reflects the two-phase execution process for the `tactic ; tactic`
 construct.
