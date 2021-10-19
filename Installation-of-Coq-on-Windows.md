@@ -12,7 +12,7 @@ results.
 
 ### Binary package
 
-Beginners are advised to use the binary installers available from: https://github.com/coq/platform/releases/latest
+Beginners are advised to use the binary installers available from: [https://github.com/coq/platform/releases/latest](https://linkify.me/BtrbcQQ)
 
 ### Installation from sources
 
