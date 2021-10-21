@@ -99,6 +99,9 @@ Also keep in mind that Ltac backtracking may cause the call stack to revert to
 a previous state.  This may cause confusion.  Currently there's no special
 indication that this has happened.
 
+Note: This [Wiki page](https://github.com/coq/coq/wiki/Configuration-of-CoqIDE#the-alternative-set-of-bindings)
+describes a way to change CoqIDE key bindings.  I have not tested it.
+
 ## Call Stack and Variables
 
 The bottom panel shows the call stack and the variables defined for the selected
