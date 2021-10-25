@@ -201,7 +201,7 @@ predefined binding sets.)
 
 * [14321](https://github.com/coq/coq/issues/14321) - stop in the debugger upon a top-level failure (i.e.,
 one that would show the user an error message)
-* [15035](https://github.com/coq/coq/issues/15035) - ability to step backwards
+* [15035](https://github.com/coq/coq/issues/15035) - ability to step backwards at breakpoints
 * [15066](https://github.com/coq/coq/issues/15066) - ability to enter tactics/commands at breakpoints
 * [14110](https://github.com/coq/coq/issues/14110) - need better workflow for the edit-compile-debug loop
 
