@@ -181,8 +181,8 @@ and tag them with "part: debugger" if you have permission to do so.  One bug per
 they are very closely related.
 
 For more general comments, I suggest posting on [Discourse](https://coq.discourse.group/) and
-include "cc: @jfehrle" in the text so I see it promptly.  Or email me, or [Zulip](https://coq.zulipchat.com/)
-(again, please tag me).
+including "cc: @jfehrle" in the text so I see it promptly.  Or email me, or [Zulip](https://coq.zulipchat.com/)
+(again, please tag me with @jfehrle).
 
 I plan to make a number of GUI refinements as well as adding significant new features.
 
@@ -200,7 +200,8 @@ predefined binding sets.)
 * [15032](https://github.com/coq/coq/issues/15032) - relax requirement for "Set Ltac Debug."
 
 * [14321](https://github.com/coq/coq/issues/14321) - stop in the debugger upon a top-level failure (i.e.,
-one that would show the user an error message)* [15035](https://github.com/coq/coq/issues/15035) - ability to step backwards
+one that would show the user an error message)
+* [15035](https://github.com/coq/coq/issues/15035) - ability to step backwards
 * [15066](https://github.com/coq/coq/issues/15066) - ability to enter tactics/commands at breakpoints
 * [14110](https://github.com/coq/coq/issues/14110) - need better workflow for the edit-compile-debug loop
 
