@@ -41,8 +41,6 @@ will be stopped at the left hand edge of its range.
 
 The function keys are listed, with one exception, in the `Debug` menu:
 
-![Debugger function keys](https://user-images.githubusercontent.com/1253341/137446640-e96b193d-ff97-4fe0-b98c-20a489d626e2.png)
-
 **Toggle breakpoint (F8)**
   Position the cursor on the first character of the tactic name in an Ltac
   construct, then press F8.  Press again to remove the breakpoint.  F8 is
@@ -60,7 +58,8 @@ The function keys are listed, with one exception, in the `Debug` menu:
   You must set at least one breakpoint in order to enter the debugger.
 
 **Continue (F9)**
-  Continue processing the proof.
+  Continue processing the proof.  If you're not stopped in the debugger, this is
+  equivalent to "Run to end" (Control END).
 
 **Step over (Control ↓)**
   When stopped in the debugger,
