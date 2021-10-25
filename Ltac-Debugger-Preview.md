@@ -15,8 +15,7 @@ The debugger is based on the non-visual Ltac debugger.
 We'd like to eventually support other scripting facilities such as Ltac2,
 but that will be addressed later.
 
-Even though the debugger is incomplete, we believe it can already provide
-some value to users.  You may encounter bugs or usability issues.  The behavior
+Since the visual debugger is new, you may encounter bugs or usability issues.  The behavior
 and user interface will evolve as the debugger is completed.  Please feel free
 to suggest changes and improvements by
 opening an issue on [GitHub](https://github.com/coq/coq/issues/new).
