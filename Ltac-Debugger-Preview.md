@@ -3,6 +3,8 @@
 TBA: Ltac Debugger Preview (based on 8.14) isn't out yet.  I hope the debugger will
 be merged into Coq 8.15.  Stay tuned.
 
+Don't miss the section at the end of the document listing selected bugs and enhancement requests.
+
 # Documentation
 
 Version 8.?? introduces a preliminary visual debugger for Ltac tactics within
@@ -168,3 +170,38 @@ each debugger instance in a separate CoqIDE process/window.
 
 Note that if you set a breakpoint in a script that may be called by multiple debugger
 instances, you may inadvertently find you've gotten into unsupported territory.
+
+# Bugs, suggestions and potential enhancements
+
+If you discover bugs or have requests or suggestions not listed here, please look at the
+[issue list](https://github.com/coq/coq/issues?q=is%3Aissue+is%3Aopen+label%3A%22part%3A+debugger%22).
+Feel free to add comments to existing issues.  You can also create new issues
+[here](https://github.com/coq/coq/issues/new); please include "cc: @jfehrle" in your description
+and tag them with "part: debugger" if you have permission to do so.  One bug per issue, please, unless
+they are very closely related.
+
+For more general comments, I suggest posting on [Discourse](https://coq.discourse.group/) and
+include "cc: @jfehrle" in the text so I see it promptly.  Or email me, or [Zulip](https://coq.zulipchat.com/)
+(again, please tag me).
+
+I plan to make a number of GUI refinements as well as adding significant new features.
+
+* [14329](https://github.com/coq/coq/issues/14329) - when the debugger stops at a breakpoint, the
+current goal is only shown when you're viewing the toplevel script buffer or the script containing the
+breakpoint.  Other panels are not updated. Workaround: Select Windows / Detach Proof in the toplevel script buffer.
+* [14605](https://github.com/coq/coq/issues/14605) - some variable values are (obviously) not shown correctly
+* The stack sometimes shows extra frames that are not necessary.  Occasionally stack frame descriptions are not
+useful.  If you find good short examples of these, please let me know.
+* [15036](https://github.com/coq/coq/issues/15036) - when not detached, the debug panel is only visible
+when the associated toplevel script is visible
+* [15034](https://github.com/coq/coq/issues/15034) - use different function key bindings.  (I think the
+best approach is to make it easy to change individual key bindings, perhaps also supporting multiple
+predefined binding sets.)
+* [15032](https://github.com/coq/coq/issues/15032) - relax requirement for "Set Ltac Debug."
+
+* [14321](https://github.com/coq/coq/issues/14321) - stop in the debugger upon a top-level failure (i.e.,
+one that would show the user an error message)* [15035](https://github.com/coq/coq/issues/15035) - ability to step backwards
+* [15066](https://github.com/coq/coq/issues/15066) - ability to enter tactics/commands at breakpoints
+* [14110](https://github.com/coq/coq/issues/14110) - need better workflow for the edit-compile-debug loop
+
+
