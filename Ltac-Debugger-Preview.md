@@ -80,7 +80,7 @@ The function keys are listed, with one exception, in the `Debug` menu:
 
 **Break (F11)**
   Stops the debugger at the next possible stopping point, from which you can
-  step or continue.
+  step or continue.  (Not supported in Windows.)
 
 If you step through the script shown in first screenshot
 in this section, you'll notice that the steps for `my_tac` are:
