@@ -1,13 +1,17 @@
 The Ltac Debugger Preview provides a visual debugging environment for Ltac tactics within
-CoqIDE.  I would like to hear your thoughts
+CoqIDE.
 
+Don't miss the section at the end of the document listing selected bugs and enhancement requests.
+
+I'd like to hear your thoughts and comments.  If you find the debugger useful, I'd appreciate your letting
+me know.  I suggest posting on [Discourse](https://coq.discourse.group/) and
+including "cc: @jfehrle" in the text so I see it promptly.  Or email me, or [Zulip](https://coq.zulipchat.com/)
+(again, please tag me with @jfehrle).
 
 # How to get the Ltac Debugger Preview
 
 The debugger preview is available through [Coq Platform 2021.09.0](https://github.com/coq/platform/releases/tag/2021.09.0).
 I hope the debugger will be merged into Coq 8.15.  Stay tuned.
-
-Don't miss the section at the end of the document listing selected bugs and enhancement requests.
 
 # Documentation
 
