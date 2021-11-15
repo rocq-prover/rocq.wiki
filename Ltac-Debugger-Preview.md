@@ -10,12 +10,11 @@ including "cc: @jfehrle" in the text so I see it promptly.  Or email me, or [Zul
 
 # How to get the Ltac Debugger Preview
 
-The debugger preview is available through [Coq Platform 2021.09.0](https://github.com/coq/platform/releases/tag/2021.09.0).
-I hope the debugger will be merged into Coq 8.15.  Stay tuned.
+For Coq 8.14, the debugger is available as a preview through [Coq Platform 2021.09.0](https://github.com/coq/platform/releases/tag/2021.09.0).
 
 # Documentation
 
-Version 8.?? introduces a preliminary visual debugger for Ltac tactics within
+Coq version 8.15 introduces a preliminary visual debugger for Ltac tactics within
 CoqIDE.  It supports setting breakpoints visually and automatically
 displaying the stopping point in the source code with "continue",
 "step over" "step in" and "step out" operations.  The call stack and variable
