@@ -14,6 +14,9 @@ For Coq 8.14, the debugger is available as a preview through [Coq Platform 2021.
 
 # Documentation
 
+(The contents of this page are included in the Coq 8.15 documentation, except
+for the final "Bugs, suggestions and enhancements" section.)
+
 Coq version 8.15 introduces a preliminary visual debugger for Ltac tactics within
 CoqIDE.  It supports setting breakpoints visually and automatically
 displaying the stopping point in the source code with "continue",
