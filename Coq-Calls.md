@@ -16,6 +16,7 @@ List of Calls:
 --------------
 
 Format for the page is `YYYY-MM-DD.md`:
+- No Coq Call on 2021-11-24 (no topics raised)
 - [Coq-Call-2021-11-17](Coq-Call-2021-11-17)
 - [Coq-Call-2021-11-10](Coq-Call-2021-11-10)
 - [Coq-Call-2021-11-03](Coq-Call-2021-11-03)
