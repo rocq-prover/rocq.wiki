@@ -44,7 +44,7 @@ The objective of this page is to list all the universities were Coq is taught in
 - Tel Aviv University:
   - [Software Foundations in Coq](https://www30.tau.ac.il/yedion/syllabus.asp?course=0368313101&year=2018)
 
-## Neetherlands
+## The Netherlands
 
 - Radboud University:
   - [Proving with Computer Assistance 2IMF15](http://www.cs.ru.nl/H.Geuvers/onderwijs/provingwithCA/)
@@ -54,7 +54,7 @@ The objective of this page is to list all the universities were Coq is taught in
 - Chalmers University of Technology:
   - [Coq @ Chalmers](https://github.com/vlopezj/coq-course)
 
-## United States
+## United States of America
 
 - Carnegie Mellon University:
   - [15–414/614 Bug Catching: Automated Program Verification](https://www.cs.cmu.edu/~emc/15414-s14/)
