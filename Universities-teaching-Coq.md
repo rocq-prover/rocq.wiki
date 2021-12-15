@@ -19,6 +19,7 @@ The objective of this page is to list all the universities were Coq is taught in
 - Université de Paris:
   - [Preuves assistées par ordinateur](https://github.com/herbelin/cours-preuves-ordinateur/)
   - [Assistants de preuve](https://wikimpri.dptinfo.ens-cachan.fr/doku.php?id=cours:c-2-7-2)
+  - [Separation Logic Course](https://madiot.fr/sepcourse/)
   - [Functional programming and formal proofs in Coq](https://master.math.univ-paris-diderot.fr/en/modules/m2lmfi-preuveform/)
 
 ## Germany
