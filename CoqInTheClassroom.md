@@ -1,5 +1,7 @@
 This page collects material related to Coq teaching or using Coq and related interfaces as a support for teaching.
 
+We are also starting a wiki page to try to get a more exhaustive list of [[Universities teaching Coq]].
+
 Teaching Coq
 ============
 
