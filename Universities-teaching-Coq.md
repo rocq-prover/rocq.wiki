@@ -46,7 +46,7 @@ The objective of this page is to list all the universities where Coq is taught i
 
 ## The Netherlands
 
-- Radboud University:
+- Eindhoven University of Technology:
   - [Proving with Computer Assistance 2IMF15](http://www.cs.ru.nl/H.Geuvers/onderwijs/provingwithCA/)
 
 ## Sweden
