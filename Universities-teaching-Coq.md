@@ -1,4 +1,4 @@
-The objective of this page is to list all the universities were Coq is taught in courses. We need your help to complete it. Please add new links to courses you are aware of. Universities are listed by country in alphabetical order.
+The objective of this page is to list all the universities where Coq is taught in courses. We need your help to complete it. Please add new links to courses you are aware of. Universities are listed by country in alphabetical order.
 
 ## Canada
 
