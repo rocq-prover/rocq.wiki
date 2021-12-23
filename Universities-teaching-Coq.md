@@ -88,3 +88,5 @@ The objective of this page is to list all the universities where Coq is taught i
   - [CS 494 SF: Software Foundations](https://www.cs.uic.edu/~mansky/teaching/cs494sf/sp19/syllabus.html)
 - University of Massachusetts:
   - [CS 420: Introduction to the Theory of Computation](https://cogumbreiro.github.io/teaching/cs420/s20/)
+- University of Pennsylvania:
+  - [CIS 500: Software Foundations](https://www.seas.upenn.edu/~cis500/current/index.html)
