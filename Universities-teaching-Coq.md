@@ -15,6 +15,10 @@ The objective of this page is to list all the universities where Coq is taught i
 - University of Zagreb:
   - [Formalno verificirani algoritmi](https://www.pmf.unizg.hr/.cms/predmet_info?_v1=YYclQoMYVwCwcekegd9ohBCL1_NLgPTbp2fIhn5n__fn_SvMROFJjUKRkZHWXt6hSXefpRx_7ynu7VJGJ5zmd3hEah0nVvmwavvle5MAZDoMT7GfBgYhunyIU4zwiIwGrrUB3OV_IZ6Cv6HDd4Hyccog_ifXymS6TsBpuoRlNh96Opbd&_v1flags=Y0FlCgknfVykvQ3LLCPqI30aCAQR_GaSdLeSSPBc_i-Q9skKDR2uyK4zAPtK5t3CKvwsSjcgrJAR_pDXimKW3dXpivNZTwGk5DFor9t-JewOgz9zYvhm5Bm0i2OGul27BzH6D_OYn-QR_1O297oSsPLqwZy4khbyRrfYYQglgPqRq_1d&_lid=30775&_rand=0)
 
+## Denmark
+ - Aarhus Universtity:
+   [Formal Software Verification](https://cs.au.dk/~spitters/fsv.html)
+
 ## France
 
 - École Polytechnique:
