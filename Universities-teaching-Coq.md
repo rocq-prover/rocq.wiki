@@ -2,13 +2,18 @@ The objective of this page is to list all the universities where Coq is taught i
 
 ## Canada
 
-- University of Ottawa
+- University of Ottawa:
   - [CSI 5137 A (COMP 5900 N) Software Foundations](https://www.site.uottawa.ca/~afelty/csi5137/)
 
 ## China
 
 - Shanghai Jiao Tong University:
   - [Functional Programming in Coq](https://basics.sjtu.edu.cn/~yuxin/teaching/Coq/Coq2020.html)
+
+## Croatia
+
+- University of Zagreb:
+  - [Formalno verificirani algoritmi](https://www.pmf.unizg.hr/.cms/predmet_info?_v1=YYclQoMYVwCwcekegd9ohBCL1_NLgPTbp2fIhn5n__fn_SvMROFJjUKRkZHWXt6hSXefpRx_7ynu7VJGJ5zmd3hEah0nVvmwavvle5MAZDoMT7GfBgYhunyIU4zwiIwGrrUB3OV_IZ6Cv6HDd4Hyccog_ifXymS6TsBpuoRlNh96Opbd&_v1flags=Y0FlCgknfVykvQ3LLCPqI30aCAQR_GaSdLeSSPBc_i-Q9skKDR2uyK4zAPtK5t3CKvwsSjcgrJAR_pDXimKW3dXpivNZTwGk5DFor9t-JewOgz9zYvhm5Bm0i2OGul27BzH6D_OYn-QR_1O297oSsPLqwZy4khbyRrfYYQglgPqRq_1d&_lid=30775&_rand=0)
 
 ## France
 
@@ -44,6 +49,14 @@ The objective of this page is to list all the universities where Coq is taught i
 - Tel Aviv University:
   - [Software Foundations in Coq](https://www30.tau.ac.il/yedion/syllabus.asp?course=0368313101&year=2018)
 
+## Portugal
+
+- Universidade da Beira Interior:
+  - [Computação Fiável](http://www.di.ubi.pt/~desousa/CF/comfia.html)
+  - [Programação Certificada](http://www.di.ubi.pt/~desousa/PC/pc.html)
+- Universidade de Lisboa:
+  - [Programming Languages](https://fenix.tecnico.ulisboa.pt/disciplinas/LPro2646/2020-2021/2-semestre)
+
 ## The Netherlands
 
 - Eindhoven University of Technology:
@@ -58,10 +71,13 @@ The objective of this page is to list all the universities where Coq is taught i
 
 - Carnegie Mellon University:
   - [15–414/614 Bug Catching: Automated Program Verification](https://www.cs.cmu.edu/~emc/15414-s14/)
+  - [15-811 Verifying Complex Systems](http://www.cs.cmu.edu/~15811/)
 - Cornell University:
   - [Functional Programming in Coq (part of CS3110)](https://www.cs.cornell.edu/courses/cs3110/2018sp/l/19-coq-fp/lec.pdf)
 - MIT:
   - [Fundamentals of Program Analysis](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-820-fundamentals-of-program-analysis-fall-2015/lecture-notes/)
+- Northern Arizona University:
+  - [CS 499 Mechanized Reasoning about Programs](https://frederic.loulergue.eu/teaching/MRAP/)
 - Pomona College:
   - [CSCI 054 Discrete Mathematics and Functional Programming](https://cs.pomona.edu/~michael/courses/csci054s20/)
 - Princeton University:
@@ -70,3 +86,5 @@ The objective of this page is to list all the universities where Coq is taught i
   - [CSC 495/693: Software Foundations](https://home.uncg.edu/cmp/faculty/srtate/495.f16/index.php)
 - University of Illinois at Chicago:
   - [CS 494 SF: Software Foundations](https://www.cs.uic.edu/~mansky/teaching/cs494sf/sp19/syllabus.html)
+- University of Massachusetts:
+  - [CS 420: Introduction to the Theory of Computation](https://cogumbreiro.github.io/teaching/cs420/s20/)
