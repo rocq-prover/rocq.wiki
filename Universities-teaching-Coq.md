@@ -18,6 +18,8 @@ The objective of this page is to list all the universities where Coq is taught i
 ## Denmark
  - Aarhus Universtity:
    [Formal Software Verification](https://cs.au.dk/~spitters/fsv.html)
+ - ITU:
+   [Program Verification](https://learnit.itu.dk/local/coursebase/view.php?ciid=945)
 
 ## France
 
