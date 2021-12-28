@@ -94,6 +94,8 @@ The objective of this page is to list all the universities where Coq is taught i
   - [Computer Science 510 Programming Languages](https://www.cs.princeton.edu/courses/archive/spring15/cos510/)
 - UNC Greensboro:
   - [CSC 495/693: Software Foundations](https://home.uncg.edu/cmp/faculty/srtate/495.f16/index.php)
+- University of Chicago
+  - [CMSC 22400/32400. Programming Proofs.](https://rand.cs.uchicago.edu/#courses)
 - University of Illinois at Chicago:
   - [CS 494 SF: Software Foundations](https://www.cs.uic.edu/~mansky/teaching/cs494sf/sp19/syllabus.html)
 - University of Massachusetts:
