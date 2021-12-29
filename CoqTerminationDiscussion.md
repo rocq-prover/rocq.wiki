@@ -3,7 +3,9 @@ This page attempts to summarize the long and informative discussion that happene
 Summary of the discussion:
 ==========================
 
-For the "types as propositions" paradigm to work, we need the types denoting non-trivial logical propositions to *not* have diverging elements. So, proof assistants based on the "propositions as types" idea need ways to ensure that certain types are total. The following properties are desirable of the methods that these proof assistants make available for writing such terminating functions/proofs <a name="criteria"></a>:
+In many programming languages, infinite recursion can be used to construct elements of any type : `let rec f : T := f.`.
+However, for the "propositions as types" paradigm to work, we need propositions denoting False to not have inhabitants. Thus, proof assistants based on that paradigm need to disallow such infinite recursion from inhabiting at least some types.
+The following properties are desirable of the methods that these proof assistants make available for writing terminating functions/proofs <a name="criteria"></a>:
 
 1.  Readability of code
 2.  Logical simplicity. Compositionality is very important here
