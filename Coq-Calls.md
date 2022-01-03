@@ -16,6 +16,7 @@ List of Calls:
 --------------
 
 Format for the page is `YYYY-MM-DD.md`:
+- [Coq-Call-2022-01-05](Coq-Call-2022-01-05)  (Pending confirmation that we're meeting on that day.)
 - [Coq-Call-2021-12-15](Coq-Call-2021-12-15)
 - [Coq-Call-2021-12-08](Coq-Call-2021-12-08)
 - [Coq-Call-2021-12-01](Coq-Call-2021-12-01)
