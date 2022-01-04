@@ -10,6 +10,8 @@ The job itself produces a looooong log. At its end you should see the results re
 
 ![benchmarking-results.0.png](files/ci/benchmarking-results.0.png)
 
+The table is also posted on [zulip](https://coq.zulipchat.com/#narrow/stream/240008-GitHub-notifications/topic/Bench.20Notifications).
+
 Each line shows the measurement for a single OPAM package.
 
 Each measured/computed quantity has its own column.
@@ -23,6 +25,18 @@ E.g., in the table shown above, we see that the compilation of **coq-geocoq**
 -   which means that it decreased by cca. 7%
 
 The lines of the table are ordered wrt. improvements in the overall compilation times.
+
+Interpreting bench results
+--------------------------
+
+The `coq-core` job is the OCaml part of Coq and doesn't really matter.
+
+The `coq-stdlib` job is run with parallel make (`-j $nprocs`) which causes noise, so should be ignored unless it has especially significant changes.
+
+In general noise is in the +/-1% range. It can be more for shorter jobs (where 1s can be more than 1%) and for some reason coqprime.
+Changes above 5% are almost certainly not noise.
+
+It can also be interesting to look at the proportion of jobs with positive vs negative time differences. For instance https://gitlab.com/coq/coq/-/jobs/1919336897 has only small PDIFFs but they clearly trend negative (ie faster).
 
 Benchmarking (with "overlays")
 ------------------------------
