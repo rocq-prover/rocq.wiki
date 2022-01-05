@@ -61,6 +61,8 @@ The objective of this page is to list all the universities where Coq is taught i
 - Universidade da Beira Interior:
   - [Computação Fiável](http://www.di.ubi.pt/~desousa/CF/comfia.html)
   - [Programação Certificada](http://www.di.ubi.pt/~desousa/PC/pc.html)
+- Universidade do Minho:
+  - [http://www.math.uminho.pt/Default.aspx?tabid=7&pageid=520&lang=pt-PT#LPG)
 - Universidade de Lisboa:
   - [Programming Languages](https://fenix.tecnico.ulisboa.pt/disciplinas/LPro2646/2020-2021/2-semestre)
 
