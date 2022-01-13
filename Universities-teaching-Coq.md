@@ -56,6 +56,13 @@ The objective of this page is to list all the universities where Coq is taught i
 - Tel Aviv University:
   - [Software Foundations in Coq](https://www30.tau.ac.il/yedion/syllabus.asp?course=0368313101&year=2018)
 
+## Poland
+
+- University of Wrocław:
+  - [Formalizacja języków programowania w systemie Coq (Formalization of programming languages in Coq)](https://zapisy.ii.uni.wroc.pl/offer/2499-formalizacja-jezykow-programowania-w-systemie-coq/)
+  - [Obliczenia i wnioskowanie w systemie Coq (Computation and reasoning in Coq)](https://zapisy.ii.uni.wroc.pl/offer/obliczenia-i-wnioskowanie-w-systemie-coq_139/)
+  - [Seminar: Program certification in Coq (discontinued)](https://zapisy.ii.uni.wroc.pl/offer/880_certyfikowane-oprogramowanie-w-systemie-coq/)
+
 ## Portugal
 
 - Universidade da Beira Interior:
