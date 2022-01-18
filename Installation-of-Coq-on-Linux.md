@@ -34,9 +34,13 @@ Complete instructions are available at https://coq.inria.fr/opam-using.html. The
 [![latest packaged version(s)](https://repology.org/badge/latest-versions/coq.svg)](https://repology.org/metapackage/coq/versions)
 
 ![Arch package](https://repology.org/badge/version-for-repo/arch/coq.svg) \
-![Debian testing package](https://repology.org/badge/version-for-repo/debian_testing/coq.svg)
-![Debian stable package](https://repology.org/badge/version-for-repo/debian_stable/coq.svg) \
-![Fedora Rawhide package](https://repology.org/badge/version-for-repo/fedora_rawhide/coq.svg) \
+![Debian unstable package](https://repology.org/badge/version-for-repo/debian_unstable/coq.svg)
+![Debian 12 package](https://repology.org/badge/version-for-repo/debian_12/coq.svg)
+![Debian 11 package](https://repology.org/badge/version-for-repo/debian_11/coq.svg)
+![Debian 10 package](https://repology.org/badge/version-for-repo/debian_10/coq.svg) \
+![Fedora Rawhide package](https://repology.org/badge/version-for-repo/fedora_rawhide/coq.svg)
+![Fedora 35 package](https://repology.org/badge/version-for-repo/fedora_35/coq.svg)
+![Fedora 34 package](https://repology.org/badge/version-for-repo/fedora_34/coq.svg) \
 ![Gentoo package](https://repology.org/badge/version-for-repo/gentoo/coq.svg) \
 ![Manjaro testing package](https://repology.org/badge/version-for-repo/manjaro_testing/coq.svg)
 ![Manjaro stable package](https://repology.org/badge/version-for-repo/manjaro_stable/coq.svg) \
