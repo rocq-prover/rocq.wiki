@@ -63,7 +63,7 @@ The excluded middle asserts that any proposition is either true or false. The ex
 Axiom classic : forall (P : Prop), P \/ ~ P.
 ```
 
-The above axiom is provable form indefinite description and proof irrelevance. With propositional extensionality, the excluded middle can also be stated in the following way.
+The above axiom is provable from indefinite description and proof irrelevance. With propositional extensionality, the excluded middle can also be stated in the following way.
 
 ```coq
 Axiom prop_degeneracy : forall (P : Prop),
