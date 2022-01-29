@@ -9,6 +9,8 @@ The objective of this page is to list all the universities where Coq is taught i
 
 - Shanghai Jiao Tong University:
   - [Functional Programming in Coq](https://basics.sjtu.edu.cn/~yuxin/teaching/Coq/Coq2020.html)
+- Nanjing University of Aeronautics and Astronautics:
+  - Formalized Engineering Mathematics by Gang Chen
 
 ## Croatia
 
