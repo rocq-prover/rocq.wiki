@@ -115,3 +115,5 @@ The objective of this page is to list all the universities where Coq is taught i
   - [CS 420: Introduction to the Theory of Computation](https://cogumbreiro.github.io/teaching/cs420/s20/)
 - University of Pennsylvania:
   - [CIS 500: Software Foundations](https://www.seas.upenn.edu/~cis500/current/index.html)
+- University of Rochester 
+  - Machine-checked Proofs using Coq by [Chen Ding](https://www.cs.rochester.edu/~cding/)
