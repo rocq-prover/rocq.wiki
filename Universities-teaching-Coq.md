@@ -116,6 +116,9 @@ The objective of this page is to list all the universities where Coq is taught i
   - [CMSC 22400/32400: Programming Proofs.](http://collegecatalog.uchicago.edu/search/?P=CMSC%2022400)
 - University of Illinois at Chicago:
   - [CS 494 SF: Software Foundations](https://www.cs.uic.edu/~mansky/teaching/cs494sf/sp19/syllabus.html)
+- University of Kansas
+  - [EECS 755: Software Requirements Modeling and Analysis](https://perry.alexander.name/eecs755/)
+  - [EECS 843: Programming Language Foundations II](https://perry.alexander.name/eecs843)
 - University of Maryland:
   - [CMSC 631: Program Analysis and Understanding](https://www.cs.umd.edu/class/fall2021/cmsc631/index.html)
 - University of Massachusetts:
