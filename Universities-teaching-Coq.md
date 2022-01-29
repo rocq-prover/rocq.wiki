@@ -36,6 +36,8 @@ The objective of this page is to list all the universities where Coq is taught i
 
 ## Germany
 
+- Friedrich-Alexander-University Erlangen-Nuremberg:
+  - [Praktische Semantik von Programmiersprachen](https://www8.cs.fau.de/teaching/ss20/semprog/)
 - Saarland University:
   - [Introduction to Computational Logic](https://cms.sic.saarland/icl_21/)
   - [Advanced Coq Programming](https://courses.ps.uni-saarland.de/acp_20/)
