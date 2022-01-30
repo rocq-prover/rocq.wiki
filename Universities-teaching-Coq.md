@@ -1,5 +1,10 @@
 The objective of this page is to list all the universities where Coq is taught in courses. We need your help to complete it. Please add new links to courses you are aware of. Universities are listed by country in alphabetical order.
 
+## Austria
+
+- TU Wien:
+  - [192.098 Introduction to the Coq proof assistant](https://tiss.tuwien.ac.at/course/courseDetails.xhtml?dswid=2882&dsrid=538&courseNr=192098&semester=2020S&locale=en)
+
 ## Canada
 
 - University of Ottawa:
@@ -45,8 +50,6 @@ The objective of this page is to list all the universities where Coq is taught i
 - Saarland University:
   - [Introduction to Computational Logic](https://cms.sic.saarland/icl_21/)
   - [Advanced Coq Programming](https://courses.ps.uni-saarland.de/acp_20/)
-- TU Wien:
-  - [192.098 Introduction to the Coq proof assistant](https://tiss.tuwien.ac.at/course/courseDetails.xhtml?dswid=2882&dsrid=538&courseNr=192098&semester=2020S&locale=en)
 - University of Freiburg:
   - [Lab Course: The Coq Proof Assistant](https://proglang.informatik.uni-freiburg.de/teaching/coq/2015ss/)
 
