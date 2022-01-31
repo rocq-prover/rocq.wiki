@@ -5,6 +5,10 @@ The objective of this page is to list all the universities where Coq is taught i
 - TU Wien:
   - [192.098 Introduction to the Coq proof assistant](https://tiss.tuwien.ac.at/course/courseDetails.xhtml?dswid=2882&dsrid=538&courseNr=192098&semester=2020S&locale=en)
 
+## Brazil
+- Universidade de Brasilia:
+  - [117366 Lógica Computacional 1](https://matriculaweb.unb.br/graduacao/disciplina.aspx?cod=117366)
+
 ## Canada
 
 - University of Ottawa:
