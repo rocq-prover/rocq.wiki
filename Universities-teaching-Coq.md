@@ -54,6 +54,8 @@ The objective of this page is to list all the universities where Coq is taught i
 - Saarland University:
   - [Introduction to Computational Logic](https://cms.sic.saarland/icl_21/)
   - [Advanced Coq Programming](https://courses.ps.uni-saarland.de/acp_20/)
+- Technische Hochschule Nürnberg - Georg Simon Ohm:
+  - [Ausgewählte Themen der Korrektheit und Semantik in Programmiersprachen](https://www.th-nuernberg.de/fakultaeten/in/studium/masterstudiengang-informatik/)
 - University of Freiburg:
   - [Lab Course: The Coq Proof Assistant](https://proglang.informatik.uni-freiburg.de/teaching/coq/2015ss/)
 
