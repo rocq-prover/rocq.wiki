@@ -63,6 +63,8 @@ The objective of this page is to list all the universities where Coq is taught i
 
 - Indian Institute of Technology Madras:
   - [CS6225 - Programs and Proofs](http://www.cse.iitm.ac.in/course_details.php?arg=MTQ5)
+- Chennai Mathematical Institute
+  - Interactive Theorem Proving, SP Suresh and MK Srivas
 
 ## Israel
 
@@ -119,6 +121,8 @@ The objective of this page is to list all the universities where Coq is taught i
   - [CSCI 054 Discrete Mathematics and Functional Programming](https://cs.pomona.edu/~michael/courses/csci054s20/)
 - Princeton University:
   - [Computer Science 510 Programming Languages](https://www.cs.princeton.edu/courses/archive/spring15/cos510/)
+- Rice University:
+  - [COMP 403 Reasoning about Software](https://mamouras.web.rice.edu/courses/Spring-2021-COMP-403-503/)
 - UNC Greensboro:
   - [CSC 495/693: Software Foundations](https://home.uncg.edu/cmp/faculty/srtate/495.f16/index.php)
 - University of Chicago
