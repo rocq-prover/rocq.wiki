@@ -73,6 +73,11 @@ The objective of this page is to list all the universities where Coq is taught i
 - Tel Aviv University:
   - [Software Foundations in Coq](https://www30.tau.ac.il/yedion/syllabus.asp?course=0368313101&year=2018)
 
+## Hungary
+
+- Eötvös Loránd University
+  - Formális szemantika (Formal semantics)
+
 ## Poland
 
 - University of Wrocław:
