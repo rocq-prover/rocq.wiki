@@ -117,7 +117,7 @@ The objective of this page is to list all the universities where Coq is taught i
   - [15–414/614 Bug Catching: Automated Program Verification](https://www.cs.cmu.edu/~emc/15414-s14/)
   - [15-811 Verifying Complex Systems](http://www.cs.cmu.edu/~15811/)
 - Cornell University:
-  - [Functional Programming in Coq (part of CS3110)](https://www.cs.cornell.edu/courses/cs3110/2018sp/l/19-coq-fp/lec.pdf)
+  - [CS 4160 Formal Verification](https://www.cs.cornell.edu/courses/cs4160/2020sp/)
 - MIT:
   - [Fundamentals of Program Analysis](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-820-fundamentals-of-program-analysis-fall-2015/lecture-notes/)
 - Northern Arizona University:
