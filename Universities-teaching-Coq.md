@@ -14,6 +14,8 @@ The objective of this page is to list all the universities where Coq is taught i
 - University of Ottawa:
   - [CSI 5137 A (COMP 5900 N) Software Foundations](https://www.site.uottawa.ca/~afelty/csi5137/)
 
+- University of Waterloo:
+  - [CS 798: Software Foundations](https://cs.uwaterloo.ca/~plragde/798/)
 ## China
 
 - Shanghai Jiao Tong University:
