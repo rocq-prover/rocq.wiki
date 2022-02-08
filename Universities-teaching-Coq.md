@@ -47,7 +47,10 @@ The objective of this page is to list all the universities where Coq is taught i
   - [Separation Logic Course](https://madiot.fr/sepcourse/)
   - [Functional programming and formal proofs in Coq](https://master.math.univ-paris-diderot.fr/en/modules/m2lmfi-preuveform/)
 - Ens Paris-Saclay :
-  - [Projet logique](https://lmf.cnrs.fr/AmelieLedein/ProjetLogique) 
+  - [Projet logique](https://lmf.cnrs.fr/AmelieLedein/ProjetLogique)
+- Université de Strasbourg
+  - Preuves assistées par ordinateur (Master 1)
+  - Constructions et preuves en géométrie (Master 2) 
 
 ## Germany
 
