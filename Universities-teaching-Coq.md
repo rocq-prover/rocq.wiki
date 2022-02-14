@@ -77,7 +77,7 @@ The objective of this page is to list all the universities where Coq is taught i
   - [Logical Foundations using the Coq Proof Assistant](https://www.cs.bgu.ac.il/~lf202/Main)
 - Tel Aviv University:
   - [Software Foundations in Coq](https://www30.tau.ac.il/yedion/syllabus.asp?course=0368313101&year=2018)
-  - [Programming Language Foundation](https://www.ims.tau.ac.il/Tal/Syllabus/Syllabus_L.aspx?lang=EN&course=0368324101&year=2021&req=f5ffedef62e07a12a0a8515f6eaa3b139e611873a8baa9ea915bc37d80bf6bb3&caller=)
+  - [Programming Language Foundations](https://www.ims.tau.ac.il/Tal/Syllabus/Syllabus_L.aspx?lang=EN&course=0368324101&year=2021&req=f5ffedef62e07a12a0a8515f6eaa3b139e611873a8baa9ea915bc37d80bf6bb3&caller=)
 
 ## Hungary
 
