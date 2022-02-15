@@ -242,5 +242,7 @@ To see the PRs add to your `.git/config`
 
 5. In VSCode, select the switch in the OCaml extension.
 
+<img width="266" alt="vscoq_switch" src="https://user-images.githubusercontent.com/13901392/154116333-b5d46165-f43f-4cf0-8611-82296b579347.png">
+
 Please check https://github.com/coq-community/vscoq for more information.
 
