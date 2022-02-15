@@ -9,7 +9,7 @@ Draft PR: https://github.com/coq/coq/pull/15683
 - Difference between the notation information, and the parser grammar (once the notation has been added)
 - Notations in Coq are just strings, i.e. "_ + _". See `Notgram_ops.get_defined_notations`
 - Implementation to happen in two phases:
-  + First phase: register a new vernac command
+  + First phase: register a new vernac command (Done)
   + Second phase: implement the command's functionality
 
 To register a new vernac command:
