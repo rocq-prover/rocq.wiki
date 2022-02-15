@@ -1,6 +1,7 @@
 ### Print Notation Command
 
 Discussion for issue https://github.com/coq/coq/issues/14907
+Draft PR: https://github.com/coq/coq/pull/15683
 
 *participants*: Ana, Rodrigo, Ali, Emilio
 
