@@ -231,12 +231,16 @@ To see the PRs add to your `.git/config`
 
 1. Download and install VSCode;
 
-2. Install the OCaml Platform Extension;
+2. Install `ocaml-lsp-server`: `opam install ocaml-lsp-server`.
+
+3. Install the OCaml Platform Extension;
 <img width="777" alt="ocaml_vscode" src="https://user-images.githubusercontent.com/13901392/154097061-a385b6ea-03b7-4918-ae74-bc87d0616ab7.png">
 
-3. Install the VSCoq Extension.
+4. Install the VSCoq Extension.
 
 <img width="889" alt="vscode_vscoq" src="https://user-images.githubusercontent.com/13901392/154097137-82c4a7f5-bfab-493b-be3c-4b8ca090fd88.png">
+
+5. In VSCode, select the switch in the OCaml extension.
 
 Please check https://github.com/coq-community/vscoq for more information.
 
