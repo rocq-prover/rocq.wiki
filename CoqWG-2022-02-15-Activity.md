@@ -27,3 +27,7 @@ The implementation has to:
 Additional concerns:
 + what to when there are many candidates (as in `Locate "+".`)
 + Separation of concerns between logic and display
+
+### Coq Internals
+
+[Emilio will fill some details and pointers]
