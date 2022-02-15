@@ -4,6 +4,7 @@ Here you find the recommended setup for most tools as text editors, VCS, …
 - [Emacs](#emacs)
 - [Vim](#git)
 - [Git](#git)
+- [VSCode](#vscode)
 
 ## Emacs
 
@@ -226,5 +227,13 @@ To see the PRs add to your `.git/config`
 ```
 
 
+## VSCode
 
+1. Download and install VSCode;
+
+2. Install the OCaml Extension;
+
+3. Install VSCoq.
+
+Please check https://github.com/coq-community/vscoq for more information.
 
