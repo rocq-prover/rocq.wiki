@@ -232,8 +232,11 @@ To see the PRs add to your `.git/config`
 1. Download and install VSCode;
 
 2. Install the OCaml Extension;
+<img width="777" alt="ocaml_vscode" src="https://user-images.githubusercontent.com/13901392/154097061-a385b6ea-03b7-4918-ae74-bc87d0616ab7.png">
 
 3. Install VSCoq.
+
+<img width="889" alt="vscode_vscoq" src="https://user-images.githubusercontent.com/13901392/154097137-82c4a7f5-bfab-493b-be3c-4b8ca090fd88.png">
 
 Please check https://github.com/coq-community/vscoq for more information.
 
