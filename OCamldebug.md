@@ -48,6 +48,11 @@ Breakpoint: 1
 rc: Constrexpr.constr_expr = Prop
 ~~~
 
+## break_on_load
+
+If `run` stops on loading modules, with messages like `Module(s) Firstorder_plugin__Ground loaded`, you are enjoying [`break_on_load`](https://ocaml.org/manual/debugger.html#ss:debugger-stop-at-new-load), which lets you set breakpoints before code loading. If inconvenient,
+disable it with `set break_on_load off`.
+
 # Debugging vs the tactic monad
 
 Consider https://github.com/coq/coq/blob/87f54b09c80566736b30471590cd20f702ed0558/tactics/tactics.ml#L2178-L2195
