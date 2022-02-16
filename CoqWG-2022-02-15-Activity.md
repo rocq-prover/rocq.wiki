@@ -33,6 +33,8 @@ Additional concerns:
 - Tuesday 15/02/2022
   + The vernac command has been added.
   + A PR has been submitted: https://github.com/coq/coq/pull/15683
+- Wednesday 16/02/2022
+  + The vernac command now prints information about the level and the associativity
 
 
 ### Coq Internals
