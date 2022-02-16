@@ -29,7 +29,7 @@ or
 - run in emacs using `coqdev-ocamldebug` from `dev/tools/coqdev.el`
   (needed because Tuareg's `ocamldebug` adds `-emacs -cd $PWD` in the command so we would run `dune -emacs -cd $PWD exec -- dev/dune-dbg coqc /tmp/foo.v`, which doesn't work)
 
-Then import printers using `source dune_db` (or `dune_db_408` or `dune_db_409` depending on OCaml version).
+Then import printers using `source dune_db` (or `dune_db_408` or `dune_db_409` depending on OCaml version; the latter works on 4.10 as well).
 
 # Enjoy
 
