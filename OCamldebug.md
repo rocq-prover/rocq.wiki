@@ -3,6 +3,7 @@
 - OCaml version: 4.10 to 4.13 are useless
   + https://github.com/ocaml/ocaml/issues/9606 ocamldebug very slow (4.10 to 4.12)
   + https://github.com/ocaml/ocaml/issues/10517 ocamldebug bails if threads linked (4.12 and 4.13)
+  + 4.14 alpha seems ok
 
 - ocamldebug doc: https://ocaml.org/manual/debugger.html
   important commands: print, break, run/reverse, next/previous, step/backstep
