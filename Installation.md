@@ -14,12 +14,12 @@ Compiled binaries are available for MacOS and Windows. Linux and MacOS users can
 
 [Official instructions](https://coq.inria.fr/download)
 
-Installation links by platform:
+#### Installation links by platform:
 - [Installation of Coq on Linux](Installation of Coq on Linux)
 - [Installation of Coq on Mac](Installation of Coq on Mac)
 - [Installation of Coq on Windows](Installation of Coq on Windows)
 
-Installation medium:
+#### Installation medium:
 - [Coq Platform](https://github.com/coq/platform#overview)
 - opam
 - [Nix](Nix)
