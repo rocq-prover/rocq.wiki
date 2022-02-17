@@ -3,6 +3,7 @@ This FAQ is the sum of the questions that came to mind as we developed proofs in
 1. [Presentation](Presentation)
 2. [Documentation](Documentation)
 3. [Installation](Installation)
+4. [Setting up a development environment for Coq](DevelSetup)
 4. [The Logic of Coq](The-Logic-of-Coq)
     - [General](The-Logic-of-Coq#general)
     - [Axioms](The-Logic-of-Coq#axioms)
