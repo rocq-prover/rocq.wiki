@@ -11,3 +11,15 @@ This GitHub repository contains the development sources for Coq. Release package
 ### On which platforms is Coq available?
 
 Compiled binaries are available for MacOS and Windows. Linux and MacOS users can install Coq using OPAM, Nix, brew or their preferred package manager. The sources can be easily compiled on all platforms supporting OCaml.
+
+[Official instructions](https://coq.inria.fr/download)
+
+Installation links by platform:
+- [Installation of Coq on Linux](Installation of Coq on Linux)
+- [Installation of Coq on Mac](Installation of Coq on Mac)
+- [Installation of Coq on Windows](Installation of Coq on Windows)
+
+Installation medium:
+- [Coq Platform](https://github.com/coq/platform#overview)
+- opam
+- [Nix](Nix)
