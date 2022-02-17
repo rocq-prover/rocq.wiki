@@ -3,7 +3,7 @@ This FAQ is the sum of the questions that came to mind as we developed proofs in
 - [Presentation](Presentation)
 - [Documentation](Documentation)
 - [Installation](Installation)
-- [Getting started]()
+- [Getting started](Getting-Started)
 - [The Logic of Coq](The-Logic-of-Coq)
   - [General](The-Logic-of-Coq#general)
   - [Axioms](The-Logic-of-Coq#axioms)
