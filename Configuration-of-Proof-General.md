@@ -4,5 +4,5 @@ Old pages on Proof General (possibly deprecated)
 -   I'm using Proof General. [Where did my proof state go](Proof%20General%20Missing%20Proof%20State)?
 
 
-Related icomplete page: [shortcuts to develop with emacs](https://github.com/coq/coq/wiki/RaccourcisPourDevelopperSousEmacs)
+Related incomplete page: [shortcuts to develop with emacs](https://github.com/coq/coq/wiki/RaccourcisPourDevelopperSousEmacs)
 
