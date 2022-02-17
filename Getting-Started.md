@@ -4,4 +4,4 @@ You can now start setting up your development/proving environment ([official pag
 - [Emacs and Proof-general](Configuration%20of%20Proof%20General)
 - Vscode and [vscoq](https://github.com/coq-community/vscoq)
 - [Coq IDE](Configuration%20of%20CoqIDE)
-- Vim/NeoVim and Coqtail
+- Vim/NeoVim and [Coqtail](https://github.com/whonore/Coqtail#coqtail)
