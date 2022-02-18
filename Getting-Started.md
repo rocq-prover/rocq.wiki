@@ -1,5 +1,6 @@
 (Part of [the Coq FAQ](https://github.com/coq/coq/wiki/The-Coq-FAQ))
 
+
 ### I just want to try out Coq without having to install anything at first. Is that possible?
 
 Yes! You can try out Coq in your browser. Here are some links:
@@ -35,6 +36,11 @@ The [Software Foundations](https://coq.vercel.app/ext/sf/) book series is tradit
 
 There is a pretty exhaustive list over at [Awesome Coq](https://github.com/coq-community/awesome-coq).
 
+### I'm just getting started and my question isn't answered here. What can I do?
+
+Ask your question to other Coq users! For example using [Zulip chat](https://coq.zulipchat.com/) or the [Discourse forum](https://coq.discourse.group/).
+
+:information_source: **Request.** When you do find the answer to your question, please add it to this page to help others! You can also clarify or supplement existing answers. Just click the Edit button on the right to get started (you'll need a Github account).
 
 
 ### What IDE's are available for using Coq?
