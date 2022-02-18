@@ -21,7 +21,7 @@ then press ALT+Downarrow several times, and watch Coq step through the proof.
 
 ### I am ready to install Coq on my machine. Do you have some quick instructions on how to do that?
 
-The Coq Platform is available from various package repositories: try `brew install coq` on Mac OS X, `sudo snap install coq-prover` on Linux, or on Windows download and run an installer from **Assets** on [this page](https://github.com/coq/platform/releases).
+The Coq Platform is available from various package repositories: try `brew install coq` on Mac OS X, `sudo snap install coq-prover` on Linux, or on Windows download and run an installer from **Assets**, scrolling down a bit on [this page](https://github.com/coq/platform/releases).
 
 You can check your installation by typing `coqc --version` in a terminal.
 
