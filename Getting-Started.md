@@ -1,4 +1,4 @@
-Make sure a you have a version of Coq is [installed](Installation) on your computer.
+Make sure you have a version of Coq [installed](Installation) on your computer.
 You can now start setting up your development/proving environment ([official page](https://coq.inria.fr/user-interfaces.html)).
 
 - [Emacs and Proof-general](Configuration%20of%20Proof%20General)
