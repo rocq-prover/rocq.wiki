@@ -27,6 +27,16 @@ You can check your installation by typing `coqc --version` in a terminal.
 
 This Wiki also contains more detailed [installation instructions](Installation), sorted by operating system.
 
+### I have a background in mathematics / programming / other field. What are accessible resources for someone with my background?
+
+The [Software Foundations](https://coq.vercel.app/ext/sf/) book series is traditionally recommended for people coming from programming, while the [Mathematical components book](https://math-comp.github.io/mcb/) is a natural starting point for mathematicians. Preferences seem to vary from person to person, though, and we recommend you try out some of the [resources on Awesome Coq](https://github.com/coq-community/awesome-coq#resources) to find something that works for you.
+
+### Where can I find an overview of the various libraries, resources, packages and extensions of Coq that exist?
+
+There is a pretty exhaustive list over at [Awesome Coq](https://github.com/coq-community/awesome-coq).
+
+
+
 ### What IDE's are available for using Coq?
 
 First make sure Coq is installed, see above. You can now start setting up your development/proving environment ([official page](https://coq.inria.fr/user-interfaces.html)), choose any of the following:
@@ -36,10 +46,3 @@ First make sure Coq is installed, see above. You can now start setting up your d
 - [Coq IDE](Configuration%20of%20CoqIDE)
 - Vim/NeoVim and [Coqtail](https://github.com/whonore/Coqtail#coqtail)
 
-<!-- 
-### I come from a mathematics background. What beginner resources in Coq do you recommend?
-
-### I come from a programming background. What beginner resources in Coq do you recommend?
-
-### Where can I see some examples of Coq in action?
---!>
