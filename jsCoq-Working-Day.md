@@ -31,7 +31,8 @@ Who is going to see this landing page?
 
 ## Participants
 
- * Hanneli T.
+ * Hanneli T. (co-organizer)
+ * Emilio J. Gallego Arias (co-organizer)
 
 
 
