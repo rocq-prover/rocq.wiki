@@ -1,10 +1,11 @@
-## jsCoq Working Day
+# jsCoq Working Day
 
 * **When**: TBA
 * **Where**: Online
 
-### Topics
+## Topics
 
+### General
 (Pulled from https://github.com/coq/coq/wiki/CoqWG-2022-02#jscoq-session)
 
 - integrate the waCoq backend in the main branch
@@ -17,7 +18,18 @@
   + add some features from interesting plugins to jscoq (i.e. hover over and see docs)
   + brainstorm other ideas if there is time.
 
-### Participants
+#### Landing Page
+
+Refactor the jsCoq landing page.
+
+Some thoughts (Hanneli):
+Who is going to see this landing page?
+- If you are visiting the page and you never used Coq, how can you make a distinction between what is good and bad style? (Isn't it subjective too? This is a hard question...)
+- If you are a total beginner, you probably wan to get a general sense of what you can do with Coq
+- If you are an exp. user who needs a quick space to try out some proofs, you might have your own standards.
+
+
+## Participants
 
  * Hanneli T.
 
