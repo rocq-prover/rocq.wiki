@@ -51,6 +51,8 @@ The objective of this page is to list all the universities where Coq is taught i
 - Université de Strasbourg
   - Preuves assistées par ordinateur (Master 1)
   - Constructions et preuves en géométrie (Master 2) 
+- É. N. S. de Lyon :
+  - [Théorie de la programmation](https://perso.ens-lyon.fr/daniel.hirschkoff/ThPr/) (L3)
 
 ## Germany
 
