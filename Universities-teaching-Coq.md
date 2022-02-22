@@ -133,6 +133,7 @@ The objective of this page is to list all the universities where Coq is taught i
   - [CS 4160 Formal Verification](https://www.cs.cornell.edu/courses/cs4160/2020sp/)
 - MIT:
   - [Fundamentals of Program Analysis](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-820-fundamentals-of-program-analysis-fall-2015/lecture-notes/)
+  - [Formal Reasoning about Programs](https://frap.csail.mit.edu/)
 - Northern Arizona University:
   - [CS 499 Mechanized Reasoning about Programs](https://frederic.loulergue.eu/teaching/MRAP/)
 - Pomona College:
