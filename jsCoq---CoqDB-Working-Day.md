@@ -1,11 +1,11 @@
-# jsCoq Working Day
+# jsCoq + CoqDB Working Day
 
 * **When**: TBA
 * **Where**: Online
 
 ## Topics
 
-### General
+### jsCoq General discussion
 (Pulled from https://github.com/coq/coq/wiki/CoqWG-2022-02#jscoq-session)
 
 - integrate the waCoq backend in the main branch
@@ -28,6 +28,7 @@ Who is going to see this landing page?
 - If you are a total beginner, you probably wan to get a general sense of what you can do with Coq
 - If you are an exp. user who needs a quick space to try out some proofs, you might have your own standards.
 
+## CoqDB
 
 ## Participants
 
