@@ -30,6 +30,8 @@ Who is going to see this landing page?
 
 ## CoqDB
 
+Gathering / DB of Coq objects: There are several pieces of code that scan the list of objects defined in .v files, for example coq-dpdgraph, coq-serapi, Alectryon, coqdoc, bug-minimizer/finder etc... We hope to discuss about a common implementation.
+
 ## Participants
 
  * Hanneli T. (co-organizer)
