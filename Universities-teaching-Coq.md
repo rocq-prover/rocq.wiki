@@ -39,6 +39,10 @@ The objective of this page is to list all the universities where Coq is taught i
 
 - École Polytechnique:
   - [INF551 - Computational Logic: Artificial Intelligence in Mathematical Reasoning](http://www.enseignement.polytechnique.fr/informatique/INF551/)
+- É. N. S. de Lyon :
+  - [Théorie de la programmation](https://perso.ens-lyon.fr/daniel.hirschkoff/ThPr/) (L3)
+- Ens Paris-Saclay :
+  - [Projet logique](https://lmf.cnrs.fr/AmelieLedein/ProjetLogique)
 - Université Grenoble Alpes:
   - [Coq](http://www-verimag.imag.fr/~monin/Enseignement/Coq/)
 - Université de Paris:
@@ -46,13 +50,9 @@ The objective of this page is to list all the universities where Coq is taught i
   - [Assistants de preuve](https://wikimpri.dptinfo.ens-cachan.fr/doku.php?id=cours:c-2-7-2)
   - [Separation Logic Course](https://madiot.fr/sepcourse/)
   - [Functional programming and formal proofs in Coq](https://master.math.univ-paris-diderot.fr/en/modules/m2lmfi-preuveform/)
-- Ens Paris-Saclay :
-  - [Projet logique](https://lmf.cnrs.fr/AmelieLedein/ProjetLogique)
 - Université de Strasbourg
   - Preuves assistées par ordinateur (Master 1)
   - Constructions et preuves en géométrie (Master 2) 
-- É. N. S. de Lyon :
-  - [Théorie de la programmation](https://perso.ens-lyon.fr/daniel.hirschkoff/ThPr/) (L3)
 
 ## Germany
 
