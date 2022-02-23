@@ -91,6 +91,12 @@ The objective of this page is to list all the universities where Coq is taught i
 - Eötvös Loránd University
   - Formális szemantika (Formal semantics)
 
+## Mexico
+
+- National Autonomous University of Mexico (UNAM), Faculty of Science
+  - [Lógica computacional (Computational Logic)](https://sites.google.com/ciencias.unam.mx/logica2022-1/inicio)
+  - [Métodos Formales (Formal Methods)](https://sites.google.com/ciencias.unam.mx/mformales/mformales-22-2)
+
 ## Poland
 
 - University of Wrocław:
