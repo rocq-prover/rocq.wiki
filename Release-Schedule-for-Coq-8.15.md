@@ -10,4 +10,4 @@ The following issue can be used to track the release process: https://github.com
   delayed waiting for release summary
 
   actual date: 2022-01-13
-- 8.15.1: if a sufficiently impactful bugfix appears before 8.16
+- 8.15.1: week of 2022-03-14
