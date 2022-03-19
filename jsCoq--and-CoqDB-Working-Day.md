@@ -5,15 +5,7 @@
 
 ## When?
 
-Please add your name next to the option(s) that work for you.
-All times below are relative to Paris (**GMT+1**):
-
-* March 28th (Monday),  15h00 [Hanneli; ]
-* March 29th (Tuesday), 14h00 [Hanneli; ]
-* March 30th (Wednesday), 14h00 [Hanneli; ]
-* April 04th (Monday),  16h00 [Hanneli; ]
-* April 05th (Tuesday), 16h00 [Hanneli; ]
-* March 06th (Wednesday), 15h00 [Hanneli; ]
+Please select the option(s) that work for you using [this Doodle](https://doodle.com/meeting/participate/id/lejjXAWe)
 
 
 ## Topics
