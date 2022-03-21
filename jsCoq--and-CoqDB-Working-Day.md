@@ -41,6 +41,6 @@ Gathering / DB of Coq objects: There are several pieces of code that scan the li
 
  * Hanneli T. (co-organizer)
  * Emilio J. Gallego Arias (co-organizer)
- * Lasse Blaauwbroek
+ * Lasse Blaauwbroek (interested in participating in the "CoqDB" discussion)
 
 
