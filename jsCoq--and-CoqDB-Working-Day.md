@@ -1,9 +1,11 @@
 # jsCoq + CoqDB Working Day
 
-* **When**: **Thursday, March 31st, 14h00 Paris time** (08h00 NYC time - 05h00 Seattle time)
+* **When**: TBA
 * **Where**: Online
 
+## When
 
+Please select the option(s) that work for you using [this Doodle](https://doodle.com/meeting/participate/id/lejjXAWe/vote)
 
 ## Topics
 
