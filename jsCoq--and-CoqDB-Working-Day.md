@@ -1,11 +1,15 @@
 # jsCoq + CoqDB Working Day
 
-* **When**: TBA
-* **Where**: Online
+* **When**: **Thursday, March 31st, 14h00 Paris time** (08h00 NYC time - 05h00 Seattle time)
+* **Where**: Online [on Zoom](https://mcgill.zoom.us/j/84128167456?pwd=WTlRbkFoWEFkMzc5V3FyNUhQL1pFUT09)
 
-## When
+## Schedule
 
-Please select the option(s) that work for you using [this Doodle](https://doodle.com/meeting/participate/id/lejjXAWe/vote)
+Schedule suggestion (Paris time):
+* **14h00 - 15h20** - CoqDB (introduce what you have in mind and come up with features to be implemented). Maybe do a 15min intro and move to collective discussion. We can add breakout rooms if needed.
+* 15h20 - 15h40 - Break
+* **15h40 - 17h00** - jsCoq - possibly refresh some ideas we collected from the previous workgroup (15min) and then move to breakout rooms
+
 
 ## Topics
 
