@@ -26,6 +26,7 @@ Schedule (Paris time):
     * build / toolchain / addons setup
     * hybrid editing
     * generating jsCoq pages?
+    * proof exploration
   + discussion, move to breakout rooms
 - **16h10 - 17h00**: Breakout rooms I
 - **17h00 - 17h10**: Break
