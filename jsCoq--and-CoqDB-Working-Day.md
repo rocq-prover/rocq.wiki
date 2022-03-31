@@ -19,7 +19,7 @@ Schedule (Paris time):
   + 25 mins: Collective discussion (introduce your use cases and ideas)
   + 25 mins: Breakout sessions, if needed.
 - **15h20 - 15h40**: Break
-- **15h40 - 16h10**: jsCoq, introduction (led by Shachar and Emilio)
+- **15h40 - 16h00**: jsCoq, introduction (led by Shachar and Emilio)
   + state of the project , see also https://github.com/jscoq/jscoq/issues/261
   + top priorities / issues / roadmap; among those
     * storage backend
@@ -28,9 +28,9 @@ Schedule (Paris time):
     * generating jsCoq pages?
     * proof exploration
   + discussion, move to breakout rooms
-- **16h10 - 17h00**: Breakout groups
-- **17h00 - 17h10**: Break
-- **17h10 - 18h00**: Extra Breakout rooms (for those who can)
+- **16h00 - 16h50**: Breakout groups
+- **16h50 - 17h00**: Break
+- **17h10 - 18h00**: Roadmap discussion, follow up, wrapping up.
 
 ## CoqDB Topics
 
