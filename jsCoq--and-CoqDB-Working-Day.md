@@ -30,7 +30,7 @@ Schedule (Paris time):
   + discussion, move to breakout rooms
 - **16h00 - 16h50**: Breakout groups
 - **16h50 - 17h00**: Break
-- **17h10 - 18h00**: Roadmap discussion, follow up, wrapping up.
+- **17h00 - 18h00**: Roadmap discussion, follow up, wrapping up.
 
 ## CoqDB Topics
 
