@@ -19,7 +19,7 @@ Schedule (Paris time):
   + 25 mins: Collective discussion (introduce your use cases and ideas)
   + 25 mins: Breakout sessions, if needed.
 - **15h20 - 15h40**: Break
-- **15h40 - 16h10**: jsCoq, introduction (led by Emilio)
+- **15h40 - 16h10**: jsCoq, introduction (led by Shachar and Emilio)
   + state of the project , see also https://github.com/jscoq/jscoq/issues/261
   + top priorities / issues / roadmap; among those
     * storage backend
