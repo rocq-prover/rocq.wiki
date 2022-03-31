@@ -11,6 +11,10 @@ https://github.com/coq/coq/projects/15
 
 - Calling coqdep once / using coqdep as a library (Ali Caglayan)
 
+### Dune performance
+
+- Dune 3.0.3 is somewhat slow building coq. For example after having finished a `dune build` and then running `dune build` again, you would expect that it finishes very quickly. However currently it does a lot of thinking to reach that point. We should investigate what is happening here, otherwise I will file an issue upstream. (Ali)
+
 ## Participants
 
 - Emilio
