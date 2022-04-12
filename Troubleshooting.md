@@ -151,3 +151,7 @@ Consider for instance `(@eq Type True True)`. This term is printed as `True=True
 There is currently no satisfactory answer to the problem. However, the command `Set Printing All` is useful for diagnosing the problem.
 
 Due to coercions, one may even face type-checking errors. In some rare cases, the criterion to hide coercions is a bit too loose, which may result in a typing error message if the parser is not able to find again the missing coercion.
+
+### What can I do when `setoid_rewrite` hangs?
+
+There are some suggestions for debugging typeclass logs (accessible via `Set Typeclasses Debug` or `Typeclasses eauo := debug`) [on StackExchange](https://stackoverflow.com/a/51015288/377022), in [Issue #6141](https://github.com/coq/coq/issues/6141), and in [Issue #3730](https://github.com/coq/coq/issues/3730).
