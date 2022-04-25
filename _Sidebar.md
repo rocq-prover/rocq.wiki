@@ -8,7 +8,6 @@
 - [Axioms that you might consider adding to Coq](CoqAndAxioms)
 
 ## Events
-- [NEW! Coq Hackathon 2022](CoqWG-2022-02)
 - [Coq *weekly* Calls](Coq-Calls)
 - [Coq *monthly* Working Groups](Coq-Working-Groups)
 - [Coq *yearly* Users and Developers Workshops](CoqImplementorsWorkshop)
