@@ -16,6 +16,7 @@ List of Calls:
 --------------
 
 Format for the page is `YYYY-MM-DD.md`:
+- [Coq-Call-2022-05-04](Coq-Call-2022-05-04)
 - [Coq-Call-2022-04-27](Coq-Call-2022-04-27)
 - No Coq Call on 2022-04-20, Easter break continued
 - No Coq Call on 2022-04-13, Postponed due to easter holidays
