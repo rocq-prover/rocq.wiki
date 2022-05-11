@@ -1,12 +1,9 @@
 Organization
 ------------
 
-The next Coq Working Group will be held someday.
+The next Coq Working Group will will take place on June 15-16 in Sophia-Antipolis.
 
 Topics
 ------
-- TBD
 
-### Visio details
-
-TBD
+Please suggest topics here so that we can prepare the agenda
