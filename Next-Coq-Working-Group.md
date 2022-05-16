@@ -13,4 +13,4 @@ Please suggest topics here so that we can prepare the agenda
 
 Participants
 ------------
-Maxime Dénès
+- Maxime Dénès
