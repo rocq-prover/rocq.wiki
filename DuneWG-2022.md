@@ -16,7 +16,8 @@ https://github.com/coq/coq/projects/15
 
 ### Improvements to coq stanza
 
-- Coqdoc support (+ other documentation support, alectryon, dpdgraph, proviola) (Ali) (In progress https://github.com/ocaml/dune/pull/5695)
+- Coqdoc support (+ other documentation support, alectryon, dpdgraph, proviola) (Ali)
+  - In progress https://github.com/ocaml/dune/pull/5695
 - coqchk rules (Ali)
 - Error on warning for Coq (Ali)
 - Native support (e.g. not building by default, but declaring .cmxs targets anyway) (Ali)
