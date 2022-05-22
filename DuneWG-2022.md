@@ -14,6 +14,9 @@ https://github.com/coq/coq/projects/15
 - (opam) Packaging with help from dune
 - Hacking on dune itself
 
+### Issues
+- https://github.com/ocaml/dune/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3Acoq
+
 ### Improvements to coq stanza
 
 - Coqdoc support (+ other documentation support, alectryon, dpdgraph, proviola) (Ali)
@@ -24,6 +27,11 @@ https://github.com/coq/coq/projects/15
 - Vos, vok support (Should be configurable, perhaps with a mode?) (Ali)
 - vio, vio2vo support (do we want to support this? I hear no, but it still exists) (Ali)
 - Extraction: https://github.com/ocaml/dune/issues/4158
+- coqffi https://github.com/ocaml/dune/pull/4007
+- Install rules for Coq
+- Compositionality
+- External dependencies (external libs)
+- Sandboxing for coq theory rules
 
 ### Dune usability
 
