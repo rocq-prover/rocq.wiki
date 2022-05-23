@@ -12,7 +12,7 @@ Please suggest topics here so that we can prepare the agenda
 - Technical coordination & roadmap (Maxime)
 - A new universe checking algorithm? (Matthieu)
 - First results on the Coq Community Survey and a discussion about the possible renaming (Théo)
-- Statically linking plugins (and putting dynlink to rest) 
+- Statically linking plugins (and putting dynlink to rest) (Ali)
 
 Participants
 ------------
