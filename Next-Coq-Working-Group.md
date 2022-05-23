@@ -20,3 +20,4 @@ Participants
 - Matthieu Sozeau
 - Ali Caglayan
 - Théo Zimmermann
+- Gaëtan Gilbert
