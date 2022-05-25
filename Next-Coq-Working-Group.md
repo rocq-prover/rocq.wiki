@@ -24,3 +24,4 @@ Participants
 - Gaëtan Gilbert
 - Michael Sögtrop
 - Emilio J. Gallego Arias
+- Enrico Tassi
