@@ -23,3 +23,4 @@ Participants
 - Théo Zimmermann
 - Gaëtan Gilbert
 - Michael Sögtrop
+- Emilio J. Gallego Arias
