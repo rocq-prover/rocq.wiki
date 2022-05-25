@@ -13,6 +13,8 @@ Please suggest topics here so that we can prepare the agenda
 - A new universe checking algorithm? (Matthieu)
 - First results on the Coq Community Survey and a discussion about the possible renaming (Théo)
 - Statically linking plugins (and putting dynlink to rest) (Ali)
+- Coq Platform and release process review / feedback / lessons learned + Coq Platform next steps (Michael)
+- In case others are interested: simplification improvements, e.g. definition of symbol groups for easier control of delta expansion (Michael) 
 
 Participants
 ------------
