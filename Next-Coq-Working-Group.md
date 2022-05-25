@@ -22,3 +22,4 @@ Participants
 - Ali Caglayan
 - Théo Zimmermann
 - Gaëtan Gilbert
+- Michael Sögtrop
