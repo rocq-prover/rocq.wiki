@@ -26,3 +26,9 @@ Participants
 - Michael Sögtrop
 - Emilio J. Gallego Arias
 - Enrico Tassi
+
+Side Topics
+-----------
+
+- Statically linking plugins (and putting dynlink to rest) (Ali)
+
