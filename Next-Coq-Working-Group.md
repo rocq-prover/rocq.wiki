@@ -9,7 +9,7 @@ Topics
 Please suggest topics here so that we can prepare the agenda
 
 - The development process, what works what does not, what we like what we don't... (Enrico)
-- Technical coordination & roadmap (Maxime)
+- Technical coordination & roadmap (Maxime, 2h)
 - A new universe checking algorithm? (Matthieu)
 - First results on the Coq Community Survey and a discussion about the possible renaming (Théo)
 - Statically linking plugins (and putting dynlink to rest) (Ali)
