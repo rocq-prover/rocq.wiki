@@ -10,16 +10,16 @@ Schedule
 15/06
 * 09:30 Welcome coffee & introduction (Maxime)
 * 10:00 Coq Platform and release process review / feedback / lessons learned + Coq Platform next steps (Michael)
-* 11:30 8.16 release status
+* 11:30 8.16 release status (Pierre-Marie)
 * 12:00 Lunch
-* 14:00 Development process & technical coordination
-* 15:00 First results on the Coq Community Survey
-* 16:00 Roadmap
+* 14:00 Development process & technical coordination (Enrico & Maxime)
+* 15:00 First results on the Coq Community Survey (Théo)
+* 16:00 Roadmap (Maxime, collective)
 
 * 18:30 Social event
 
 16/06
-* 10:00 Renaming of Coq: decision & concrete plan
+* 10:00 Renaming of Coq: decision & concrete plan (collective)
 * 12:00 Lunch
 * 14:00 Technical session
   - Statically linking plugins (and putting dynlink to rest) (Ali)
