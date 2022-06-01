@@ -2,18 +2,30 @@ Organization
 ------------
 
 The next Coq Working Group will take place on June 15-16 in Sophia-Antipolis.
+Organizers : Maxime Dénès & Enrico Tassi
 
-Topics
-------
+Schedule
+--------
 
-Please suggest topics here so that we can prepare the agenda
+15/06
+* 09:30 Welcome coffee & introduction (Maxime)
+* 10:00 Coq Platform and release process review / feedback / lessons learned + Coq Platform next steps (Michael)
+* 11:30 8.16 release status
+* 12:00 Lunch
+* 14:00 Development process & technical coordination
+* 15:00 First results on the Coq Community Survey
+* 16:00 Roadmap
 
-- The development process, what works what does not, what we like what we don't... (Enrico, 45')
-- Technical coordination & roadmap (Maxime, 2h)
-- A new universe checking algorithm? (Matthieu)
-- First results on the Coq Community Survey and a discussion about the possible renaming (Théo): possibly in two parts, one on Wednesday at 3pm if we can find a room with video conferencing to be able to have a discussion with members of the Coq Community Survey WG, and one behind closed doors to discuss the renaming. 1 hour + 45 minutes.
-- Coq Platform and release process review / feedback / lessons learned + Coq Platform next steps (Michael)
-- In case others are interested: simplification improvements, e.g. definition of symbol groups for easier control of delta expansion (Michael) 
+* 18:30 Social event
+
+16/06
+* 10:00 Renaming of Coq: decision & concrete plan
+* 12:00 Lunch
+* 14:00 Technical session
+  - Statically linking plugins (and putting dynlink to rest) (Ali)
+  - simplification improvements, e.g. definition of symbol groups for easier control of delta expansion (Michael)
+  - A new universe checking algorithm? (Matthieu)
+* 18:00 End of the working group
 
 Participants
 ------------
@@ -26,9 +38,3 @@ Participants
 - Michael Sögtrop
 - Emilio J. Gallego Arias
 - Enrico Tassi
-
-Side Topics
------------
-
-- Statically linking plugins (and putting dynlink to rest) (Ali)
-
