@@ -38,3 +38,4 @@ Participants
 - Michael Sögtrop
 - Emilio J. Gallego Arias
 - Enrico Tassi
+- Yves Bertot
