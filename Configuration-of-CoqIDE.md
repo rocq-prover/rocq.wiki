@@ -41,15 +41,16 @@ Configuring the alternative set of bindings
 (4) Edit the file `coqide.keys` and insert the following lines at the bottom of the file:
 
 ```
-(gtk_accel_path "<Actions>/Navigation/Go to" "F5")
+(gtk_accel_path "<Actions>/Navigation/Run to cursor" "F5")
 (gtk_accel_path "<Actions>/Navigation/Backward" "F6")
 (gtk_accel_path "<Actions>/Navigation/Forward" "F7")
-(gtk_accel_path "<Actions>/Navigation/End" "F8")
+(gtk_accel_path "<Actions>/Navigation/Run to end" "F8")
 (gtk_accel_path "<Actions>/Navigation/Start" "F9")
 (gtk_accel_path "<Actions>/Navigation/Interrupt" "F12")
 (gtk_accel_path "<Actions>/Navigation/Previous" "")
 (gtk_accel_path "<Actions>/Navigation/Next" "")
 ```
+
 
 (5) Open CoqIDE and test whether the new bindings work. They should appear in the Navigation menu.
 
@@ -61,8 +62,8 @@ If you use other commands frequently, you can customize their bindings. To that 
 
 |       |     |
 |-------|-----|
-|before | `;(gtk_accel_path "/Navigation/_Go to/" "<Control><Alt>Right")` |
-|after  | `(gtk_accel_path "/Navigation/_Go to/" "F5")`                |
+|before | `;(gtk_accel_path "/Navigation/Run to cursor/" "<Control><Alt>Right")` |
+|after  | `(gtk_accel_path "/Navigation/Run to cursor/" "F5")`                |
 
 
 Troubleshooting
