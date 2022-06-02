@@ -15,6 +15,7 @@ The new bindings are then as follows:
 |Execute forward one step  | F7  |
 |Execute to the end        | F8  |
 |Start                     | F9  |
+|Reset                     | F11 |
 |Interrupt                 | F12 |
 
 
