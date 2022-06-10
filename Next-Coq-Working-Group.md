@@ -34,7 +34,7 @@ Participants
 - Matthieu Sozeau
 - Ali Caglayan
 - Théo Zimmermann
-- Gaëtan Gilbert
+- Gaëtan Gilbert (remote)
 - Michael Sögtrop
 - Emilio J. Gallego Arias
 - Enrico Tassi
