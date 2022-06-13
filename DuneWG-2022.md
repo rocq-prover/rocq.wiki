@@ -19,17 +19,19 @@ https://github.com/coq/coq/projects/15
 
 ### Improvements to coq stanza
 
+- Composing installed libs (This should be top priority IMO) (Ali)
 - Coqdoc support (+ other documentation support, alectryon, dpdgraph, proviola) (Ali)
-  - In progress https://github.com/ocaml/dune/pull/5695
+  - In progress https://github.com/ocaml/dune/pull/5695 (done)
+  - Lots to improve here IMO.
 - coqchk rules (Ali)
-- Error on warning for Coq (Ali)
+- Error on warning for Coq (Ali) (I think we already have this?)
 - Native support (e.g. not building by default, but declaring .cmxs targets anyway) (Ali)
 - Vos, vok support (Should be configurable, perhaps with a mode?) (Ali)
 - vio, vio2vo support (do we want to support this? I hear no, but it still exists) (Ali)
-- Extraction: https://github.com/ocaml/dune/issues/4158
+- Extraction: https://github.com/ocaml/dune/issues/4158 https://github.com/coq/coq/pull/16126
 - coqffi https://github.com/ocaml/dune/pull/4007
 - Install rules for Coq
-- Compositionality
+- Compositionality (done for workspaces)
 - External dependencies (external libs)
 - Sandboxing for coq theory rules
 
