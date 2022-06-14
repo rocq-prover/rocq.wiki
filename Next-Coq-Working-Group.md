@@ -4,7 +4,7 @@ Organization
 The next Coq Working Group will take place on June 15-16 in Sophia-Antipolis.
 Organizers : Maxime Dénès & Enrico Tassi
 
-At the entrance ask for the organizers, or go to Kann directly if you know where it is. You don't need a badge to get in this building.
+At the entrance ask for the organizers, or go to Kann directly if you know where it is. You don't need a badge to get in this building. A breakfast should be waiting for you.
 
 Schedule
 --------
