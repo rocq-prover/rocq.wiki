@@ -49,8 +49,12 @@ Questions raised during Theo's talk:
 - No result made public yet? Not yet, only about UI used
 - How many result had X-survey? 750 ocaml, 800 elm, 1000 nixos, (550 coq)
 - Repeat the survey to identify trends? A lot of work, but a good idea. We'd need a recurring WG. More surveys should be more light weight (same questions, python analysis tool is reusable).
-- Can we know how people found the survey? We have a referral link, missing in 1/2 cases, missing from Zulip. For twitter we know, 1/3 (of the 1/2) came from there. From zimbra.inria.fr they had a referral, but not from, say, thunderbird
-
+- feedback about the tooling provided by inria:
+  - they lost a few days of data once, seemed unreliable ... but the promised to not touch the system while the survey was running
+  - good having the inria branding
+  - limesurvey is a bit hard but powerful, Theo would reuse it
+  - GPDR compliant
+  - gitlab.inria.fr also GPDR compliant (for data post processing)
 
 
 
