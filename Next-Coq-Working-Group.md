@@ -6,6 +6,8 @@ Organizers : Maxime Dénès & Enrico Tassi
 
 At the [entrance](https://goo.gl/maps/PqoBs3FzbSBNxD4C8) ask for the organizers, or go to then Kahn building directly if you know where it is. You don't need a badge to get in this building. A breakfast should be waiting for you.
 
+[Notes](https://github.com/coq/coq/wiki/Coq-Working-Group-15-06-2022-Notes) (Enrico taking notes)
+
 Schedule
 --------
 
