@@ -38,5 +38,21 @@ Platform and release timing
   - ring changes?
 
 
+Coq Users Survey
+=================
+
+Questions raised during Theo's talk:
+- Little feedback in Japan => probably because no translation in Japanese 
+- Isn't Rust a functional language? => Not according to the poll makers (or Enrico for what that matters)
+- Private sector = Industry? yes
+- Industrial application in the graph = Industrial application OR industrial research
+- No result made public yet? Not yet, only about UI used
+- How many result had X-survey? 750 ocaml, 800 elm, 1000 nixos, (550 coq)
+- Repeat the survey to identify trends? A lot of work, but a good idea. We'd need a recurring WG. More surveys should be more light weight (same questions, python analysis tool is reusable).
+- Can we know how people found the survey? We have a referral link, missing in 1/2 cases, missing from Zulip. For twitter we know, 1/3 (of the 1/2) came from there. From zimbra.inria.fr they had a referral, but not from, say, thunderbird
+
+
+
+
 
 
