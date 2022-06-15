@@ -4,12 +4,12 @@ Organization
 The next Coq Working Group will take place on June 15-16 in the [Sophia-Antipolis INRIA center](https://www.inria.fr/en/how-get-inria-centre-universite-cote-dazur-and-its-montpellier-antenna).
 Organizers : Maxime Dénès & Enrico Tassi
 
-At the [entrance](https://goo.gl/maps/PqoBs3FzbSBNxD4C8) ask for the organizers, or go to Kann directly if you know where it is. You don't need a badge to get in this building. A breakfast should be waiting for you.
+At the [entrance](https://goo.gl/maps/PqoBs3FzbSBNxD4C8) ask for the organizers, or go to then Kahn building directly if you know where it is. You don't need a badge to get in this building. A breakfast should be waiting for you.
 
 Schedule
 --------
 
-15/06 - building Kann
+15/06 - building Kahn
 * 09:30 Welcome coffee & introduction (Maxime)
 * 10:00 Coq Platform and release process review / feedback / lessons learned + Coq Platform next steps (Michael)
 * 11:30 8.16 release status (Pierre-Marie)
@@ -20,7 +20,7 @@ Schedule
 
 * 18:30 Social event
 
-16/06 - building Kann
+16/06 - building Kahn
 * 10:00 Renaming of Coq: decision & concrete plan (collective)
 * 12:00 Lunch
 * 14:00 Technical session
