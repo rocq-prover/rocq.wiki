@@ -30,6 +30,13 @@ We like the idea of the board.
 
 Technical issues are discussed separately, we hope dune will help on windows, we need some form of caching and possibly modular installers, but that won't happen in less than 2 years.
 
+Platform and release timing
+===========================
+
+- Usually easy, but in 8.16 more problems (many break):
+  - renaming primitive int library
+  - ring changes?
+
 
 
 
