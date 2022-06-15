@@ -2,11 +2,10 @@ Coq developers and users gather once every month in Paris and through video-conf
 
 [The next Coq Working Group](Next-Coq-Working-Group) info.
 
-- [Coq Hackaton and WG Feb. 2022](CoqWG-2022-02)
-
 Latest Coq WG's (in inverse chronogical order)
 ----------------------------------------------
 
+-   [Coq Hackaton and WG Feb. 2022](CoqWG-2022-02)
 -   [CoqWG 2020-05-04](CoqWG-2020-05-04)
 -   [CoqWG 2019-12-{16,17}](CoqWG-2019-12-16)
 -   [CoqWG 2019-10-{01,02}](CoqWG-2019-10)
