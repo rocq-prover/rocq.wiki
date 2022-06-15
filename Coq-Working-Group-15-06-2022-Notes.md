@@ -21,4 +21,11 @@ MS: thinks there should be an editorial board, formally stated
 
 About the editorial board:
   - should also take care of handling removals, so far never happened, but will
+  - statistics would help this work
+  - so far no rejection, but additions to the "extended part" of the platform
+  - maybe cover multiple networks (US / Europe)
+  - Names in the air: Yves Bertot and Andrew Appel with freedom to delegate or ask others, like Karl Palmskog
+
+
+
 
