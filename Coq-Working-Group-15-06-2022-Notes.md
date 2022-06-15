@@ -7,4 +7,13 @@ MS: How inclusion process in the platform should work? It impacts:
 ALI: How bout installer which download more stuff?
     - we need .vo files which are portable across systems or it gets nasty
     - easy to do on windows, hard on Max, Enrico does not know how to do it on Snap
+Numbers:
+    - Linux 800 users on snap
+    - Win/Mac 5K maybe
+More about the download size:
+    - when it gets too large, it is too late (since we don't want to remove stuff)
+MS: thinks there should be an editorial board, formally stated
+    - with people knowledgeable about all the parts (eg Prog Lang, Math...)
 
+About the editorial board:
+    - should also take care of handling removals, so far never happened, but will
