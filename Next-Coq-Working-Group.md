@@ -11,7 +11,7 @@ At the [entrance](https://goo.gl/maps/PqoBs3FzbSBNxD4C8) ask for the organizers,
 Schedule
 --------
 
-15/06 - building Kahn
+15/06 - Kahn building
 * 09:30 Welcome coffee & introduction (Maxime)
 * 10:00 Coq Platform and release process review / feedback / lessons learned + Coq Platform next steps (Michael)
 * 11:30 8.16 release status (Pierre-Marie)
@@ -22,7 +22,7 @@ Schedule
 
 * 18:30 Social event
 
-16/06 - building Kahn
+16/06 - Kahn building
 * 10:00 Renaming of Coq: decision & concrete plan (collective)
 * 12:00 Lunch
 * 14:00 Technical session
