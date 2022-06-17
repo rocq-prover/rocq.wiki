@@ -33,7 +33,6 @@ Layout of Proofs
 
 -   Start the proofs using a line containing `Proof.`
 -   When a tactic generates more than one subgoal use indentation for tactics that are used for solving each subgoal.
--   When a tactic solves a subgoal use `...` (triple dot) instead of `.` (single dot).
 -   Use comments when using complicated or lengthy proof segments on subgoals of `case`, `induction`, `destruct` and their friends.
 -   Use blank lines to separate different segments of the proof.
 
