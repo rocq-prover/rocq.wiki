@@ -4,6 +4,8 @@ The Dune Hacking Event and Working Group Summer 2022 Edition will take place Wed
 
 We will use Zoom, link will be posted before the Event.
 
+We are using this Zulip topic for coordination: https://coq.zulipchat.com/#narrow/stream/240550-Dune-devs-.26-users/topic/Dune.20Hacking.20event
+
 ## Topics for discussion
 
 Here are some preliminary things we might like to discuss / work on in this working group.
