@@ -1,6 +1,8 @@
 # Dune Working Group
 
-The Dune Hacking Event and Working Group Summer 2022 Edition will take place Wed June 22th 2022 , in Paris afternoon time.
+The Dune Hacking Event and Working Group Summer 2022 Edition will take place Wed June 22th 2022 , 4pm-7pm Paris time.
+
+We will use Zoom, link will be posted before the Event.
 
 ## Topics for discussion
 
