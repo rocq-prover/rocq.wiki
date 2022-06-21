@@ -55,7 +55,7 @@ https://github.com/coq/coq/projects/15
 
 ## Participants
 
-- Emilio
+- Emilio J. Gallego Arias
 - Ali Caglayan
 - Rudi Grinberg
 
