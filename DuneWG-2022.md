@@ -9,6 +9,9 @@ We are using this Zulip topic for coordination: https://coq.zulipchat.com/#narro
 ## Log
 
 - Implementation of queries to Coq (such as %{coq:config}) so we (and users) can setup conditional rules.
+  We implemented a coq-version variable. Questions about what that variable means were raised.
+
+- Michael Soegtrop did a review of Dune documentation and terminology, and discuss their notes.
 
 ## Topics for discussion
 
