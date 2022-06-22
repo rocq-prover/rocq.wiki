@@ -6,6 +6,10 @@ We will use Zoom https://wesleyan.zoom.us/j/8577973776
 
 We are using this Zulip topic for coordination: https://coq.zulipchat.com/#narrow/stream/240550-Dune-devs-.26-users/topic/Dune.20Hacking.20event
 
+## Log
+
+- Implementation of queries to Coq (such as %{coq:config}) so we (and users) can setup conditional rules.
+
 ## Topics for discussion
 
 Here are some preliminary things we might like to discuss / work on in this working group.
