@@ -2,7 +2,7 @@
 
 The Dune Hacking Event and Working Group Summer 2022 Edition will take place Wed June 22th 2022 , 4pm-7pm Paris time.
 
-We will use Zoom, link will be posted before the Event.
+We will use Zoom https://wesleyan.zoom.us/j/8577973776
 
 We are using this Zulip topic for coordination: https://coq.zulipchat.com/#narrow/stream/240550-Dune-devs-.26-users/topic/Dune.20Hacking.20event
 
