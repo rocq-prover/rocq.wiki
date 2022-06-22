@@ -13,6 +13,8 @@ We are using this Zulip topic for coordination: https://coq.zulipchat.com/#narro
 
 - Michael Soegtrop did a review of Dune documentation and terminology, and discussed their notes.
 
+- Discussion over warnings was held, very interesting points reached.
+
 ## Topics for discussion
 
 Here are some preliminary things we might like to discuss / work on in this working group.
