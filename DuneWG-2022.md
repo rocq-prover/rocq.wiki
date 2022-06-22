@@ -15,6 +15,8 @@ We are using this Zulip topic for coordination: https://coq.zulipchat.com/#narro
 
 - Discussion over warnings was held, very interesting points reached.
 
+- We also discussed on-demand compilation and deeper integration of Coq with Dune.
+
 ## Topics for discussion
 
 Here are some preliminary things we might like to discuss / work on in this working group.
