@@ -14,6 +14,7 @@ We are using this Zulip topic for coordination: https://coq.zulipchat.com/#narro
   + https://github.com/ocaml/dune/pull/5914
 
 - Michael Soegtrop did a review of Dune documentation and terminology, and discussed their notes.
+  + Notes here https://github.com/ocaml/dune/issues/5915
 
 - Discussion over warnings was held, very interesting points reached.
 
