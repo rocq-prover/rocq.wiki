@@ -1,4 +1,4 @@
-This page explains how to change the navigation shortcuts.
+This page explains how to change the navigation shortcuts for Coq >= 8.15. (In prior versions, menu names were slightly different.)
 
 The default key bindings of CoqIDE are often problematic because they conflict with the window manager. Moreover, the default bindings are not efficient at all: the most useful action requires pressing a combination of 3 keys... Fortunately, it is straightforward to update the bindings.
 
