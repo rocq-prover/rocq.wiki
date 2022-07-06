@@ -16,6 +16,7 @@ List of Calls:
 --------------
 
 Format for the page is `YYYY-MM-DD.md`:
+- No Coq Call on 2022-07-06
 - [Coq-Call-2022-06-29](Coq-Call-2022-06-29)
 - No Coq Call on 2022-06-22 (during TYPES)
 - No Coq Call on 2022-06-15 (WG)
