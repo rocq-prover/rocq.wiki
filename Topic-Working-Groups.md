@@ -16,3 +16,4 @@ Each group has a coordinator which is responsible of scheduling and agenda; to s
 - [Topic Working Group: User Interfaces](Coq-Topic-Working-Group-User-Interfaces)
 - [Topic Working Group: Document Data and Machine Learning Platform](Coq-Topic-Working-Group-Document-Data-and-Machine-Learning-Platform)
 - [Topic Working Group: OCaml Multicore](Coq-Topic-Working-Group-Multicore)
+- [Topic Working Group: Meta Programming Rosetta Stone](wiki/Coq-Topic-Working-Group-Meta-Programming-Rosetta-Stone)
