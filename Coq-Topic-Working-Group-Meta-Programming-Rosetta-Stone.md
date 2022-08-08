@@ -1,10 +1,10 @@
 The goal of this working group is to come up with an example for a meta programming / tactic language / plugin implemented in the various common meta programming languages, namely:
 
 - OCaml
-- Ltac (M. Soegtrop)
+- Ltac (M. Soegtrop) (L. Dubois de Prisque)
 - Mtac2 (Janno)
 - Ltac2 (M. Soegtrop)
-- MetaCoq
+- MetaCoq (L. Dubois de Prisque)
 - Elpi
 
 Details (meeting schedule) are TBD.
