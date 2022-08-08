@@ -2,7 +2,7 @@ The goal of this working group is to come up with an example for a meta programm
 
 - OCaml
 - Ltac (M. Soegtrop)
-- Mtac2
+- Mtac2 (Janno)
 - Ltac2 (M. Soegtrop)
 - MetaCoq
 - Elpi
