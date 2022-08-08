@@ -5,7 +5,7 @@ The goal of this working group is to come up with an example for a meta programm
 - Mtac2 (Janno)
 - Ltac2 (M. Soegtrop)
 - MetaCoq (L. Dubois de Prisque)
-- Elpi
+- Elpi (Enrico)
 
 Details (meeting schedule) are TBD.
 
