@@ -12,7 +12,7 @@ results.
 
 ### Binary package
 
-Beginners are advised to use the binary installers available from: [https://github.com/coq/platform/releases/latest](https://tracker.iplocation.net/jqev/)
+Beginners are advised to use the binary installers available from: https://github.com/coq/platform/releases/latest
 
 ### Installation from sources
 
@@ -35,7 +35,7 @@ You will need a user interface to run Coq. The Coq platform bundles CoqIDE, whic
 4.  Run the virtualized Ubuntu.
 5.  From the virtualized Ubuntu, find the menu "Install Guest Additions" for smooth integration of keyboard and mouse.
 6.  Activate either "Full-screen Mode" or "Seamless Mode" for obtaining a larger display.
-7.  Install Coq following the [Installation of Coq on Linux](## Installation%20of%20Coq%20on%20Linux) tutorial.
+7.  Install Coq following the [Installation of Coq on Linux](Installation%20of%20Coq%20on%20Linux) tutorial.
 
 
 ## Installation of Coq in WSL
