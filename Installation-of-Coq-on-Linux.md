@@ -39,6 +39,8 @@ Complete instructions are available at https://coq.inria.fr/opam-using.html. The
 ![Debian 11 package](https://repology.org/badge/version-for-repo/debian_11/coq.svg)
 ![Debian 10 package](https://repology.org/badge/version-for-repo/debian_10/coq.svg) \
 ![Fedora Rawhide package](https://repology.org/badge/version-for-repo/fedora_rawhide/coq.svg)
+![Fedora 37 package](https://repology.org/badge/version-for-repo/fedora_37/coq.svg)
+![Fedora 36 package](https://repology.org/badge/version-for-repo/fedora_36/coq.svg)
 ![Fedora 35 package](https://repology.org/badge/version-for-repo/fedora_35/coq.svg)
 ![Fedora 34 package](https://repology.org/badge/version-for-repo/fedora_34/coq.svg) \
 ![Gentoo package](https://repology.org/badge/version-for-repo/gentoo/coq.svg) \
@@ -47,6 +49,11 @@ Complete instructions are available at https://coq.inria.fr/opam-using.html. The
 ![nixpkgs unstable package](https://repology.org/badge/version-for-repo/nix_unstable/coq.svg)
 ![nixpkgs stable package](https://repology.org/badge/version-for-repo/nix_stable/coq.svg) \
 ![openSUSE Tumbleweed package](https://repology.org/badge/version-for-repo/opensuse_tumbleweed/coq.svg)
+![openSUSE Leap 15.4 package](https://repology.org/badge/version-for-repo/opensuse_leap_15_4/coq.svg) \
+![Ubuntu 22.10 package](https://repology.org/badge/version-for-repo/ubuntu_22_10/coq.svg)
+![Ubuntu 22.04 package](https://repology.org/badge/version-for-repo/ubuntu_22_04/coq.svg)
+![Ubuntu 20.04 package](https://repology.org/badge/version-for-repo/ubuntu_20_04/coq.svg)
+![Ubuntu 18.04 package](https://repology.org/badge/version-for-repo/ubuntu_18_04/coq.svg)
 
 Depending on your distribution, your package manager may include an up-to-date Coq package, or a very outdated one.
 On any Linux distribution, you can rely on [[Nix]] to get the latest stable version (or even the development version) and some additional packages.
