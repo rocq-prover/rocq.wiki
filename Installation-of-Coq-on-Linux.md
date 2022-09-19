@@ -47,13 +47,13 @@ Complete instructions are available at https://coq.inria.fr/opam-using.html. The
 ![Manjaro testing package](https://repology.org/badge/version-for-repo/manjaro_testing/coq.svg)
 ![Manjaro stable package](https://repology.org/badge/version-for-repo/manjaro_stable/coq.svg) \
 ![nixpkgs unstable package](https://repology.org/badge/version-for-repo/nix_unstable/coq.svg)
-![nixpkgs stable package](https://repology.org/badge/version-for-repo/nix_stable/coq.svg) \
+![NixOS 22.05 package](https://repology.org/badge/version-for-repo/nix_stable_22_05/coq.svg)
+![NixOS 21.11 package](https://repology.org/badge/version-for-repo/nix_stable_21_11/coq.svg) \
 ![openSUSE Tumbleweed package](https://repology.org/badge/version-for-repo/opensuse_tumbleweed/coq.svg)
 ![openSUSE Leap 15.4 package](https://repology.org/badge/version-for-repo/opensuse_leap_15_4/coq.svg) \
 ![Ubuntu 22.10 package](https://repology.org/badge/version-for-repo/ubuntu_22_10/coq.svg)
 ![Ubuntu 22.04 package](https://repology.org/badge/version-for-repo/ubuntu_22_04/coq.svg)
 ![Ubuntu 20.04 package](https://repology.org/badge/version-for-repo/ubuntu_20_04/coq.svg)
-![Ubuntu 18.04 package](https://repology.org/badge/version-for-repo/ubuntu_18_04/coq.svg)
 
 Depending on your distribution, your package manager may include an up-to-date Coq package, or a very outdated one.
 On any Linux distribution, you can rely on [[Nix]] to get the latest stable version (or even the development version) and some additional packages.
