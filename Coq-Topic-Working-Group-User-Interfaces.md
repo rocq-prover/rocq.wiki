@@ -10,7 +10,7 @@ is a bit orthogonal.
 It seems that a bi-monthly meeting could work, but still to be
 discussed, we will soon add a poll.
 
-- Kick-off meeting: TBA
+- Kick-off meeting: https://framadate.org/6kZXw3Mdwr7eMlmV
 
 ### Zulip Stream for Discussion
 
@@ -21,11 +21,12 @@ discussed, we will soon add a poll.
 - Emilio J. Gallego Arias
 - Matthieu Sozeau
 
-### Topics
+### Agenda
 
-- Incremental Checking
-- Document formats / exploration / visualization
-- Notations and display
+• Emilio and Ali summarise their current work
+• Maxime and Enrico summarise their current work
+• Discussion on how the different initiatives can work together
+• Organization of development
 
 ### Related projects
 
