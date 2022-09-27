@@ -19,6 +19,7 @@ discussed, we will soon add a poll.
 ### Participants [in alphabetical order]
 
 - Emilio J. Gallego Arias
+- Matthieu Sozeau
 
 ### Topics
 
