@@ -10,7 +10,7 @@ is a bit orthogonal.
 It seems that a bi-monthly meeting could work, but still to be
 discussed, we will soon add a poll.
 
-- Kick-off meeting: https://framadate.org/6kZXw3Mdwr7eMlmV
+- Kick-off meeting (virtual): https://framadate.org/6kZXw3Mdwr7eMlmV
 
 ### Zulip Stream for Discussion
 
