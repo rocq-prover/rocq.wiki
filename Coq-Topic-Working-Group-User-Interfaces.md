@@ -23,10 +23,10 @@ discussed, we will soon add a poll.
 
 ### Agenda
 
-• Emilio and Ali summarise their current work
-• Maxime and Enrico summarise their current work
-• Discussion on how the different initiatives can work together
-• Organization of development
+- Emilio and Ali summarise their current work
+- Maxime and Enrico summarise their current work
+- Discussion on how the different initiatives can work together
+- Organization of development
 
 ### Related projects
 
