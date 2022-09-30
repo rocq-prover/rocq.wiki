@@ -10,7 +10,7 @@ is a bit orthogonal.
 It seems that a bi-monthly meeting could work, but still to be
 discussed, we will soon add a poll.
 
-- Kick-off meeting (virtual): https://framadate.org/6kZXw3Mdwr7eMlmV
+- Kick-off meeting (virtual): Friday October 14th, 9am-noon / 2pm-5pm (if needed).
 
 ### Zulip Stream for Discussion
 
