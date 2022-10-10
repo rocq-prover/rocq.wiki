@@ -23,7 +23,7 @@ discussed, we will soon add a poll.
 
 ### Agenda
 
-- 9am - 10am: Maxime and Enrico summarise their current work (following up from last WG)
+- 9am - 9.30am: Maxime and Enrico summarise their current work (following up from last WG)
 - 9.30am - 11.30 am: Emilio and Ali summarise their current work (with updates from last WG) 
 - 11.30am - 12am: Discussion on how the two initiatives can work together and organization of development
 
