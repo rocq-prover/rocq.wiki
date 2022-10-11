@@ -2,8 +2,8 @@ The [Nix] package manager can be used on any Linux distribution or on macOS or o
 (thanks to [Windows Subsystem for Linux][WSL]).
 It is a source-based package manager with a binary cache.
 
-The nixpkgs collection includes packages for the latest releases but also some older releases
-(going back to Coq 8.5 at the time of writing): when installing any of these Coq versions, the
+The nixpkgs collection includes packages for the latest Coq releases but also many older releases
+(going back to Coq 8.6 at the time of writing): when installing any of these Coq versions, the
 package binary will be fetched from Nix's official binary cache.
 
 The collection also includes many Coq libraries and plugins.
@@ -13,10 +13,10 @@ otherwise Nix will build these packages from sources.
 
 You can find the available packages (for the default version of Coq) thanks to [Nix search](https://search.nixos.org/packages?channel=unstable&from=50&size=50&sort=relevance&query=coq).
 
-The following command will install Coq 8.12 from nixpkgs:
+The following command will install Coq 8.16 from nixpkgs:
 
 ```
-nix-env -f '<nixpkgs>' -iA coq_8_12
+nix-env -f '<nixpkgs>' -iA coq_8_16
 ```
 
 The following command will open a shell where the default Coq version and the Bignums package are available (and `$COQPATH` has been set properly):
@@ -25,58 +25,69 @@ The following command will open a shell where the default Coq version and the Bi
 nix-shell -p coq coqPackages.bignums
 ```
 
-## Coq Nix Toolbox
-
-A Nix toolbox is available at https://github.com/coq-community/coq-nix-toolbox to simplify setting up a project for use with Nix and generating CI configuration files. See the documentation on this repository to learn more. See also:
-<https://github.com/coq-community/manifesto/wiki/Continuous-Integration-with-Nix>.
-
-Thanks to this toolbox, it is easy to test the current development version of Coq:
+Or using Nix flakes and the Nix 2.0 CLI:
 
 ```
-nix-shell https://coq.inria.fr/nix/toolbox --arg override '{coq = "master";}'
+nix shell nixpkgs#coq nixpkgs#coqPackages.bignums
 ```
 
-or even the version in an open PR:
+## CoqIDE
 
+Starting with Coq 8.14, CoqIDE is split into a separate package. Note that you still need to explicitly request Coq to avoid CoqIDE silently picking a globally installed version of Coq (see [#16521](https://github.com/coq/coq/issues/16521)). So to get CoqIDE 8.15, you can do the following:
+
+```sh
+nix-shell coq_8_15 coqPackages_8_15.coqide --run coqide
 ```
-nix-shell https://coq.inria.fr/nix/toolbox --arg override '{coq = "#NNNNN";}'
-```
 
-[Nix]: https://nixos.org/nix/
-[WSL]: https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux
-
-
-## Historic Coq versions using Nix
-
-You can download and run older versions of Coq using Nix.
-
-Using Nix flakes, you can run coqide like:
+Or with Nix flakes:
 
 ```sh
 nix shell nixpkgs#coq_8_15 nixpkgs#coqPackages_8_15.coqide -c coqide
 ```
 
-This will setup and run CoqIDE 8.15.2 given a recent enough nixpkgs. Note that
-it is important to also include coq_8_15 here otherwise CoqIDE will look at the
-globally installed version of Coq without complaining.
+And for versions older than Coq 8.14, the following works:
 
-Before 8.14, CoqIDE was included in the main Coq package so you only need to do:
+```sh
+nix-shell coq_8_12 --run coqide
+```
+
+or
 
 ```sh
 nix shell nixpkgs#coq_8_12 -c coqide
 ```
 
-TODO: nix-shell command should probably be here as well since most people will
-be using those
+Also note the `buildIde = true;` argument in the [Overriding Coq](#overriding-coq) section below.
 
+## Coq Nix Toolbox
+
+A Nix toolbox is available at https://github.com/coq-community/coq-nix-toolbox to simplify setting up a project for use with Nix and generating CI configuration files. See the documentation on this repository to learn more. See also:
+<https://github.com/coq-community/manifesto/wiki/Continuous-Integration-with-Nix>.
+
+## Overriding Coq
+
+The Coq derivation supports several arguments, whose value can be overridden, including a very powerful `version` argument (see the description of the supported values [here](https://nixos.org/manual/nixpkgs/unstable/#coq-packages-attribute-sets-coqpackages)). In particular, it is easy to test the current development version of Coq:
+
+```
+nix-shell -p 'coq.override { version = "master"; buildIde = true; }' --run coqide
+```
+
+or even the version in an open PR:
+
+```
+nix-shell -p 'coq.override { version = "#NNNNN"; buildIde = true; }' --run coqide
+```
+
+## Historic Coq versions using Nix
+
+As already explained above, many Coq versions are available through nixpkgs, and you can get access to them using a version specific attribute. By overriding Coq, you can get an even larger number of versions, such as previous patch-level releases which are known to nixpkgs, but not exposed through an attribute. See the list of known releases in the Coq derivation source: https://github.com/NixOS/nixpkgs/blob/nixos-22.05/pkgs/applications/science/logic/coq/default.nix#L201. Finally, you can also use an older nixpkgs version (see the list below) to get any previously available Coq version and have some assurance that it will compile fine. Note that since all the dependencies will come from this old nixpkgs version, this may eat much more disk space than the previous solutions.
 
 ### Nixpkgs Version List
 
 Here are a list of hashes for nixpkgs where a version of Coq was introduced.
 
-Each minor version may have several patches so the specific nixpkgs hash has
-been provided. Note that new nixpkgs still support the older versions of Coq if
-the coq_X_Y package name is used. Newer nixpkgs may however drop support for
+Each major version of Coq may have several patch-level releases, so the specific nixpkgs hash in which each of those has been introduced is provided. Note that new nixpkgs still support the older versions of Coq if
+the `coq_X_Y` package name is used. Newer nixpkgs may however drop support for
 these older versions.
 
 
@@ -124,3 +135,6 @@ V8.2pl1 a0207b3dc7ff3583df37f2bb8bab939390f964c7 No CoqIDE!
 V8.1pl2 12ca68d11447fc5e9d3163caf822b6e98b3a65af No CoqIDE!
 ```
 
+
+[Nix]: https://nixos.org/nix/
+[WSL]: https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux
