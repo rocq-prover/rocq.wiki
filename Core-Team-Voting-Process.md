@@ -7,6 +7,6 @@ it is its responsibility to enforce the decision.
 - Core team members each have a vote (including coordinator).
 - Abstention is ok. Delegation of a vote is ok.
 - Majority of 2/3 of expressed votes.
-- Votes take place online with a 72hr voting window
+- Votes take place online, anonymously, with a 72hr voting window
 - Decision to take a vote is taken by the coordinator, taking
   input from the core team members.
