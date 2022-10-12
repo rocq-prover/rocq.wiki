@@ -8,7 +8,7 @@ responsibility to enforce the decision.
 - Core team members each have a vote (including coordinator).
   The quorum is the whole core team.
 - Abstention is ok. Delegation of a vote is ok.
-- Majority of 2/3 of casted votes.
+- Majority of >= 2/3 of casted votes (in Q)
 - Votes take place online, anonymously, within a 72hr voting window.
 - The vote must be announced with precise options 2 weeks in advance by
   the coordinator.
