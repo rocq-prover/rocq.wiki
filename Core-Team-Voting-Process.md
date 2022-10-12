@@ -1,7 +1,7 @@
 This is just a proposal at this stage.
 
 To resolve certain conflicting situations, the core team can proceed
-to vote on a yes/no decision, as an ultimate recourse in case consensus
+to vote on a binary decision, as an ultimate recourse in case consensus
 cannot be reached. The result binds the core team only and it is its 
 responsibility to enforce the decision.
 
@@ -14,3 +14,7 @@ responsibility to enforce the decision.
   the coordinator.
 - Decision to take a vote is taken by the coordinator, taking
   input from the core team members.
+- In case a majority of >= 2/3 cannot be reached, the coordinator can 
+  decide to launch a second vote (with the same announcement conditions)
+  to be decided by > 50% majority. In case of a tie, the coordinator's
+  vote decides the election.
