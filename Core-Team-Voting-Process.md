@@ -1,8 +1,9 @@
 This is just a proposal at this stage.
 
 To resolve certain conflicting situations, the core team can proceed
-to vote on a yes/no decision. The result binds the core team only and
-it is its responsibility to enforce the decision.
+to vote on a yes/no decision, as an ultimate recourse in case consensus
+cannot be reached. The result binds the core team only and it is its 
+responsibility to enforce the decision.
 
 - Core team members each have a vote (including coordinator).
 - Abstention is ok. Delegation of a vote is ok.
