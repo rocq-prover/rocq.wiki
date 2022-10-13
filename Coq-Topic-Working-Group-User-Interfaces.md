@@ -10,7 +10,7 @@ is a bit orthogonal.
 It seems that a bi-monthly meeting could work, but still to be
 discussed, we will soon add a poll.
 
-- Kick-off meeting (virtual): Friday October 14th, 9am-noon / 2pm-5pm (if needed).
+- Kick-off meeting (virtual): Friday October 14th, 10am-1pm / 2pm-5pm (if needed).
 
 ### Zulip Stream for Discussion
 
@@ -23,10 +23,14 @@ discussed, we will soon add a poll.
 
 ### Agenda
 
-- 9am - 9.30am: Maxime and Enrico summarise their current work (following up from last WG)
-- 9.30am - 11.30 am: Emilio and Ali summarise their current work (with updates from last WG) 
-- 11.30am - 12am: Discussion on how the two initiatives can work together and organization of development
+- 10am - 10.30am: Maxime and Enrico summarise their current work (following up from last WG)
+- 10.30am - 12.30 pm: Emilio and Ali summarise their current work (with updates from last WG) 
+- 12.30pm - 1pm: Discussion on how the two initiatives can work together and organization of development
+  + Frequency and format of the WG
+  + Freezing work on XML protocol / STM?
+  + WG membership requirements
 
 ### Related projects
 
 - Link Coq UI list
+- coq-lsp: https://github.com/ejgallego/coq-lsp
