@@ -34,3 +34,4 @@ discussed, we will soon add a poll.
 
 - Link Coq UI list
 - coq-lsp: https://github.com/ejgallego/coq-lsp
+- jsCoq: https://github.com/jscoq/jscoq
