@@ -14,6 +14,6 @@ responsibility to enforce the decision.
 - Decision to take a vote is taken by the coordinator, taking
   input from the core team members.
 - In case a majority of >= 2/3 cannot be reached, the coordinator can 
-  decide to launch a second vote (with the same announcement conditions)
-  to be decided by > 50% majority. In case of a tie, the coordinator's
-  vote decides the election.
+  decide to launch a second vote with the same announcement conditions and
+  same rules except it is to be decided by > 50% majority. The coordinator's
+  vote is decisive in case of a tie in this second round.
