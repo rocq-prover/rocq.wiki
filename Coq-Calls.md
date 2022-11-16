@@ -18,7 +18,7 @@ List of Calls:
 Format for the page is `YYYY-MM-DD.md`:
 
 - [Coq-Call-2022-12-14](Coq-Call-2022-12-14)
-- [Coq-Call-2022-12-07](Coq-Call-2022-12-07)
+- [Coq-Call-2022-12-07](Coq-Call-2022-12-07) (likely not Coq Call, math-comp workshop)
 - [Coq-Call-2022-11-30](Coq-Call-2022-11-30)
 - [Coq-Call-2022-11-23](Coq-Call-2022-11-23)
 - [Coq-Call-2022-11-16](Coq-Call-2022-11-16)
