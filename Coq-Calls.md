@@ -11,8 +11,8 @@ For last-minute details about who will be available for a call or whether a call
 ### Guidelines
 
 - Add any topic you want the team to discuss _along with_ the name of the discussion leader *and* a time estimate for easier scheduling.
-- Topics should be set well in advance, by wednesday morning.
-- One cannot take more than a 30 minute slot. If a subject requires more time, setup a specific conference call on it.
+- Topics should be set well in advance, by Wednesday morning at the latest.
+- One cannot take more than a 30-minute slot. If a subject requires more time, setup a specific conference call on it.
 
 ### Joining the call
 
@@ -25,7 +25,7 @@ List of Calls:
 Format for the page is `YYYY-MM-DD.md`:
 
 - [Coq-Call-2022-12-14](Coq-Call-2022-12-14)
-- [Coq-Call-2022-12-07](Coq-Call-2022-12-07) (likely not Coq Call, math-comp workshop)
+- No Coq Call on 2022-12-07 (math-comp workshop)
 - [Coq-Call-2022-11-30](Coq-Call-2022-11-30)
 - No Coq Call on 2022-11-23
 - [Coq-Call-2022-11-16](Coq-Call-2022-11-16)
