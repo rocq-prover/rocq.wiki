@@ -9,7 +9,7 @@
 
 ## Events
 - [Coq *weekly* Calls](Coq-Calls)
-- [Coq *monthly* Working Groups](Coq-Working-Groups)
+- [Coq ~~*monthly*~~ Working Groups](Coq-Working-Groups)
 - [Coq *topic* Working Groups](Topic-Working-Groups)
 - [Coq *yearly* Users and Developers Workshops](CoqImplementorsWorkshop)
 - [Release Plan](Release-Plan)
