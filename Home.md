@@ -15,6 +15,7 @@ You need to install Coq and either CoqIDE (recommended for beginners) or Proof G
   - [Installation of Coq on Mac](Installation%20of%20Coq%20on%20Mac)
 - [Configuration of CoqIDE](Configuration%20of%20CoqIDE)
 - [Configuration of Proof General](Configuration%20of%20Proof%20General) (to be completed)
+- [Configuration of coq-lsp for VScode](Configuration-of-Coq-LSP)
 
 Coq official resources
 ======================
