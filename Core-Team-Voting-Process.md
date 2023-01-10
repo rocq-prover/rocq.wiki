@@ -1,4 +1,4 @@
-This is just a proposal at this stage.
+These rules were approved by the Coq Core Team on January 10th 2023.
 
 To resolve certain conflicting situations, the core team can proceed
 to vote on a binary decision, as an ultimate recourse in case consensus
