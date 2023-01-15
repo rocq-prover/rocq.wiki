@@ -130,7 +130,7 @@ The objective of this page is to list all the universities where Coq is taught i
 ## United States of America
 
 - Caltech:
-  - [CS 101-2: Interactive Theorem Proving](http://schedules.caltech.edu/syllabi/CS101-2_SP1920.pdf)
+  - [CS 128: Interactive Theorem Proving](https://www.cms.caltech.edu/academics/courses/cs-128)
   - [CS 118: Automata-Theoretic Software Analysis](https://spinroot.com/spin/Doc/course/index.html)
 - Carnegie Mellon University:
   - [15–414/614 Bug Catching: Automated Program Verification](https://www.cs.cmu.edu/~emc/15414-s14/)
