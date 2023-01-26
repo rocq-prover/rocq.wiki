@@ -14,3 +14,19 @@ unzip bug.v.zip
 coqc -q bug.v
 ```
 ````
+
+You can also directly minimize a `.v` file, like
+````
+@coqbot minimize
+```coq
+Fail Check True.
+```
+````
+
+Coqbot autominimization also supports the following features (to be documented more later):
+- `@coqbot minimize` followed by an uploaded .v file (drag and drop or attached)
+- `@coqbot ci minimize`
+- `@coqbot ci minimize` followed by a list of `ci-*` targets
+- `@coqbot resume ci minimize` followed by a ci- target, followed by a file (between triple backticks) to resume minimization at
+- `@coqbot minimize` can take options after the `minimize`, including things like `coq: 8.16` or `coq.8.16` or `coq=8.16` or `coq-8.16` or `ocaml=4.08`, etc
+- Both `@coqbot minimize <options>` and `@coqbot <options> ci minimize` and `@coqbot <options> resume ci minimize` accept options like `inline-stdlib=yes` and `extra-arg=--inline-prelude`.  Arguments to `extra-arg=` are passed along unchanged to [`find-bug.py`](https://github.com/JasonGross/coq-tools/blob/master/find-bug.py), though most arguments are not relevant for autominimization.
