@@ -1,6 +1,4 @@
-Coq developers and users gather once every month in Paris and through video-conference to discuss ongoing developments.
-
-[The next Coq Working Group](Next-Coq-Working-Group) info.
+Coq developers and users gather once every several months in Paris and through video-conference to discuss ongoing developments.
 
 Latest Coq WG's (in inverse chronogical order)
 ----------------------------------------------
