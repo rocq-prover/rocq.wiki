@@ -6,5 +6,6 @@ What can we except(sic?) to have to do if we change the name:
 
 - Changes the imagery around Coq, logos, website, derived works as well
 - Changes in the ecosystem: some projects whose name contains "coq" may require a renaming as well.
+  - packages: opam, snap, nix, debian, ... ? ...
 - References in (future) papers would also change.
 - ...
