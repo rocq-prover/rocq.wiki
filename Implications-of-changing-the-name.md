@@ -14,4 +14,5 @@ What can we except(sic?) to have to do if we change the name:
 - syntax highlighting (minted, github, editors), eg "```coq"
 - Zulip chat
 - Discourse forum
+- XYZoverflow tags
 - ...
