@@ -10,7 +10,7 @@ Adding a new member
 
 The core team can decide to include new members, by invitation. When a new member accepts
 the invitation, he has to be added to the website page, the github and gitlab core-team 
-groups and the coq-core channel on Zulip.
+groups (as an owner) and the coq-core channel on Zulip.
 
 Removing a member
 -----------------
