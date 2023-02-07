@@ -9,12 +9,12 @@ Adding a new member
 -------------------
 
 The core team can decide to include new members, by invitation. When a new member accepts
-the invitation, he has to be added to the website page, the github and gitlab core-team 
+the invitation, they will be added to the website page, the GitHub and GitLab core-team 
 groups (as an owner) and the coq-core channel on Zulip.
 
 Removing a member
 -----------------
 
-If a core team member is inactive for 6 months, the core team can decide to remove him from the team.
+If a core team member is inactive for 6 months, the core team can decide to remove them from the team.
 A core team member can also voluntarily step down at any point.
 
