@@ -1018,4 +1018,10 @@ Reason for discarding (same as co-Q): In French, it sounds close to "cocu" which
 * Because it is!
 * Easy to pronounce, at least in English and French.
 
+### Calico
+
+Name for the "Cal(culus of) i(nductive) co(nstructions)".
+
+Has the benefit of easily suggesting a cute mascot. Compiler could be abbreviated to `clc`.
+
 <!-- EOF -->
