@@ -1024,4 +1024,19 @@ Name for the "Cal(culus of) i(nductive) co(nstructions)".
 
 Has the benefit of easily suggesting a cute mascot. Compiler could be abbreviated to `clc`.
 
+### coa
+
+- On the usual french keyboard layout A and Q are switched compared to english/american keyboard layout.
+- COA stands for Certificate Of Authenticity, which sounds pretty serious!
+
+### Coach
+
+- close to coq
+- Calculus Off (All) Construction Hierarchies, or whatever better acronym.
+
+### COR (COq Renamed)
+
+- R is the next to Q in alphabetical order.
+- CORE would also work but not sure we want such a common word.
+
 <!-- EOF -->
