@@ -4,7 +4,8 @@ To do so, you can write a comment of the form `@coqbot: minimize` immediately fo
 For example:
 ````
 @coqbot: minimize
-```
+```bash
+#!/usr/bin/env bash
 opam install -y coq-ext-lib
 eval $(opam env)
 mkdir temp
