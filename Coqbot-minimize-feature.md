@@ -15,6 +15,7 @@ unzip bug.v.zip
 coqc -q bug.v
 ```
 ````
+The `coqc` invocation does not need to be done by the script itself, for instance it can be done through a `make` invocation.
 
 You can also directly minimize a `.v` file, like
 ````
