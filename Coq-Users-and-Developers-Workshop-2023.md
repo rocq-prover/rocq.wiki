@@ -1,0 +1,62 @@
+Seventh Coq Users and Developers Workshop, June 26th - June 30th, 2023, Sophia-Antipolis (Nice, France)
+===================================================================================================
+
+This page collects useful infos for the participants to the 7th Coq Users and Developers Workshop.
+
+The Coq Users and Developers Workshop is an event that brings together the core developers
+of Coq and people interested in understanding, improving or extending the system.
+
+Location
+--------
+
+The Workshop takes place at the Inria Sophia-Antipolis.
+[Travel and accommodation hints](https://mathcomp-schools.gitlabpages.inria.fr/2022-12-school/venue) (page from another event organized in the same place).
+
+Sponsors
+--------
+
+This workshop is sponsored by Inria.
+
+Program
+-------
+
+The schedule will run from Monday afternoon (1pm) to Friday after lunch (~ 2pm).
+The room is available the entire week (arriving early/leaving late is possible).
+
+Details to be added...
+
+Monday:
+- round table (who/what/when)
+
+Tuesday-Thursday:
+- code, code, code
+- short demos
+
+Friday:
+- debriefing
+
+Registration
+------------
+
+Registration to this event is free but *mandatory* for organization purposes.
+To register you should simply add your name in the list of participants below.
+
+Please include your e-mail address (in a human readable form).
+
+- Enrico Tassi (enrico.tassi@inria.fr)
+
+
+Organizers
+----------
+
+- Enrico Tassi (enrico.tassi at inria.fr)
+
+Proposed Projects and Ideas
+---------------------------
+
+If you already have a project in mind, share it hear (briefly)
+
+Debriefing
+----------
+
+To be filled in during the last day
