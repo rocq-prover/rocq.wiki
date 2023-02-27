@@ -54,7 +54,7 @@ Organizers
 Proposed Projects and Ideas
 ---------------------------
 
-If you already have a project in mind, share it hear (briefly)
+If you already have a project in mind, share it here (briefly)
 
 Debriefing
 ----------
