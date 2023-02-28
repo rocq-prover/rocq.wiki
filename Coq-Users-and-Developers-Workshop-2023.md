@@ -1,7 +1,7 @@
 Seventh Coq Users and Developers Workshop, June 26th - June 30th, 2023, Sophia-Antipolis (Nice, France)
 ===================================================================================================
 
-This page collects useful infos for the participants to the 7th Coq Users and Developers Workshop.
+This page collects useful info for the participants to the 7th Coq Users and Developers Workshop.
 
 The Coq Users and Developers Workshop is an event that brings together the core developers
 of Coq and people interested in understanding, improving or extending the system.
@@ -45,6 +45,7 @@ Please include your e-mail address (in a human-readable form).
 
 - Enrico Tassi (enrico.tassi@inria.fr)
 - Théo Zimmermann (theo.zimmermann at telecom-paris.fr)
+- Jim Fehrle (com gmail at fehrle jim)
 
 
 Organizers
