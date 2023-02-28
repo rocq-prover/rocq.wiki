@@ -41,9 +41,10 @@ Registration
 Registration to this event is free but *mandatory* for organization purposes.
 To register you should simply add your name in the list of participants below.
 
-Please include your e-mail address (in a human readable form).
+Please include your e-mail address (in a human-readable form).
 
 - Enrico Tassi (enrico.tassi@inria.fr)
+- Théo Zimmermann (theo.zimmermann at telecom-paris.fr)
 
 
 Organizers
