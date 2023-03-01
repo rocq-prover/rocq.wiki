@@ -47,6 +47,7 @@ Please include your e-mail address (in a human-readable form).
 - Théo Zimmermann (theo.zimmermann at telecom-paris.fr)
 - Jim Fehrle (com gmail at fehrle jim)
 - Matthieu Sozeau (matthieu.sozeau at inria.fr)
+- Kazuhiko Sakaguchi (kazuhiko.sakaguchi at inria.fr)
 
 Organizers
 ----------
