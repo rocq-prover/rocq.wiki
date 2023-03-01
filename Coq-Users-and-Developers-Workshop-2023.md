@@ -48,6 +48,7 @@ Please include your e-mail address (in a human-readable form).
 - Jim Fehrle (com gmail at fehrle jim)
 - Matthieu Sozeau (matthieu.sozeau at inria.fr)
 - Kazuhiko Sakaguchi (kazuhiko.sakaguchi at inria.fr)
+- Talia Ringer (tringer@illinois.edu)
 
 Organizers
 ----------
