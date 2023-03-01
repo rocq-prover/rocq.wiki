@@ -46,7 +46,7 @@ Please include your e-mail address (in a human-readable form).
 - Enrico Tassi (enrico.tassi@inria.fr)
 - Théo Zimmermann (theo.zimmermann at telecom-paris.fr)
 - Jim Fehrle (com gmail at fehrle jim)
-
+- Matthieu Sozeau (matthieu.sozeau at inria.fr)
 
 Organizers
 ----------
