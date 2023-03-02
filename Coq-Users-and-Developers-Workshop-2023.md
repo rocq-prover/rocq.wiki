@@ -51,6 +51,7 @@ Please include your e-mail address (in a human-readable form).
 - Matthieu Sozeau (matthieu.sozeau at inria.fr)
 - Kazuhiko Sakaguchi (kazuhiko.sakaguchi at inria.fr)
 - Talia Ringer (tringer at illinois.edu)
+- Gaëtan Gilbert (gaetan.gilbert@inria.fr)
 
 Organizers
 ----------
