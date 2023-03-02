@@ -43,17 +43,17 @@ To register you should simply add your name in the list of participants below.
 
 Please include your e-mail address (in a human-readable form).
 
-- Enrico Tassi (enrico.tassi@inria.fr)
+- Enrico Tassi (enrico.tassi at inria.fr)
 - Théo Zimmermann (theo.zimmermann at telecom-paris.fr)
 - Jim Fehrle (com gmail at fehrle jim)
 - Matthieu Sozeau (matthieu.sozeau at inria.fr)
 - Kazuhiko Sakaguchi (kazuhiko.sakaguchi at inria.fr)
-- Talia Ringer (tringer@illinois.edu)
+- Talia Ringer (tringer at illinois.edu)
 
 Organizers
 ----------
 
-- Enrico Tassi (enrico.tassi at inria.fr)
+- Enrico Tassi
 
 Proposed Projects and Ideas
 ---------------------------
