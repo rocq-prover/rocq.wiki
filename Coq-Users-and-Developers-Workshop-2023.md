@@ -6,6 +6,8 @@ This page collects useful info for the participants in the 7th Coq Users and Dev
 The Coq Users and Developers Workshop is an event that brings together the core developers
 of Coq and people interested in understanding, improving or extending the system.
 
+All Coq related projects are welcome.
+
 Location
 --------
 
