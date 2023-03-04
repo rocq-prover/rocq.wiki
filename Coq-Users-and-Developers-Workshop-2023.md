@@ -53,6 +53,7 @@ Please include your e-mail address (in a human-readable form).
 - Talia Ringer (tringer at illinois.edu)
 - Gaëtan Gilbert (gaetan.gilbert@inria.fr)
 - Yannick Forster (yannick.forster at inria.fr)
+- Ana Borges (ana.agvb at gmail)
 
 Organizers
 ----------
