@@ -54,6 +54,7 @@ Please include your e-mail address (in a human-readable form).
 - Gaëtan Gilbert (gaetan.gilbert@inria.fr)
 - Yannick Forster (yannick.forster at inria.fr)
 - Ana Borges (ana.agvb at gmail)
+- Anton Podkopaev (anton.podkopaev at jetbrains.com)
 
 Organizers
 ----------
