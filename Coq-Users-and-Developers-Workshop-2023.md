@@ -55,6 +55,7 @@ Please include your e-mail address (in a human-readable form).
 - Yannick Forster (yannick.forster at inria.fr)
 - Ana Borges (ana.agvb at gmail)
 - Anton Podkopaev (anton.podkopaev at jetbrains.com)
+- Yves Bertot (Yves.Bertot at inria)
 
 Organizers
 ----------
