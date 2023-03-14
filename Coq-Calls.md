@@ -3,7 +3,7 @@ Coq (quasi) weekly Developer Calls
 
 If the page for the next Coq call does not exist yet, do not hesitate
 to create it by duplicating a previous one and adding your topics there.
-BEWARE: The calls are now on Tuesdays at 4pm Paris time rather than wednesdays.
+BEWARE: The calls are now on Tuesdays at 4pm Paris time rather than Wednesdays.
 
 For last-minute details about who will be available for a call or whether a call will be postponed, see
 [Zulip](https://coq.zulipchat.com/#narrow/stream/237656-Coq-devs.20.26.20plugin.20devs/topic/Coq.20Call).
@@ -11,7 +11,7 @@ For last-minute details about who will be available for a call or whether a call
 ### Guidelines
 
 - Add any topic you want the team to discuss _along with_ the name of the discussion leader *and* a time estimate for easier scheduling.
-- Topics should be set well in advance, by Wednesday morning at the latest.
+- Topics should be set well in advance, by Tuesday morning at the latest.
 - One cannot take more than a 30-minute slot. If a subject requires more time, setup a specific conference call on it.
 
 ### Joining the call
