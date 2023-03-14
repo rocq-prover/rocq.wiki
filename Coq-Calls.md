@@ -3,7 +3,7 @@ Coq (quasi) weekly Developer Calls
 
 If the page for the next Coq call does not exist yet, do not hesitate
 to create it by duplicating a previous one and adding your topics there.
-Calls are always on Wednesdays at 4pm Paris time.
+BEWARE: The calls are now on Tuesdays at 4pm Paris time rather than wednesdays.
 
 For last-minute details about who will be available for a call or whether a call will be postponed, see
 [Zulip](https://coq.zulipchat.com/#narrow/stream/237656-Coq-devs.20.26.20plugin.20devs/topic/Coq.20Call).
@@ -24,6 +24,7 @@ List of Calls:
 
 Format for the page is `YYYY-MM-DD.md`:
 
+- No Coq Call on 2023-03-14
 - [Coq-Call-2023-03-08](Coq-Call-2023-03-08)
 - [Coq-Call-2023-03-01](Coq-Call-2023-03-01)
 - No Coq Call on 2023-02-22 (holidays & ITP deadline)
