@@ -24,7 +24,9 @@ List of Calls:
 
 Format for the page is `YYYY-MM-DD.md`:
 
-- No Coq Call on 2023-03-14
+- [Coq-Call-2023-03-28](Coq-Call-2023-03-28)
+- No Coq Call on 2023-03-21 (no topics)
+- No Coq Call on 2023-03-14 (no topics)
 - [Coq-Call-2023-03-08](Coq-Call-2023-03-08)
 - [Coq-Call-2023-03-01](Coq-Call-2023-03-01)
 - No Coq Call on 2023-02-22 (holidays & ITP deadline)
