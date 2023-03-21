@@ -56,6 +56,7 @@ Please include your e-mail address (in a human-readable form).
 - Ana Borges (ana.agvb at gmail)
 - Anton Podkopaev (anton.podkopaev at jetbrains.com)
 - Yves Bertot (Yves.Bertot at inria)
+- Christopher Mary <admin@anthroplogic.onmicrosoft.com>
 
 Organizers
 ----------
@@ -66,6 +67,8 @@ Proposed Projects and Ideas
 ---------------------------
 
 If you already have a project in mind, share it here (briefly)
+
+- Coq modulo rewriting rules github.com/yannl35133/coq
 
 Debriefing
 ----------
