@@ -71,6 +71,7 @@ If you already have a project in mind, share it here (briefly)
 - Coq modulo rewriting rules github.com/yannl35133/coq
 - Efficient normalization, possibly by way of learning to optimally normalize (Talia)
 - Coq ChatGPT or GPT-4 plugin (Talia)
+- Search engines and databases for formal proofs (Talia)
 
 Debriefing
 ----------
