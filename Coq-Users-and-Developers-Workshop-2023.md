@@ -50,7 +50,7 @@ Please include your e-mail address (in a human-readable form).
 - Jim Fehrle (com gmail at fehrle jim)
 - Matthieu Sozeau (matthieu.sozeau at inria.fr)
 - Kazuhiko Sakaguchi (kazuhiko.sakaguchi at inria.fr)
-- Talia Ringer (tringer at illinois.edu)
+- Talia Ringer (tringer at illinois.edu) (plus 1-4 students who will register soon)
 - Gaëtan Gilbert (gaetan.gilbert@inria.fr)
 - Yannick Forster (yannick.forster at inria.fr)
 - Ana Borges (ana.agvb at gmail)
