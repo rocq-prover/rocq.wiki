@@ -57,6 +57,7 @@ Please include your e-mail address (in a human-readable form).
 - Anton Podkopaev (anton.podkopaev at jetbrains.com)
 - Yves Bertot (Yves.Bertot at inria)
 - Christopher Mary <admin@anthroplogic.onmicrosoft.com>
+- Audrey Seo (alseo at cs.washington.edu)
 
 Organizers
 ----------
