@@ -10,6 +10,8 @@ For last-minute details about who will be available for a call or whether a call
 
 ### Guidelines
 
+The general [Coq-Meetings-Organization](rules for Coq meetings) apply.
+
 - Add any topic you want the team to discuss _along with_ the name of the discussion leader *and* a time estimate for easier scheduling.
 - Topics should be set well in advance, by Tuesday morning at the latest.
 - One cannot take more than a 30-minute slot. If a subject requires more time, setup a specific conference call on it.
