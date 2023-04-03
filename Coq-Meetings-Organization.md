@@ -1,6 +1,3 @@
-Coq Meetings Organization
-=========================
-
 This document describes the rules of participation and rôles
 involved in Coq meetings (calls, working groups and other meetings
 organized by Coq team members). These were approved on [28th March 2023](Coq-Call-2023-03-28).
