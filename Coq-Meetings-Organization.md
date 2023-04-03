@@ -53,4 +53,4 @@ Coq Call Specific Organization
 - Topics should be set by Tuesday 9am to let the chair announce the call by noon on Zulip. 
   People that will participate may use an emoji reaction to the announce to indicate their presence.
 - If no topic is set by 9am the call is cancelled.
-- One can simply call for a roundtable session to get an update on everyones current work / roadmaps.
+- One can simply call for a roundtable session to get an update on everyone’s current work / roadmaps.
