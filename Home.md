@@ -9,6 +9,7 @@ Coq installation
 
 You need to install Coq and an appropriate IDE. Currently supported IDE's are CoqIDE (recommended for beginners), Proof General (major mode for Emacs users), Visual Studio with the [VSCoq](https://marketplace.visualstudio.com/items?itemName=maximedenes.vscoq) extension, and [Coqtail](https://github.com/whonore/Coqtail) for Vim.
 
+For most users, it is easiest to install the [Coq platform](https://github.com/coq/platform) which comes with a broad selection of stable packages tested for interoperability. 
 - Installation of the Coq system:
   - [Installation of Coq on Linux](Installation%20of%20Coq%20on%20Linux)
   - [Installation of Coq on Windows](Installation%20of%20Coq%20on%20Windows)
