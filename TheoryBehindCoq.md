@@ -4,7 +4,7 @@ Introduction
 -   Introudctions to the type theory
 
     > [Book by Simon Thompson](http://www.cs.kent.ac.uk/people/staff/sjt/TTFP/)
-
+    >
     > [Type Theory and Formal Proof](https://www.cambridge.org/core/books/type-theory-and-formal-proof/0472640AAD34E045C7F140B46A57A67C) - primarily focuses on the Calculus of Constructions
 
 -   Lectures about Coq
