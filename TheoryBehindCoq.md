@@ -1,7 +1,7 @@
 Introduction
 ============
 
--   Introudctions to the type theory
+-   Introductions to the type theory
 
     > [Book by Simon Thompson](http://www.cs.kent.ac.uk/people/staff/sjt/TTFP/)
     >
