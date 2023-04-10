@@ -52,7 +52,7 @@ Coq books and tutorials
 - [Computer Arithmetic and Formal Proofs](http://iste.co.uk/book.php?id=1238), by Sylvie Boldo and Guillaume Melquiond
 - [Program Logics for Certified Compilers](https://www.cambridge.org/us/academic/subjects/computer-science/programming-languages-and-applied-logic/program-logics-certified-compilers), by Andrew W. Appel et al.
 - [Teaching Coq and teaching with Coq](CoqInTheClassroom)
-- [Hydras & Co.] Code [here](https://github.com/coq-community/hydra-battles), accompanying textbook [here](https://coq-community.org/hydra-battles/doc/hydras.pdf).
+- [Hydras & Co.](https://github.com/coq-community/hydra-battles), accompanying textbook [here](https://coq-community.org/hydra-battles/doc/hydras.pdf).
 
 Coq development
 ===============
