@@ -52,6 +52,7 @@ Coq books and tutorials
 - [Computer Arithmetic and Formal Proofs](http://iste.co.uk/book.php?id=1238), by Sylvie Boldo and Guillaume Melquiond
 - [Program Logics for Certified Compilers](https://www.cambridge.org/us/academic/subjects/computer-science/programming-languages-and-applied-logic/program-logics-certified-compilers), by Andrew W. Appel et al.
 - [Teaching Coq and teaching with Coq](CoqInTheClassroom)
+- [Hydras & Co.] Code [here](https://github.com/coq-community/hydra-battles), accompanying textbook [here](https://coq-community.org/hydra-battles/doc/hydras.pdf).
 
 Coq development
 ===============
@@ -88,7 +89,8 @@ Coq libraries
 =============
 
 A non-exhaustive list of Coq libraries that are being used by other people than the developers.
-
+- [Coq Platform](https://github.com/coq/platform) - A Coq installation for Windows, Linux, and MacOS together with a large family of libraries chosen for stability and tested for interoperability. For Coq 8.16 the precise list is [here](https://github.com/coq/platform/blob/main/doc/PackageTable~8.16~2022.09.csv)
+- [Coq Community](https://github.com/coq-community/) - a repository containing numerous and diverse Coq packages collectively maintained by the Coq community.
 - [Mathematical Components](http://math-comp.github.io/math-comp/): formalization of mathematical theories, focusing in particular on group theory.
 - [Flocq](http://flocq.gforge.inria.fr): formalization of floating-point computations.
 - [TLC](http://www.chargueraud.org/softs/tlc/): a non-constructive alternative to Coq's standard library.
