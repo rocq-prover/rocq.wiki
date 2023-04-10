@@ -33,7 +33,9 @@ Interface for Editing Proofs
 
 Language Servers
 ----------------
-
+- [coq-lsp](https://github.com/ejgallego/coq-lsp/)
+ > coq-lsp is a [Language Server](https://microsoft.github.io/language-server-protocol/) and [Visual Studio Code](https://code.visualstudio.com/) extension for Coq. Experimental support for [Vim](https://github.com/ejgallego/coq-lsp/#vim) and [Neovim](https://github.com/ejgallego/coq-lsp/#neovim) is also available in their own projects.
+Key [features](https://github.com/ejgallego/coq-lsp/#Features) of coq-lsp are continuous and incremental document checking, advanced error recovery, markdown support, positional goals and information panel, performance data, and more.
 -   [coq-serapi](https://github.com/ejgallego/coq-serapi)
 
     > A language-server based in the STM protocol with full serialization capabilities [proofs, documents, terms].
