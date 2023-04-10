@@ -7,7 +7,7 @@ an earlier wiki based on MoinMoin. [Some help on this Wiki](HelpOnGithubWiki).
 Coq installation
 ================
 
-You need to install Coq and either CoqIDE (recommended for beginners) or Proof General (recommended for emacs users).
+You need to install Coq and an appropriate IDE. Currently supported IDE's are CoqIDE (recommended for beginners), Proof General (major mode for Emacs users), Visual Studio with the [VSCoq](https://marketplace.visualstudio.com/items?itemName=maximedenes.vscoq) extension, and [Coqtail](https://github.com/whonore/Coqtail) for Vim.
 
 - Installation of the Coq system:
   - [Installation of Coq on Linux](Installation%20of%20Coq%20on%20Linux)
