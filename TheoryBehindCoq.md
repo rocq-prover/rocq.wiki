@@ -6,6 +6,7 @@ Introduction
     > [Type Theory and Functional Programming, by Simon Thompson](http://www.cs.kent.ac.uk/people/staff/sjt/TTFP/)
     >
     > [Type Theory and Formal Proof, by Herman Geuvers and Rob Nederpelt](https://www.cambridge.org/core/books/type-theory-and-formal-proof/0472640AAD34E045C7F140B46A57A67C) - primarily focuses on the Calculus of Constructions
+    >
     > [Introduction to the Calculus of Inductive Constructions, by Christin Paulin-Mohring](https://hal.inria.fr/hal-01094195/document)
 
 -   Lectures about Coq
