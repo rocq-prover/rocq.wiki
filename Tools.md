@@ -93,6 +93,18 @@ Packaging extracted code
 
 -   [Z\_interface](ZInterfacePackage) An approach for deriving directly standalone programs from extracted code.
 
+Automation
+==========
+- [CoqHammer/sauto](https://coqhammer.github.io/)
+- [Tactician](https://github.com/coq-tactician)
+- [Proverbot 9001](https://proverbot9001.ucsd.edu/)
+- [Trakt](https://ecrancemerce.github.io/trakt/#/)
+- [Proofster](https://proofster.cs.umass.edu/)
+- [Sniper, SMTCoq](https://smtcoq.github.io/)
+- [Hierarchy Builder](https://github.com/math-comp/hierarchy-builder)
+- [Elpi](https://github.com/LPCIC/coq-elpi/blob/master/coq-builtin.elpi)
+- [Equations](https://github.com/mattam82/Coq-Equations)
+
 Utilities
 =========
 
