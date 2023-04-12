@@ -105,6 +105,7 @@ Automation
 - [Hierarchy Builder](https://github.com/math-comp/hierarchy-builder)
 - [Elpi](https://github.com/LPCIC/coq-elpi/blob/master/coq-builtin.elpi)
 - [Equations](https://github.com/mattam82/Coq-Equations)
+- [itauto](https://gitlab.inria.fr/fbesson/itauto)
 
 Utilities
 =========
