@@ -102,10 +102,12 @@ Automation
 - [Proofster](https://proofster.cs.umass.edu/)
 - [SMTCoq](https://smtcoq.github.io/)
 - [Sniper](https://github.com/smtcoq/sniper/)
+- [MirrorSolve](https://github.com/jsarracino/mirrorsolve)
 - [Hierarchy Builder](https://github.com/math-comp/hierarchy-builder)
 - [Elpi](https://github.com/LPCIC/coq-elpi/blob/master/coq-builtin.elpi)
 - [Equations](https://github.com/mattam82/Coq-Equations)
 - [itauto](https://gitlab.inria.fr/fbesson/itauto)
+- [MirrorCore/RTac](https://github.com/gmalecha/mirror-core)
 
 Utilities
 =========
