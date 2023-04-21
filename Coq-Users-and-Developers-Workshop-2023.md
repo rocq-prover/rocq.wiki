@@ -58,6 +58,7 @@ Please include your e-mail address (in a human-readable form).
 - Yves Bertot (Yves.Bertot at inria)
 - Christopher Mary <admin@anthroplogic.onmicrosoft.com>
 - Audrey Seo (alseo at cs.washington.edu)
+- Chris Lam (lam30 at illinois.edu)
 
 Organizers
 ----------
