@@ -109,6 +109,12 @@ Automation
 - [itauto](https://gitlab.inria.fr/fbesson/itauto)
 - [MirrorCore/RTac](https://github.com/gmalecha/mirror-core)
 
+The following automation projects are academic research projects which may or may not be maintained.
+- [ASTactic/CoqGym](https://github.com/princeton-vl/CoqGym) ([paper](https://arxiv.org/abs/1905.09381))
+- [TacTok](https://github.com/LASER-UMASS/TacTok) ( [paper](https://people.cs.umass.edu/~brun/pubs/pubs/First20oopsla.pdf) )
+- [PassPort](https://github.com/LASER-UMASS/TacTok) ( [paper](https://arxiv.org/pdf/2204.10370.pdf) )
+
+
 Utilities
 =========
 
