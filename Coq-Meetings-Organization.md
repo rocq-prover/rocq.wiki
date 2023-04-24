@@ -10,24 +10,24 @@ Motivation
 - Improve our organization and guidelines for team-work and meetings in particular.
 - Set fixed rules and roles for meetings.
 
-We identify 4 different roles of participants in a meeting 
+Roles
+-----
 
-Speakers
---------
+We identify 4 different roles of participants in a meeting:
+
+### Speakers
 
 - Announce your topic well in advance (e.g., at least 1 day before for a Coq Call).
 - Propose a timing for your talk that the chairman will use to set up a schedule and will strictly enforce.
 - Prepare your intervention in advance, this is time well spent! It is time gained for your audience.
 - Do not go off-topic (off topics can be programmed for a later meeting).
 
-Attendees
----------
+### Attendees
 
 - Raise your hand to ask questions and let the chairman give you the floor.
 - Do not lead the discussion off-topic.
 
-Chairman
---------
+### Chairman
 
 - Decide a definitive schedule for the meeting in advance (e.g., before noon on a Coq Call day)
   staying within bounds and being fair to all speakers.
@@ -35,15 +35,14 @@ Chairman
 - Keep time during the meeting.
 - Stop the discussion if it goes out of topic.
   You can propose to schedule a new discussion at another time.
-- Is the only one who can interrupt a speaker
+- Is the only one who can interrupt a speaker.
 
 The chairman role is taken in turn by meeting attendees.
 
-Secretary
----------
+### Secretary
 
 - Distinct role from the chairman.
-- Writes down notes and conclusions, to be published on the wiki page /  PRs or issues.
+- Writes down notes and conclusions, to be published on the wiki page / PRs or issues.
 
 The secretary role is taken in turn by meeting attendees.
 
