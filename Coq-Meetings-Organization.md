@@ -7,20 +7,20 @@ Obviously, our [code of conduct](https://github.com/coq/coq/blob/master/CODE_OF_
 Motivation
 ----------
 
-- Improve our organization and guidelines for team-work and meetings in particular.
-- Set fixed rules and roles for meetings.
+- Improve our organization and guidelines for teamwork and meetings in particular.
+- Establish rules and roles for meetings.
 
 Roles
 -----
 
-We identify 4 different roles of participants in a meeting:
+There are four different roles for meeting participants:
 
 ### Speakers
 
 - Announce your topic well in advance (e.g., at least 1 day before for a Coq Call).
-- Propose a timing for your talk that the chairman will use to set up a schedule and will strictly enforce.
-- Prepare your intervention in advance, this is time well spent! It is time gained for your audience.
-- Do not go off-topic (off topics can be programmed for a later meeting).
+- Propose the duration of your talk which the chairman will use to create a schedule, which he/she will strictly enforce.
+- Prepare your presentation in advance.  It is time well spent! It is time gained for your audience.  A brief write up can be very helpful.
+- Do not go off-topic (off topics can be scheduled for a later meeting).
 
 ### Attendees
 
@@ -29,22 +29,22 @@ We identify 4 different roles of participants in a meeting:
 
 ### Chairman
 
-- Decide a definitive schedule for the meeting in advance (e.g., before noon on a Coq Call day)
+- Decides a definitive schedule for the meeting in advance (e.g., before noon on a Coq Call day)
   staying within bounds and being fair to all speakers.
-- The chairman must not have a slot during that meeting.
-- Keep time during the meeting.
-- Stop the discussion if it goes out of topic.
-  You can propose to schedule a new discussion at another time.
+- The chairman must not be a speaker during that meeting.
+- Keeps time during the meeting.
+- Stops the discussion if it goes off topic.
+  You can propose scheduling a new discussion at another time.
 - Is the only one who can interrupt a speaker.
 
-The chairman role is taken in turn by meeting attendees.
+The chairman role rotates among attendees.
 
 ### Secretary
 
 - Distinct role from the chairman.
-- Writes down notes and conclusions, to be published on the wiki page / PRs or issues.
+- Records notes and conclusions, to be published on the wiki page / PRs or issues.
 
-The secretary role is taken in turn by meeting attendees.
+The secretary role rotates among attendees.
 
 Coq Call Specific Organization
 ------------------------------
