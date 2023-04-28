@@ -7,7 +7,7 @@
 
 - ocamldebug doc: https://ocaml.org/manual/debugger.html
   important commands: print, break, run/reverse, next/previous, step/backstep
-  also useful: up/down
+  also useful: up/down finish/start
 
 - If you want to debug code in plugins: add the plugins you're interested in to the `libraries` for `coqc_bin` in `topbin/dune` so that they're statically linked.
   (should not be needed for OCaml 4.12+ but untested due to previously mentioned issues)
