@@ -50,7 +50,7 @@ Coq Call Specific Organization
 ------------------------------
 
 - The chairman, if not already designated, can be chosen at the beginning of the call along with a different person to act as secretary.
-- Topics should be set by Tuesday 9am to let the chair announce the call by noon on Zulip. 
+- Topics should be set by Monday 4pm to let the chair announce the call on Tuesday morning on Zulip and give notice to people around the world. 
   People that will participate may use an emoji reaction to the announcement to indicate their presence.
-- If no topic is set by 9am, the call is cancelled.
+- If no topic is set by Monday 4pm, the call is cancelled.
 - One can simply call for a roundtable session to get an update on everyone’s current work / roadmaps.
