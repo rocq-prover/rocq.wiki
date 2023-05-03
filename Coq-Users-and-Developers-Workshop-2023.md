@@ -8,6 +8,8 @@ of Coq and people interested in understanding, improving or extending the system
 
 All Coq related projects are welcome.
 
+We want the event to be safe to attend. We will enforce the [Coq code of conduct](https://github.com/coq/coq/blob/master/CODE_OF_CONDUCT.md)
+
 Location
 --------
 
