@@ -62,6 +62,7 @@ Please include your e-mail address (in a human-readable form).
 - Audrey Seo (alseo at cs.washington.edu)
 - Chris Lam (lam30 at illinois.edu)
 - Louise Dubois de Prisque (louise.dubois-de-prisque at inria.fr)
+- Guillaume Bertholon (guillaume.bertholon at inria.fr)
 
 Organizers
 ----------
