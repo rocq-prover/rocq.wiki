@@ -78,7 +78,6 @@ Coq community
 Coq Users and Developers Workshops
 
 - [2023 Coq Users and Developers Workshop](Coq-Users-and-Developers-Workshop-2023)
-- [2020 Coq Users and Developers Workshop](Coq-Users-and-Developers-Workshop-2020)
 - [Previous Implementors Workshops](CoqImplementorsWorkshop)
 
 Pointers to existing projects involving Coq.
