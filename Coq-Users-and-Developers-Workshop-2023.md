@@ -63,6 +63,7 @@ Please include your e-mail address (in a human-readable form).
 - Chris Lam (lam30 at illinois.edu)
 - Louise Dubois de Prisque (louise.dubois-de-prisque at inria.fr)
 - Guillaume Bertholon (guillaume.bertholon at inria.fr)
+- Pierre Roux (pierre.roux at onera.fr)
 
 Organizers
 ----------
@@ -79,6 +80,7 @@ If you already have a project in mind, share it here (briefly)
 - Coq ChatGPT or GPT-4 plugin (Talia)
 - Search engines and databases for formal proofs (Talia)
 - Examples of plugins in various Coq metaprogramming languages (Louise)
+- "Coercion" hook to enable programming "coercions" in coq-elpi for instance (Enrico, Cyril, Pierre)
 
 Debriefing
 ----------
