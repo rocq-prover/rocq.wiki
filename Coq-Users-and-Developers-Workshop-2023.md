@@ -81,6 +81,7 @@ If you already have a project in mind, share it here (briefly)
 - Search engines and databases for formal proofs (Talia)
 - Examples of plugins in various Coq metaprogramming languages (Louise)
 - "Coercion" hook to enable programming "coercions" in coq-elpi for instance (Enrico, Cyril, Pierre)
+- Working on generalized universe constraints and universe polymorphism (Matthieu, Pierre-Marie)
 
 Debriefing
 ----------
