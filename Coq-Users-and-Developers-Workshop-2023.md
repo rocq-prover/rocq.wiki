@@ -82,6 +82,7 @@ If you already have a project in mind, share it here (briefly)
 - Examples of plugins in various Coq metaprogramming languages (Louise)
 - "Coercion" hook to enable programming "coercions" in coq-elpi for instance (Enrico, Cyril, Pierre)
 - Working on generalized universe constraints and universe polymorphism (Matthieu, Pierre-Marie)
+- Autosubst-Ocaml for Coq 8.17, in particular help with dune recipes for [this](https://github.com/uds-psl/autosubst-ocaml/issues/1) issue (Yannick) 
 
 Debriefing
 ----------
