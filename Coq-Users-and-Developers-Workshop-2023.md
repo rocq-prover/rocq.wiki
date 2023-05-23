@@ -64,6 +64,7 @@ Please include your e-mail address (in a human-readable form).
 - Louise Dubois de Prisque (louise.dubois-de-prisque at inria.fr)
 - Guillaume Bertholon (guillaume.bertholon at inria.fr)
 - Pierre Roux (pierre.roux at onera.fr)
+- Maxime Dénès (maxime.denes at inria.fr)
 
 Organizers
 ----------
