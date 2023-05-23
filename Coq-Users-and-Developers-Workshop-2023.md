@@ -65,6 +65,7 @@ Please include your e-mail address (in a human-readable form).
 - Guillaume Bertholon (guillaume.bertholon at inria.fr)
 - Pierre Roux (pierre.roux at onera.fr)
 - Maxime Dénès (maxime.denes at inria.fr)
+- Pierre-Marie Pédrot (pierre-marie.pedrot at inria.fr)
 
 Organizers
 ----------
