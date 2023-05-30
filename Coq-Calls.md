@@ -26,7 +26,8 @@ List of Calls:
 
 Format for the page is `YYYY-MM-DD.md`:
 
-- [Coq-Call-2023-05-30](Coq-Call-2023-05-30)
+- [Coq-Call-2023-06-06](Coq-Call-2023-06-06)
+- No Coq Call on 2023-05-30 (postponed due to lack of available participants)
 - [Coq-Call-2023-05-23](Coq-Call-2023-05-23)
 - [Coq-Call-2023-05-16](Coq-Call-2023-05-16)
 - [Coq-Call-2023-05-09](Coq-Call-2023-05-09)
