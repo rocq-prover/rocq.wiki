@@ -66,6 +66,7 @@ Please include your e-mail address (in a human-readable form).
 - Pierre Roux (pierre.roux at onera.fr)
 - Maxime Dénès (maxime.denes at inria.fr)
 - Pierre-Marie Pédrot (pierre-marie.pedrot at inria.fr)
+- Andrei Kozyrev (andrei.kozyrev at jetbrains.com)
 
 Organizers
 ----------
