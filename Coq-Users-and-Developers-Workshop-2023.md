@@ -70,6 +70,7 @@ Please include your e-mail address (in a human-readable form).
 - Nicolas Tabareau (nicolas.tabareau at inria.fr, only Mon-Wed)
 - Enzo Crance (enzo.crance at inria.fr, Mon–Thu)
 - Romain Tetley (romain.tetley at inria.fr)
+- Thomas Reichel (reichel3 at illinois.edu)
 
 Organizers
 ----------
