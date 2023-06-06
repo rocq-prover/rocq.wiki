@@ -68,6 +68,7 @@ Please include your e-mail address (in a human-readable form).
 - Pierre-Marie Pédrot (pierre-marie.pedrot at inria.fr)
 - Andrei Kozyrev (andrei.kozyrev at jetbrains.com)
 - Nicolas Tabareau (nicolas.tabareau at inria.fr, only Mon-Wed)
+- Enzo Crance (enzo.crance at inria.fr, Mon–Thu)
 
 Organizers
 ----------
