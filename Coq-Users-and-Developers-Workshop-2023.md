@@ -71,6 +71,7 @@ Please include your e-mail address (in a human-readable form).
 - Enzo Crance (enzo.crance at inria.fr, Mon–Thu)
 - Romain Tetley (romain.tetley at inria.fr)
 - Thomas Reichel (reichel3 at illinois.edu)
+- Thomas Portet (thomas.portet at inria.fr)
 
 Organizers
 ----------
