@@ -71,6 +71,7 @@ Please include your e-mail address (in a human-readable form).
 - Romain Tetley (romain.tetley at inria.fr)
 - Thomas Reichel (reichel3 at illinois.edu)
 - Thomas Portet (thomas.portet at inria.fr)
+- Semen Panenkov (semen.panenkov at jetbrains.com)
 
 Organizers
 ----------
