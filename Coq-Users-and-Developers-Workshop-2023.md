@@ -92,6 +92,7 @@ If you already have a project in mind, share it here (briefly)
 - [Autosubst-Ocaml](https://github.com/uds-psl/autosubst-ocaml) for Coq 8.17 (Yannick(
   + help with dune recipes for [this](https://github.com/uds-psl/autosubst-ocaml/issues/1) issue 
   + porting to new Coq version also needs to adapt to changes in the API -- a good first project to practice writing OCaml code interfacing with the Coq kernel
+- Discussion on Nix for Coq
 
 Debriefing
 ----------
