@@ -26,6 +26,7 @@ List of Calls:
 
 Format for the page is `YYYY-MM-DD.md`:
 
+- No Coq Call on 2023-06-13 (no topics)
 - [Coq-Call-2023-06-06](Coq-Call-2023-06-06)
 - No Coq Call on 2023-05-30 (postponed due to lack of available participants)
 - [Coq-Call-2023-05-23](Coq-Call-2023-05-23)
