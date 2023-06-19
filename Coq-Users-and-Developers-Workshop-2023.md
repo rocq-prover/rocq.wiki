@@ -73,6 +73,9 @@ Please include your e-mail address (in a human-readable form).
 - Thomas Portet (thomas.portet at inria.fr)
 - Semen Panenkov (semen.panenkov at jetbrains.com)
 - Davide Fissore (davide.fissore at inria.fr)
+- Simon Green Kristensen (sigk at itu.dk)
+- Hjalte Sorgenfrei Mac Dalland (hjda at itu.dk)
+- Jakob Israelsen (jais at itu.dk)
 
 Organizers
 ----------
