@@ -72,6 +72,7 @@ Please include your e-mail address (in a human-readable form).
 - Thomas Reichel (reichel3 at illinois.edu)
 - Thomas Portet (thomas.portet at inria.fr)
 - Semen Panenkov (semen.panenkov at jetbrains.com)
+- Davide Fissore (davide.fissore at inria.fr)
 
 Organizers
 ----------
