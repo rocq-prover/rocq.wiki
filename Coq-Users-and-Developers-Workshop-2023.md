@@ -61,7 +61,6 @@ Please include your e-mail address (in a human-readable form).
 - Christopher Mary <admin@anthroplogic.onmicrosoft.com>
 - Audrey Seo (alseo at cs.washington.edu)
 - Chris Lam (lam30 at illinois.edu)
-- Louise Dubois de Prisque (louise.dubois-de-prisque at inria.fr)
 - Pierre Roux (pierre.roux at onera.fr)
 - Maxime Dénès (maxime.denes at inria.fr)
 - Pierre-Marie Pédrot (pierre-marie.pedrot at inria.fr)
