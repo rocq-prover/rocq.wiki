@@ -75,6 +75,7 @@ Please include your e-mail address (in a human-readable form).
 - Simon Green Kristensen (sigk at itu.dk)
 - Hjalte Sorgenfrei Mac Dalland (hjda at itu.dk)
 - Jakob Israelsen (jais at itu.dk)
+- Hugo Herbelin (hugo.herbelin at inria.fr)
 
 Organizers
 ----------
