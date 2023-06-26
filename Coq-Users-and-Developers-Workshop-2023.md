@@ -31,6 +31,7 @@ The room is available the entire week (arriving early/leaving late is possible).
 Monday:
 - round table (who/what/when)
 - 3PM, Intro: reduction algorithms/machines overview (PMP)
+- 4PM, Visio with Michael on the Rosetta stone project
 
 Tuesday:
   - Demo: completion in vscoq (ITU)
