@@ -111,7 +111,6 @@ Please include your e-mail address (in a human-readable form).
 - Théo Zimmermann (theo.zimmermann at telecom-paris.fr)
 - Jim Fehrle (com gmail at fehrle jim)
 - Matthieu Sozeau (matthieu.sozeau at inria.fr)
-- Kazuhiko Sakaguchi (kazuhiko.sakaguchi at inria.fr)
 - Talia Ringer (tringer at illinois.edu)
 - Gaëtan Gilbert (gaetan.gilbert@inria.fr)
 - Yannick Forster (yannick.forster at inria.fr)
@@ -162,8 +161,6 @@ If you already have a project in mind, share it here (briefly)
 - Working on generalized universe constraints and universe polymorphism (Matthieu, Pierre-Marie)
 - [Autosubst-Ocaml](https://github.com/uds-psl/autosubst-ocaml) for Coq 8.17 (Yannick) -- a good first project to practice writing OCaml code interfacing with the Coq kernel
 - Discussion on Nix for Coq
-- Porting Algebra Tactics to MathComp 2.0 *properly*, and discussion on how to make them robust against future additions of intermediate structures (Kazuhiko)
-- Porting [definitionally involutive duals](https://inria.hal.science/hal-04008820) of the order hierarchy to MathComp 2.0 (Kazuhiko)
 - Emilio's ideas:
   * **Build** related (Dune / Coq Universe):
     + Improve overlay tooling to understand "package locks"
