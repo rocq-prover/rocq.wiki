@@ -39,7 +39,7 @@ Tuesday:
 Wednesday:
   - Demo: Getting started with Nix and Coq-toolbox (Theo)
 
-- Thursday:
+Thursday:
   - Demo: Lean importer (Gaetan)
 
 Friday:
