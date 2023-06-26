@@ -177,6 +177,7 @@ If you already have a project in mind, share it here (briefly)
     + vo file reification
   * **coq-lsp**:
     + Improved goal rendering / Goal UI
+    + Improved Windows support
     + Flèche Command line extensible compiler (lots of possibilities here)
     + Document-level plugins
     + Improved hover and linting setup
