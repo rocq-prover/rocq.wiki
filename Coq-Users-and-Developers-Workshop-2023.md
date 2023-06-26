@@ -34,16 +34,16 @@ Monday:
 - 4PM, Visio with Michael on the Rosetta stone project
 
 Tuesday:
-  - Demo: completion in vscoq (ITU)
+  - 10:30 AM - Demo: completion in vscoq (ITU)
 
 Wednesday:
-  - Demo: Getting started with Nix and Coq-toolbox (Theo)
+  - 10:30 AM - Demo: Getting started with Nix and Coq-toolbox (Theo)
 
 Thursday:
-  - Demo: Lean importer (Gaetan)
+  - 10:30 AM - Demo: Lean importer (Gaetan)
 
 Friday:
-- Extension language fest:
+- 10 AM - Extension language fest:
     - Elpi (Enrico)
     - Ltac2 (PMP)
     - Metacoq (TBD)
