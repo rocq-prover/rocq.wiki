@@ -96,6 +96,7 @@ If you already have a project in mind, share it here (briefly)
   + Lemmas and automation for hset-preserving containers
   + Better infrastructure for Coq datasets
   + Help porting proof repair plugins to latest Coq and getting them in CI
+  + Help using Ltac2
 - Examples of plugins in various Coq metaprogramming languages (Louise)
 - "Coercion" hook to enable programming "coercions" in coq-elpi for instance (Enrico, Cyril, Pierre)
 - Working on generalized universe constraints and universe polymorphism (Matthieu, Pierre-Marie)
