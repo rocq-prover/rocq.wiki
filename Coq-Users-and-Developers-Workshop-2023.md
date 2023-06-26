@@ -35,10 +35,13 @@ Monday:
 
 Tuesday:
   - Demo: completion in vscoq (ITU)
+
 Wednesday:
   - Demo: Getting started with Nix and Coq-toolbox (Theo)
+
 - Thursday:
   - Demo: Lean importer (Gaetan)
+
 Friday:
 - Extension language fest:
     - Elpi (Enrico)
