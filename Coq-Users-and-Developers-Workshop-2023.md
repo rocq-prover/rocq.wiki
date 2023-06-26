@@ -103,6 +103,30 @@ If you already have a project in mind, share it here (briefly)
 - Discussion on Nix for Coq
 - Porting Algebra Tactics to MathComp 2.0 *properly*, and discussion on how to make them robust against future additions of intermediate structures (Kazuhiko)
 - Porting [definitionally involutive duals](https://inria.hal.science/hal-04008820) of the order hierarchy to MathComp 2.0 (Kazuhiko)
+- Emilio's ideas:
+  * **Build** related (Dune / Coq Universe):
+    + Improve overlay tooling to understand "package locks"
+    + Coq Universe: tooling for package lock / universe branches
+    + Coq Universe: experiments on fast-ci
+    + Have dune record package meta-data when installing Coq theories
+  * **jsCoq**: work on ProseMirror (advanced editor) integration
+  * **Coq**:
+    + incrementality for opaque proofs
+    + infrastructure for async vernaculars
+    + vo file reification
+  * **coq-lsp**:
+    + Improved goal rendering / Goal UI
+    + Flèche Command line extensible compiler (lots of possibilities here)
+    + Document-level plugins
+    + Improved hover and linting setup
+    + Improved statistics
+    + Improved whole-project support (including panel view)
+    + Web extension / jsCoq
+    + Improved markdown editing / advanced editors
+    + Literate LaTeX support
+    + Integration with Hammers / STMCoq
+    + Debugger
+    + General documentation improvements
 
 Debriefing
 ----------
