@@ -98,9 +98,7 @@ If you already have a project in mind, share it here (briefly)
 - Examples of plugins in various Coq metaprogramming languages (Louise)
 - "Coercion" hook to enable programming "coercions" in coq-elpi for instance (Enrico, Cyril, Pierre)
 - Working on generalized universe constraints and universe polymorphism (Matthieu, Pierre-Marie)
-- [Autosubst-Ocaml](https://github.com/uds-psl/autosubst-ocaml) for Coq 8.17 (Yannick(
-  + help with dune recipes for [this](https://github.com/uds-psl/autosubst-ocaml/issues/1) issue 
-  + porting to new Coq version also needs to adapt to changes in the API -- a good first project to practice writing OCaml code interfacing with the Coq kernel
+- [Autosubst-Ocaml](https://github.com/uds-psl/autosubst-ocaml) for Coq 8.17 (Yannick) -- a good first project to practice writing OCaml code interfacing with the Coq kernel
 - Discussion on Nix for Coq
 - Porting Algebra Tactics to MathComp 2.0 *properly*, and discussion on how to make them robust against future additions of intermediate structures (Kazuhiko)
 - Porting [definitionally involutive duals](https://inria.hal.science/hal-04008820) of the order hierarchy to MathComp 2.0 (Kazuhiko)
