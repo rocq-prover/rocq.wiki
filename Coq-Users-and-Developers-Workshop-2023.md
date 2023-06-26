@@ -27,17 +27,73 @@ Program
 The schedule will run from Monday afternoon (1pm) to Friday after lunch (~ 2pm).
 The room is available the entire week (arriving early/leaving late is possible).
 
-Details to be added...
 
 Monday:
 - round table (who/what/when)
+- 3PM, Intro: reduction algorithms/machines overview (PMP)
 
-Tuesday-Thursday:
-- code, code, code
-- short demos
-
+Tuesday:
+  - Demo: completion in vscoq (ITU)
+Wednesday:
+  - Demo: Getting started with Nix and Coq-toolbox (Theo)
+- Thursday:
+  - Demo: Lean importer (Gaetan)
 Friday:
+- Extension language fest:
+    - Elpi (Enrico)
+    - Ltac2 (PMP)
+    - Metacoq (TBD)
+    - OCaml? (maybe rewrite Talia's code in XYZ)
 - debriefing
+
+Projects for the week
+---------------------
+
+
+- 4PM - Rosetta stone of extension languages for Coq
+  - Enrico, Michael, Gaetan, Nicolas, Yannick, Enzo, Yves
+
+- Autosubst on recent Coq version
+  - Ana? , Audrey?
+
+- Hook into the Coercion system
+  - Pierre
+
+- One step reduction for teaching and debugging
+  - Ana
+
+- Nix for Coq
+  - Theo, Anton, Maxime, Matthieu, Yannick
+
+- Coqbot
+  - Theo
+
+- Search command enhancement
+  - Thomas P, Thomas R, Talia, Yves
+
+- TC in elpi
+  - Davide
+
+- VScoq/LSP - solve pain points - completion
+  - Hjalte, Simon, Jakob, Romain
+
+- Efficient normalization
+  - Talia
+
+- GPT plugin for Coq
+  - Talia
+
+- Building dataset from Coq (serapi & co)
+  - Talia
+
+- Editor/compiler setup to hack Coq - start frmo the one in Coq's sources
+  - Talia, Yannick
+
+- Parrallel compilation
+  - Jim, Enrico
+
+- Documentation / refman / syntax
+  - Jim, Theo
 
 Registration
 ------------
