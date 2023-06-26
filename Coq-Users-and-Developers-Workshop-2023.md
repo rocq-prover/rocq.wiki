@@ -89,12 +89,13 @@ Proposed Projects and Ideas
 If you already have a project in mind, share it here (briefly)
 
 - Coq modulo rewriting rules github.com/yannl35133/coq
-- Efficient normalization, possibly by way of learning to optimally normalize (Talia)
-- Coq ChatGPT or GPT-4 plugin (Talia)
-- Search engines and databases for formal proofs (Talia)
-- Lemmas and automation for hset-preserving containers (Talia)
-- Better infrastructure for Coq datasets (Talia)
-- Help porting proof repair plugins to latest Coq and getting them in CI (Talia)
+- Any of these projects, depending on interest (Talia):
+  + Efficient normalization, possibly by way of learning to optimally normalize
+  + Coq ChatGPT or GPT-4 plugin
+  + Search engines and databases for formal proofs; better `Search` functionality
+  + Lemmas and automation for hset-preserving containers
+  + Better infrastructure for Coq datasets
+  + Help porting proof repair plugins to latest Coq and getting them in CI
 - Examples of plugins in various Coq metaprogramming languages (Louise)
 - "Coercion" hook to enable programming "coercions" in coq-elpi for instance (Enrico, Cyril, Pierre)
 - Working on generalized universe constraints and universe polymorphism (Matthieu, Pierre-Marie)
