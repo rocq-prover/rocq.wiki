@@ -91,10 +91,10 @@ Projects for the week
 - Building dataset from Coq (serapi & co)
   - Talia
 
-- Editor/compiler setup to hack Coq - start frmo the one in Coq's sources
+- Editor/compiler setup to hack Coq - start from the one in Coq's sources
   - Talia, Yannick
 
-- Parrallel compilation
+- Parallel compilation
   - Jim, Enrico
 
 - Documentation / refman / syntax
