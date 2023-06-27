@@ -35,6 +35,7 @@ Monday:
 
 Tuesday:
   - 10:30 AM - Demo: completion in vscoq (ITU)
+  - 02:00 PM - Demo: coq-lsp (Emilio)
 
 Wednesday:
   - 10:30 AM - Demo: Getting started with Nix and Coq-toolbox (Theo)
