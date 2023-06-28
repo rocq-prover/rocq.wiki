@@ -20,7 +20,7 @@ Proof development
 Debugging
 ---------
 
--   Allow partial evaluation of ; sequences as in Matita : for example evaluating only T1;T2 in the sequence T1;T2;T3 without writing T1;T2. T3.
+-   Allow partial evaluation of ; sequences as in Matita : for example evaluating only T1;T2 in the sequence T1;T2;T3 without writing T1;T2. T3 (note: available in the Ltac debugger for CoqIDE).
     -   could be a switchable option, useful for debugging complex proof scripts.
     -   what about other tacticals?
 
