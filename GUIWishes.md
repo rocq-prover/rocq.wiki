@@ -5,8 +5,8 @@ See also [CoqIDEWishes](CoqIDEWishes).
 
 Please complete or add comments or add stars "\*" to vote for features.
 
-Miscellaneous features
-----------------------
+Proof development
+-----------------
 
 -   Proof-by-pointing features (Pcoq's spirit) using right-clic:
     -   right-clicking on constants would propose "unfold",
@@ -15,19 +15,42 @@ Miscellaneous features
     -   ability to mark hypotheses to which the next induction will apply
     -   ...
 -   Support for easy goal switching?
--   Use tab to indent proofs
--   A graphical advanced search windows for driving `SearchAbout`.
--   Support for easy selection of structural features (definitions, terms, subterms, identifiers...)?
-    -   could be a separate view (see below)
-    -   pcoq can do this
-    -   Alfa (agda1) also does this: it's deeply integrated with its natural language support.
--   Support for queries by right-clicking constants or selected expressions? what about a tooltip (if you keep the pointer on a constant more than 3 seconds, it displays its type, definitions...)
--   Key or right-click for making explicit hidden information (coercions, implicit arguments, notations, ...) on selected subterms.
 -   Automatically expand unnamed intros into intros with explicit names
--   Automatically compile .v if necessary when 'Require' are evaluated
+
+Debugging
+---------
+
 -   Allow partial evaluation of ; sequences as in Matita : for example evaluating only T1;T2 in the sequence T1;T2;T3 without writing T1;T2. T3.
     -   could be a switchable option, useful for debugging complex proof scripts.
     -   what about other tacticals?
+
+Editing
+-------
+
+-   Use tab to indent proofs
+-   Globally rename all occurrences of an identifier (taking care qualification)
+-   Support for easy selection of expressions (definitions, terms, subterms, identifiers...)?
+    -   could be a separate view (see below)
+    -   pcoq can do this
+    -   Alfa ancestor of Agda 1 also did this: it's deeply integrated with its natural language support.
+
+Project development
+-------------------
+
+-   Automatically compile .v if necessary when 'Require' are evaluated
+-   One-click full project compilation with jump to next error and jump to next warning
+
+Querying information
+--------------------
+
+-   A graphical advanced search windows for driving `SearchAbout`.
+-   Support for queries by right-clicking constants or selected expressions? what about a tooltip (if you keep the pointer on a constant more than 3 seconds, it displays its type, definitions...)
+-   Key or right-click for making explicit hidden information (coercions, implicit arguments, notations, ...) on selected subterms.
+-   Jump to definition (then jump back)
+
+Rendering / views
+-----------------
+
 -   Reflect the tree structure of the proof into a tree widget to allow hiding parts of the proof.
     -   most procedural proof scripts don't have much of a tree structure. does this apply to proof-terms, declarative proofs or what?
 -   Support for natural language explanations in proofs?
