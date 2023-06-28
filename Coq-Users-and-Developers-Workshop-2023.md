@@ -41,10 +41,10 @@ Wednesday:
   - 10:30 AM - Demo: Getting started with Nix and Coq-toolbox (Theo)
   - 5:18 PM - Excursion to the Juan Les Pins beach:
     - take the A bus at the stop in front of Inria, direction "Antibes les Pins", stop at "Regence", approx 6PM
-      https://www.envibus.fr/itineraires.html?KeywordDep=INRIA+%28IUT-INRIA+-+VALBONNE%29+-+06410+Biot+Arr%C3%AAt&PointDep=6708_4&KeywordArr=La+R%C3%A9gence+-+06160+Antibes+Arr%C3%AAt&PointArr=11008_4
+      [40 minutes trip](https://www.envibus.fr/itineraires.html?KeywordDep=INRIA+%28IUT-INRIA+-+VALBONNE%29+-+06410+Biot+Arr%C3%AAt&PointDep=6708_4&KeywordArr=La+R%C3%A9gence+-+06160+Antibes+Arr%C3%AAt&PointArr=11008_4)
     - walk to the beach (take a look at the "Time Out" fast food and "Instant Chapati", good options for a sandwich on the beach later)
-      https://www.google.com/maps/dir/La+Regence,+06160+Antibes/Plage+de+Juan+les+Pins,+Antibes/@43.5706564,7.1077092,18z/data=!4m15!4m14!1m5!1m1!1s0x12cdd558cfe12d41:0x42d5f1a51a44fbed!2m2!1d7.10842!2d43.57181!1m5!1m1!1s0x12ce7ff7df2bc3dd:0x6782e34ad6e87557!2m2!1d7.1047288!2d43.5701292!3e2!5i2?entry=ttu
-    - Enjoy
+      [7 minutes trip](https://www.google.com/maps/dir/La+Regence,+06160+Antibes/Plage+de+Juan+les+Pins,+Antibes/@43.5706564,7.1077092,18z/data=!4m15!4m14!1m5!1m1!1s0x12cdd558cfe12d41:0x42d5f1a51a44fbed!2m2!1d7.10842!2d43.57181!1m5!1m1!1s0x12ce7ff7df2bc3dd:0x6782e34ad6e87557!2m2!1d7.1047288!2d43.5701292!3e2!5i2?entry=ttu)
+    - Enjoy (If you need a ride back to Sophia, please tell me ASAP)
 
 Thursday:
   - 10:30 AM - Demo: Lean importer (Gaetan)
