@@ -25,37 +25,22 @@ Look and Feel
 Miscellaneous features
 ----------------------
 
--   Easier support for Unicode (support for some input method, e.g. writing \\forall automatically display ∀). (Granted by V. Gross)
-    -   Linux/BSD/MacOS users : use a real input method such as <http://code.google.com/p/uim/>. Translation files should be pushed upstream soon.
-    -   Windows users : we haven't worked out a solution yet (I mean one that will not horribly backfire).
 -   Proofs scripts folding Done by V. Gross in trunk, feedback welcome.
--   Ltac debugging à la coquille (<https://code.google.com/p/coquille/>)
 -   Print the current number a goals somewhere which is not subject to scrolling (number of goals should be always visible)
 -   Displays hypotheses and goal in two separate panes?
 -   Search/replace could be a pane at the bottom as in firefox (not a window)
 -   Search/replace could have the same semantics/shortcuts as in emacs
 -   A graphical advanced search windows for driving [SearchAbout](SearchAbout).
 -   --A small detail: when after scrolling down in a fresh coqide we click inside the buffer, it brings back the pointer to the top instead putting it at the current location-- now ok
+
+Former requests, now granted
+----------------------------
+
+-   Easier support for Unicode (support for some input method, e.g. writing \\forall automatically display ∀). (Granted by V. Gross, then A. Charguéraud)
+-   Ltac debugging à la coquille (<https://code.google.com/p/coquille/>) (by J. Fehrle)
 -   --Allow editing buffer (only the white part) during evaluation-- provided by E. Tassi
 -   --Allow modifying comments (even in the green part) without re-evaluating the buffer-- partly provided by E. Tassi
 -   --Allow changing the target of evaluation (the scope of the blue part) during evaluation-- now ok
+-   Robustness, especially in Windows, thanks to a move from a GTK-thread-based interface to a process-based interface (Vincent Gross, 2009, Pierre Letouzey)
 
-See also [#2144](../issues/2144)
-
-Historical notes
-----------------
-
-In 2009, the Coq development team had been given the opportunity to hire Vincent Gross for improving and extending CoqIDE. He moved it from a GTK-thread-based interface to a process-based interface, thus solving the following robustness and efficiency problems:
-
--   When Coq started into a loop or long computation, there were no way to interrupt the Coq thread.
--   When Coq raised a Stack Overflow, this often resulted in killing the whole CoqIDE process, even when CoqIDE was compiled with ocaml ≥ 3.10.
--   Letting CoqIDE get the control between each Coq command was significantly slowing the buffer evaluation process.
--   GTK threads in CoqIDE were unstable on Windows, sometimes resulting in segmentation fault errors.
-
-Vincent Gross also fulfilled the following requests:
-
--   Easier support for Unicode (support for some input method, e.g. writing \\forall automatically display ∀).
-    -   Linux/BSD/MacOS users: use a real input method such as <http://code.google.com/p/uim/>. Translation files should be pushed upstream soon.
-    -   Windows users : we haven't worked out a solution yet (I mean one that will not horribly backfire).
--   Proofs scripts folding Done in trunk, feedback welcome.
-
+See also [#2144](https://github.com/coq/coq/issues/2144)
