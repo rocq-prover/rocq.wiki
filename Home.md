@@ -65,6 +65,7 @@ Coq development
 - [Ideas for the Google Summer of Code 2016](GoogleSummerOfCode)
 - [Wishes for Coq](Wishes) (and a specific page of [wishes for unification](UnificationProblems))
 - [Wishes for Graphical User Interfaces](GUIWishes) (and a specific page for [CoqIDE wishes](CoqIDEWishes))
+- [Basic architecture of Coq User Interfaces](Basic-architecture-of-Coq-User-Interfaces)
 - [A development tutorial](DevelopmentTutorial)
 - [Development frequently asked questions](Development-questions)
 - [List of maintainers](https://github.com/coq/coq/blob/master/.github/CODEOWNERS)
