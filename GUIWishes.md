@@ -28,7 +28,7 @@ Editing
 -------
 
 -   Use tab to indent proofs
--   Globally rename all occurrences of an identifier (taking care qualification)
+-   Globally rename all occurrences of an identifier (taking care of qualification)
 -   Support for easy selection of expressions (definitions, terms, subterms, identifiers...)?
     -   could be a separate view (see below)
     -   pcoq can do this
