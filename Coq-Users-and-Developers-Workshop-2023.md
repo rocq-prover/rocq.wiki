@@ -50,12 +50,17 @@ Thursday:
   - 10:30 AM - Demo: Lean importer (Gaetan)
 
 Friday:
-- 10 AM - Extension language fest:
-    - Elpi (Enrico)
-    - Ltac2 (PMP)
-    - Metacoq (TBD)
-    - OCaml? (maybe rewrite Talia's code in XYZ)
-- debriefing
+- debriefing (room *Euler Bleu*) :
+  - 09:50 - 10:00 - setup (sound, screen sharing....)
+  - 10:00 - 10:10 - P. Roux - coercion hook
+  - 10:10 - 10:20 - ITU - vscoq code completion
+  - 10:20 - 10:30 - M. Sozeau - Certicoq / universes
+  - 10:30 - 10:40 - A. Borges - Bug squashing
+  - 10:40 - 10:50 - A. Seo - Autosubst porting & co
+  - 10:50 - 11:00 - E. Gallego - Various
+  - 11:00 - 11:10 - T. Porter/ T. Reichel - Search
+  - 11:10 - 11:40 -  ... the others ...
+  - 11:40 - 12:00 -  E. Crance, D. Fissore, Y. Foster, G. Gilbert, T. Ringer, K. Sakaguchi, M. Soegtrop, E. Tassi - Rosetta stone of meta programming languages
 
 Projects for the week
 ---------------------
