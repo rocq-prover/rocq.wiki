@@ -60,7 +60,7 @@ Friday:
   - 10:50 - 11:00 - E. Gallego - Various
   - 11:00 - 11:10 - T. Porter/ T. Reichel - Search
   - 11:10 - 11:40 -  ... the others ...
-  - 11:40 - 12:00 -  E. Crance, D. Fissore, Y. Foster, G. Gilbert, T. Ringer, K. Sakaguchi, M. Soegtrop, E. Tassi - Rosetta stone of meta programming languages
+  - 11:40 - 12:10 -  E. Crance, D. Fissore, Y. Foster, G. Gilbert, T. Ringer, K. Sakaguchi, M. Soegtrop, E. Tassi - Rosetta stone of meta programming languages
 
 Projects for the week
 ---------------------
