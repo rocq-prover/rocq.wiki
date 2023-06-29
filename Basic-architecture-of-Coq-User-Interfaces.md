@@ -87,7 +87,7 @@ The main available servers are:
 | ProofGeneral | Emacs | coqtop | coqtop backtracking mechanism
 | CoqIDE | Custom Gtk+3 interface | coqidetop | STM
 | JsCoq1 | browser (node + CodeMirror) | coqidetop | STM
-| JsCoq2 | browse (node + CodeMirror + ProseMirror) | coq-lsp server | Flèche
+| JsCoq2 | browser (node + CodeMirror + ProseMirror) | coq-lsp server | Flèche
 | VsCoq1 | VsCode/VsCodium | coqidetop | STM
 | VsCoq2 | VsCode/VsCodium | VsCoq2 server | VsCoq2 light STM
 | coq-lsp | VsCode (or browser) | coq-lsp server | Flèche
