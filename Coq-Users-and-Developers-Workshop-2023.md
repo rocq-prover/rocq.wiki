@@ -148,6 +148,8 @@ Please include your e-mail address (in a human-readable form).
 - Jakob Israelsen (jais at itu.dk)
 - Hugo Herbelin (hugo.herbelin at inria.fr)
 - Emilio J. Gallego Arias (e (at) x80 . org)
+- Paolo Torrini (paolo.torrini at inria.fr)
+- Michael Soegtrop
 
 Organizers
 ----------
