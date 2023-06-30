@@ -27,7 +27,7 @@ The main graphical interfaces available are typically:
   - either stand-alone: VsCode/VsCodium, Emacs, Vim/NeoVim, Jupyter, ...
   - or in the browser: VsCode.dev, Jupyter, ...
 - custom editors: CoqIDE, based on the lablgtk3 wrapper to gtk+3
-- custom browser editors such as e.g. CodeMirror (JsCoq1), or CodeMirror and ProseMirror (JsCoq2)
+- custom browser editors such as e.g. CodeMirror (jsCoq 1), or CodeMirror and ProseMirror (jsCoq 2)
 
 The language to implement (new) graphical features in graphical interfaces is:
 - VsCode/VsCodium: TypeScript
@@ -49,7 +49,7 @@ A document manager handles the interactive development of proof assistant docume
 
 The main document managers, all part of Coq or linked with Coq, are:
 - the (historical) Coq Reset mechanism, used by Proof General
-- the State Transition Machine (STM) manager, used by the coqidetop, serapi and jscoq1 servers
+- the State Transition Machine (STM) manager, used by the coqidetop, serapi and jsCoq 1 servers
 - the VsCoq 2 document manager used by the VsCoq 2 server
 - Flèche used by coq-lsp
 
@@ -74,11 +74,11 @@ The main available servers are:
 
 - coqidetop: which is accessed through the XML protocol
 
-- serapi server and jscoq1 server: used in research and for the jscoq1 interface client
+- serapi server and jsCoq 1 server: used in research and for the jsCoq 1 interface client
 
 - VsCoq 2 server: which is accessed through the LSP protocol and which is used by the VsCoq 2 vscode client
 
-- coq-lsp server: which is accessed through the LSP protocol and which is used by the coq-lsp client and by JsCoq2
+- coq-lsp server: which is accessed through the LSP protocol and which is used by the coq-lsp client and by jsCoq 2
 
 ## Main combinations of client/server
 
@@ -86,8 +86,8 @@ The main available servers are:
 | --- | ----------- | ----------- | ----------- |
 | ProofGeneral | Emacs | coqtop | coqtop backtracking mechanism
 | CoqIDE | Custom Gtk+3 interface | coqidetop | STM
-| JsCoq1 | browser (node + CodeMirror) | coqidetop | STM
-| JsCoq2 | browser (node + CodeMirror + ProseMirror) | coq-lsp server | Flèche
+| jsCoq 1 | browser (node + CodeMirror) | coqidetop | STM
+| jsCoq 2 | browser (node + CodeMirror + ProseMirror) | coq-lsp server | Flèche
 | VsCoq 1 | VsCode/VsCodium | coqidetop | STM
 | VsCoq 2 | VsCode/VsCodium | VsCoq 2 server | VsCoq 2 document manager
 | coq-lsp | VsCode (or browser) | coq-lsp server | Flèche
