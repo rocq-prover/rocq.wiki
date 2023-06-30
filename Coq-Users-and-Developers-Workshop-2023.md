@@ -149,7 +149,7 @@ Please include your e-mail address (in a human-readable form).
 - Hugo Herbelin (hugo.herbelin at inria.fr)
 - Emilio J. Gallego Arias (e (at) x80 . org)
 - Paolo Torrini (paolo.torrini at inria.fr)
-- Michael Soegtrop
+- Michael Soegtrop (msoegtrop at apple.com)
 
 Organizers
 ----------
