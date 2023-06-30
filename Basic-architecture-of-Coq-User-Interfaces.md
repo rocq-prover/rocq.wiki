@@ -92,6 +92,7 @@ The main available servers are:
 | VsCoq 2 | VsCode/VsCodium | VsCoq 2 server | VsCoq 2 document manager
 | coq-lsp | VsCode (or browser) | coq-lsp server | Flèche
 | Jupyter | browser | coqidetop | STM
+| Coqtail | Vim/NeoVim | coqidetop | STM
 
 ### Features
 
@@ -100,7 +101,7 @@ All of them support editing, highlighting, completion, go-to-error, a variety of
 List to be continued:
 
 - CoqIDE: Ltac debugger, specific shortcut for printing/querying, asynchronous evaluation of documents, Unicode input method, proof difference hightlighting, ...
-- Coqtail: proof difference hightlighting, ...
+- Coqtail: specific shortcut for printing/querying, script indentation, proof difference highlighting, ...
 - Proof General: specific shortcut for printing/querying, Unicode input method, proof difference hightlighting, auto-compilation on Require, script indentation, auto-insertion of suggested `Proof using` annotations.
 - VsCoq 1: proof difference hightlighting, ...
 - VsCoq 2: ...
