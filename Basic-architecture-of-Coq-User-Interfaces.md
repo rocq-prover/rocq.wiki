@@ -50,21 +50,21 @@ A document manager handles the interactive development of proof assistant docume
 The main document managers, all part of Coq or linked with Coq, are:
 - the (historical) Coq Reset mechanism, used by Proof General
 - the State Transition Machine (STM) manager, used by the coqidetop, serapi and jscoq1 servers
-- the vscoq2 light-weight STM manager used by vscoq2
+- the VsCoq 2 document manager used by the VsCoq 2 server
 - Flèche used by coq-lsp
 
 Document managers can be more or less sophisticated:
 - e.g. some provide a tree or graph-like environment with local
   addition or removal of nodes, according to dependency rules, and
-  thus supporting asynchronous evaluation of documents; this is the
-  case of the STM, the vscoq2 light-weight STM and Flèche
+  thus supporting an asynchronous evaluation of documents controlled by a scheduler; this is the
+  case of the STM, the VsCoq 2 document manager, and Flèche
 
 ## Communication protocols
 
 The main protocols to communicate with Coq are:
 - textual: passing Coq commands over a channel
 - Coq XML-based protocol, which supports asynchronous evaluation of commands and a few features (such as structured goals)
-- the LSP protocol, extended with Coq specific features (vscoq2 extension, coq-lsp extension)
+- the LSP protocol, extended with Coq specific features (VsCoq 2 extension of LSP, coq-lsp extension of LSP)
 - the Serapi protocol using either JSON or SEXP syntax, encapsulating the STM API
 
 ## Servers
@@ -76,7 +76,7 @@ The main available servers are:
 
 - serapi server and jscoq1 server: used in research and for the jscoq1 interface client
 
-- vscoq2 server: which is accessed through the LSP protocol and which is used by the vscoq2 client
+- VsCoq 2 server: which is accessed through the LSP protocol and which is used by the VsCoq 2 vscode client
 
 - coq-lsp server: which is accessed through the LSP protocol and which is used by the coq-lsp client and by JsCoq2
 
@@ -88,8 +88,8 @@ The main available servers are:
 | CoqIDE | Custom Gtk+3 interface | coqidetop | STM
 | JsCoq1 | browser (node + CodeMirror) | coqidetop | STM
 | JsCoq2 | browser (node + CodeMirror + ProseMirror) | coq-lsp server | Flèche
-| VsCoq1 | VsCode/VsCodium | coqidetop | STM
-| VsCoq2 | VsCode/VsCodium | VsCoq2 server | VsCoq2 light STM
+| VsCoq 1 | VsCode/VsCodium | coqidetop | STM
+| VsCoq 2 | VsCode/VsCodium | VsCoq 2 server | VsCoq 2 document manager
 | coq-lsp | VsCode (or browser) | coq-lsp server | Flèche
 | Jupyter | browser | coqidetop | STM
 
@@ -102,8 +102,8 @@ List to be continued:
 - CoqIDE: Ltac debugger, specific shortcut for printing/querying, asynchronous evaluation of documents, Unicode input method, proof difference hightlighting, ...
 - Coqtail: proof difference hightlighting, ...
 - Proof General: proof difference hightlighting, ...
-- vscoq1: proof difference hightlighting, ...
-- vscoq2: ...
+- VsCoq 1: proof difference hightlighting, ...
+- VsCoq 2: ...
 - coq-lsp: ...
 - Jupyter: ...
 
