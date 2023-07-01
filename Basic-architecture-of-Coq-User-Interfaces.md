@@ -123,3 +123,8 @@ Here is a list of unmaintained interfaces:
 ## Related tools
 
 - Alectryon: produces annotated Coq documents using Serapi
+
+## See also
+
+- The [Coq Zulip channel](https://coq.zulipchat.com/#narrow/stream/237661-User-interfaces-devs-.26-users) on user interfaces
+- A 2019 discussion about ProofGeneral, VsCode and LSP on [discourse](https://coq.discourse.group/t/emacs-and-lsp-or-why-are-we-stuck-with-current-pg/524)
