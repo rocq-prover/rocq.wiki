@@ -64,7 +64,7 @@ Document managers can be more or less sophisticated:
 The main protocols to communicate with Coq are:
 - textual: passing Coq commands over a channel
 - Coq XML-based protocol, which supports asynchronous evaluation of commands and a few features (such as structured goals)
-- the LSP protocol, extended with Coq specific features (VsCoq 2 extension of LSP, coq-lsp extension of LSP)
+- the LSP protocol, extended with specific features for interactive proof development (VsCoq 2 extension of LSP, coq-lsp extension of LSP)
 - the Serapi protocol using either JSON or SEXP syntax, encapsulating the STM API
 
 ## Servers
