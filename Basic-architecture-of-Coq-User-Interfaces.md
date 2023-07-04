@@ -119,6 +119,7 @@ Here is a list of unmaintained interfaces:
 - [Pcoq](https://www-sop.inria.fr/lemme/pcoq) (discontinued in 2003): was a first experiment at [proof-by-pointing](https://www-sop.inria.fr/croap/ctcoq/help/pbp.html">proof-by-pointing).
 - Papuk: a modified CoqIDE for teaching
 - [Elcoq.el](https://github.com/cpitclaudel/elcoq): serapi-based emacs interface
+- [Coquille](https://github.com/the-lambda-church/coquille): a precursor of [Coqtail](https://github.com/whonore/Coqtail) for Vim
 
 ## Related tools
 
