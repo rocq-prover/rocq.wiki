@@ -10,6 +10,7 @@ Some notes about documentation on the backend setup:
 
 - "we had https://docs.gitlab.com/ee/administration/settings/continuous_integration.html#keep-the-latest-artifacts-for-all-jobs-in-the-latest-successful-pipelines checked (I'm unchecking now, it was already unchecked on .com)"
   note that we push many branches on gitlab, c.f. discussion at https://coq.zulipchat.com/#narrow/stream/237656-Coq-devs-.26-plugin-devs/topic/Migration.20to.20Inria.20GitLab.20for.20CI.20.28instead.20of.20GitLab.2Ecom.29/near/392347126
+- Inria custom runners docs https://gitlab.inria.fr/inria-ci/custom-runner/
 
 # 2019-11-08
 
