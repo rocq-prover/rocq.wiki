@@ -14,4 +14,4 @@ Some notes about documentation on the backend setup:
 
 # Previous entries
 
-The previous entries on this page have been archived, please look in the history if you want to see them.
+The previous entries on this page have been archived, please look in the history if you need to access them.
