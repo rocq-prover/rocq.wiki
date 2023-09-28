@@ -1,9 +1,9 @@
 RM for 8.19: Gaëtan Gilbert (co-RM: Matthieu Sozeau)
 
-Release process issue: TODO
+Release process issue: https://github.com/coq/coq/issues/18087
 
 ## Tentative schedule
 
-- Branch: TBA
-- 8.19+rc1: TBA
-- 8.19.0: TBA
+- Branch: 2023-11-27
+- 8.19+rc1: 2023-12-11
+- 8.19.0: 2024-01-15
