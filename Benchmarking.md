@@ -2,7 +2,8 @@ Benchmarking
 ------------
 
 For changes based on master:
-Make a PR and have someone with the rights on gitlab to start the "bench" job.
+Make a PR and have someone with the rights on github say `@coqbot bench`
+or someone with the rights on gitlab start the "bench" job (in this case it's possible to change the tested packages without pushing a commit by setting the coq_opam_packages environment variable when starting the job).
 
 To compare arbitrary Coq commits: currently impractical.
 
@@ -11,6 +12,8 @@ The job itself produces a looooong log. At its end you should see the results re
 ![benchmarking-results.0.png](files/ci/benchmarking-results.0.png)
 
 The table is also posted on [zulip](https://coq.zulipchat.com/#narrow/stream/240008-GitHub-notifications/topic/Bench.20Notifications).
+
+The table and the major per-command timing changes are posted to the PR on github once the bench completes.
 
 Each line shows the measurement for a single OPAM package.
 
@@ -25,6 +28,30 @@ E.g., in the table shown above, we see that the compilation of **coq-geocoq**
 -   which means that it decreased by cca. 7%
 
 The lines of the table are ordered wrt. improvements in the overall compilation times.
+
+The artifacts for the job contain
+- build logs in `_bench/logs`. When a package fails to install the error should be in `$package.NEW/OLD.opam_install.1.stdout.log`
+  (it's probably also in stderr.log but with less context).
+
+  `vosize.log` contains the sizes of the generated `.vo` files.
+
+  `_bench/logs` also contains pretty printed per-file timings as `$package.BOTH.perfile_timings.1.log`.
+
+- `_bench/timings` contains the per-package table as `bench_summary`, it also has tables for per-command timings looking like
+~~~
+┌───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│                                                                  Significant line time changes in bench                                                                   │
+│                                                                                                                                                                           │
+│   OLD       NEW      DIFF      %DIFF     Ln                           FILE                                                                                                │
+├───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│  47.7800   45.3170  -2.4630     -5.15%    558  coq-fiat-crypto-with-bedrock/rupicola/bedrock2/bedrock2/src/bedrock2Examples/insertionsort.v.html                          │
+│ 214.0560  212.7540  -1.3020     -0.61%    141  coq-fiat-crypto-with-bedrock/src/UnsaturatedSolinasHeuristics/Tests.v.html                                                 │
+│ 113.1280  112.3790  -0.7490     -0.66%    999  coq-performance-tests-lite/src/fiat_crypto_via_setoid_rewrite_standalone.v.html                                            │
+│ 113.5220  112.7780  -0.7440     -0.66%    968  coq-performance-tests-lite/src/fiat_crypto_via_setoid_rewrite_standalone.v.html                                            │
+│ 122.5760  121.8830  -0.6930     -0.57%    155  coq-fiat-crypto-with-bedrock/src/UnsaturatedSolinasHeuristics/Tests.v.html                                                 │
+│   3.3200    2.7230  -0.5970    -17.98%    487  coq-stdlib/Numbers/HexadecimalFacts.v.html                                                                                 
+...
+~~~
 
 Interpreting bench results
 --------------------------
