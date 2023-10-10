@@ -53,6 +53,10 @@ The artifacts for the job contain
 ...
 ~~~
 
+- `_bench/html` contains rendered files to display the per-command changes graphically.
+
+- `_bench/opam.{NEW,OLD}` contains the raw data for the per-command timings
+
 Interpreting bench results
 --------------------------
 
