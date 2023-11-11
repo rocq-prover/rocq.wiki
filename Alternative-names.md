@@ -1039,7 +1039,5 @@ Has the benefit of easily suggesting a cute mascot. Compiler could be abbreviate
 - R is the next to Q in alphabetical order.
 - CORE would also work but not sure we want such a common word.
 
-### Coqulus
- - Rhymes with Calculus (a la Calculus of Constructions) and retains Coq as a prefix.
 
 <!-- EOF -->
