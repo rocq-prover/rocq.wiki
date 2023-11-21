@@ -3,7 +3,7 @@ Coq developers and users gather once every several months in Paris and through v
 Latest Coq WG's (in inverse chronogical order)
 ----------------------------------------------
 
--   [CoqWG 2023-12-18](CoqWG 2023‐12‐18)
+-   [CoqWG 2023-12-18](CoqWG-2023‐12‐18)
 -   [CoqWG 2023-01-31](CoqWG-2023-01-31)
 -   [CoqWG 2022-06-15](CoqWG-2022-06-15)
 -   [CoqWG 2022-02-15](CoqWG-2022-02)
