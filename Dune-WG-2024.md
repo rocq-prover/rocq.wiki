@@ -9,3 +9,4 @@
   + coq-package file
 - test suite Coq https://github.com/coq/coq/pull/16583
 - Recording of perf data https://github.com/ocaml/dune/issues/7460
+- coq-lsp dune support
