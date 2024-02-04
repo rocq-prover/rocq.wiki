@@ -129,6 +129,11 @@ The objective of this page is to list all the universities where Coq is taught i
 - Chalmers University of Technology:
   - [Coq @ Chalmers](https://github.com/vlopezj/coq-course)
 
+## Switzerland
+
+- EPFL
+  - [Interactive Theorem Proving](https://edu.epfl.ch/coursebook/en/interactive-theorem-proving-cs-CS-628)
+
 ## United States of America
 
 - Caltech:
