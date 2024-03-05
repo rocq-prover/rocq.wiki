@@ -9,4 +9,4 @@ Release process issue: https://github.com/coq/coq/issues/18087
 - 8.19.0: ~2024-01-16~ delayed for https://github.com/coq/coq/issues/18503
 
   2024-01-24
-- 8.19.1: TBD
+- 8.19.1: 2024-03-04
