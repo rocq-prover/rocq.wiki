@@ -35,14 +35,15 @@ Complete instructions are available at https://coq.inria.fr/opam-using.html. The
 
 ![Arch package](https://repology.org/badge/version-for-repo/arch/coq.svg) \
 ![Debian unstable package](https://repology.org/badge/version-for-repo/debian_unstable/coq.svg)
+![Debian 13 package](https://repology.org/badge/version-for-repo/debian_13/coq.svg)
 ![Debian 12 package](https://repology.org/badge/version-for-repo/debian_12/coq.svg)
 ![Debian 11 package](https://repology.org/badge/version-for-repo/debian_11/coq.svg)
 ![Debian 10 package](https://repology.org/badge/version-for-repo/debian_10/coq.svg) \
 ![Fedora Rawhide package](https://repology.org/badge/version-for-repo/fedora_rawhide/coq.svg)
+![Fedora 39 package](https://repology.org/badge/version-for-repo/fedora_39/coq.svg)
+![Fedora 38 package](https://repology.org/badge/version-for-repo/fedora_38/coq.svg)
 ![Fedora 37 package](https://repology.org/badge/version-for-repo/fedora_37/coq.svg)
-![Fedora 36 package](https://repology.org/badge/version-for-repo/fedora_36/coq.svg)
-![Fedora 35 package](https://repology.org/badge/version-for-repo/fedora_35/coq.svg)
-![Fedora 34 package](https://repology.org/badge/version-for-repo/fedora_34/coq.svg) \
+![Fedora 36 package](https://repology.org/badge/version-for-repo/fedora_36/coq.svg) \
 ![Gentoo package](https://repology.org/badge/version-for-repo/gentoo/coq.svg) \
 ![Manjaro testing package](https://repology.org/badge/version-for-repo/manjaro_testing/coq.svg)
 ![Manjaro stable package](https://repology.org/badge/version-for-repo/manjaro_stable/coq.svg) \
@@ -50,8 +51,8 @@ Complete instructions are available at https://coq.inria.fr/opam-using.html. The
 ![NixOS 22.05 package](https://repology.org/badge/version-for-repo/nix_stable_22_05/coq.svg)
 ![NixOS 21.11 package](https://repology.org/badge/version-for-repo/nix_stable_21_11/coq.svg) \
 ![openSUSE Tumbleweed package](https://repology.org/badge/version-for-repo/opensuse_tumbleweed/coq.svg)
-![openSUSE Leap 15.4 package](https://repology.org/badge/version-for-repo/opensuse_leap_15_4/coq.svg) \
-![Ubuntu 22.10 package](https://repology.org/badge/version-for-repo/ubuntu_22_10/coq.svg)
+![openSUSE Leap 15.5 package](https://repology.org/badge/version-for-repo/opensuse_leap_15_5/coq.svg) \
+![Ubuntu 24.04 package](https://repology.org/badge/version-for-repo/ubuntu_24_04/coq.svg)
 ![Ubuntu 22.04 package](https://repology.org/badge/version-for-repo/ubuntu_22_04/coq.svg)
 ![Ubuntu 20.04 package](https://repology.org/badge/version-for-repo/ubuntu_20_04/coq.svg)
 
