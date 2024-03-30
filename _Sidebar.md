@@ -1,3 +1,5 @@
+[Home](https://github.com/coq/coq/wiki)
+
 ## Installation of Coq
 - [on Linux](Installation%20of%20Coq%20on%20Linux)
 - [on Windows](Installation%20of%20Coq%20on%20Windows)
