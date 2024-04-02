@@ -4,6 +4,6 @@ Release process issue: https://github.com/coq/coq/issues/18882
 
 ## Tentative schedule
 
-- Branch creation: TBD
-- 8.20+rc1: TBD
-- 8.20.0: TBD
+- Branch creation: 2024-06-17
+- 8.20+rc1: 2024-06-26
+- 8.20.0: 2024-09-04
