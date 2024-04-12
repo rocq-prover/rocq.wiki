@@ -1,1 +1,22 @@
-TODO
+Eigth Coq Users and Developers Workshop, July 1st - July 5th, 2024, Nantes Université (Nantes, France)
+======================================================================================================
+
+This page collects useful info for the participants in the 8th Coq Users and Developers Workshop.
+
+The Coq Users and Developers Workshop is an event that brings together the core developers
+of Coq and people interested in understanding, improving or extending the system.
+
+All Coq related projects are welcome.
+
+We want the event to be safe to attend. We will enforce the [Coq code of conduct](https://github.com/coq/coq/blob/master/CODE_OF_CONDUCT.md)
+
+Location
+--------
+
+The Workshop takes place at the LS2N in Nantes, from Monday July, 1st to Friday, July 5th. [Travel and accommodation hints](https://types22.inria.fr/home/practical-information/) (page from another event organized in the same place).
+
+Program
+-------
+
+The schedule will run from Monday afternoon (1pm) to Friday after lunch (~ 2pm).
+The room is available the entire week (arriving early/leaving late is possible).
