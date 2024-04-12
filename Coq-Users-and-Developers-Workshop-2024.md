@@ -10,6 +10,8 @@ All Coq related projects are welcome.
 
 We want the event to be safe to attend. We will enforce the [Coq code of conduct](https://github.com/coq/coq/blob/master/CODE_OF_CONDUCT.md)
 
+**IMPORTANT:** The CUDW is free, but for organization purposes please register yourself in alphabetical order in the list below, with intended arrival and departure dates.
+
 Location
 --------
 
@@ -20,3 +22,15 @@ Program
 
 The schedule will run from Monday afternoon (1pm) to Friday after lunch (~ 2pm).
 The room is available the entire week (arriving early/leaving late is possible).
+
+Organization
+------------
+
+For any question please contact Pierre-Marie Pédrot by e-mail or (faster) on the Coq Zulip.
+
+Registered participants
+-----------------------
+
+**IMPORTANT:** The CUDW is free, but for organization purposes please register yourself in alphabetical order in the list below, with intended arrival and departure dates.
+
+- Pédrot Pierre-Marie (full week)
