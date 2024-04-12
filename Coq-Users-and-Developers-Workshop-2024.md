@@ -26,7 +26,7 @@ The room is available the entire week (arriving early/leaving late is possible).
 Organization
 ------------
 
-For any question please contact Pierre-Marie Pédrot by e-mail or (faster) on the Coq Zulip.
+For any question please contact Pierre-Marie Pédrot by e-mail or (faster) on [the Coq Zulip](https://coq.zulipchat.com/#user/299353).
 
 Registered participants
 -----------------------
