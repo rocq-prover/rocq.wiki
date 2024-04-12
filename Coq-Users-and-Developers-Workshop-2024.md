@@ -13,7 +13,7 @@ We want the event to be safe to attend. We will enforce the [Coq code of conduct
 Location
 --------
 
-The Workshop takes place at the LS2N in Nantes, from Monday July, 1st to Friday, July 5th. [Travel and accommodation hints](https://types22.inria.fr/home/practical-information/) (page from another event organized in the same place).
+The Workshop takes place at the LS2N in Nantes, from Monday July, 1st to Friday, July 5th. Travel and accommodation hints [here](https://types22.inria.fr/home/practical-information/) or [here](https://undonecs.sciencesconf.org/resource/acces) (pages from other events organized in the same place).
 
 Program
 -------
