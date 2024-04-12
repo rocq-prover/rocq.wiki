@@ -34,3 +34,11 @@ Registered participants
 **IMPORTANT:** The CUDW is free, but for organization purposes please register yourself in alphabetical order in the list below, with intended arrival and departure dates.
 
 - Pédrot Pierre-Marie (full week)
+
+Topics
+------
+
+If there is a specific topic you would like to work on, or discuss
+about with the core devs, we recommend that you write it down here as
+well. This will allow to elaborate a schedule so that people can work
+in parallel groups, and synchronize regularly.
