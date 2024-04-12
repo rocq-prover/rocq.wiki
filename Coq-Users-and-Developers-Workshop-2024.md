@@ -39,6 +39,7 @@ Registered participants
 **IMPORTANT:** The CUDW is free, but for organization purposes please register yourself in alphabetical order in the list below, with intended arrival and departure dates.
 
 - Pédrot Pierre-Marie (full week)
+- Enrico Tassi (full week)
 
 Topics
 ------
