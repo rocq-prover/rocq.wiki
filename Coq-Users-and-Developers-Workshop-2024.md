@@ -41,6 +41,7 @@ Registered participants
 - Pédrot Pierre-Marie (full week)
 - Enrico Tassi (full week)
 - Pierre Roux (full week)
+- Hugo Herbelin (full week)
 
 Topics
 ------
