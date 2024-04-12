@@ -8,6 +8,11 @@ of Coq and people interested in understanding, improving or extending the system
 
 All Coq related projects are welcome.
 
+More information can be found on the wiki or asked on the Zulip
+channel: https://coq.zulipchat.com/#narrow/stream/433315-CUDW-2024
+
+The event will be in person only, no remote attending.
+
 We want the event to be safe to attend. We will enforce the [Coq code of conduct](https://github.com/coq/coq/blob/master/CODE_OF_CONDUCT.md)
 
 **IMPORTANT:** The CUDW is free, but for organization purposes please register yourself in alphabetical order in the list below, with intended arrival and departure dates.
