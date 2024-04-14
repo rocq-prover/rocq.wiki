@@ -6,15 +6,31 @@
 
 Coq is based on an axiom-free type theory called the Calculus of Inductive Constructions (see Coquand [1], Luo [2] and Coquand–Paulin-Mohring [3] in the [References](#references) section below). It includes higher-order functions and predicates, inductive and co-inductive datatypes and predicates, and a stratified hierarchy of sets.
 
+The Calculus of Inductive Constructions can be seen as an impredicative variant of Martin-Löf's type theory, where impredicativity means that there is a type of propositions `Prop` which is stable by quantification over arbitrary large types, including the type of propositions itself.
+
+Note that the logic of Coq slightly differs in the details from one version of Coq to the other. For instance, recent versions have eta for tuples, strict propositions, universe polymorphism, cumulativity in inductive types, ...
+
 ### Is Coq's logic intuitionistic or classical?
 
 Coq's logic is modular. The core logic is intuitionistic (i.e. excluded-middle `A ∨ ¬A` is not granted by default). It can be extended to classical logic on demand by requiring an optional module stating `A ∨ ¬A`.
+
+### How does the logic of Coq compare to the one of Agda, Isabelle, Lean, Mizar, ...
+
+In contrast with Coq, Agda implements a predicative variant of Martin-Löf's type theory. As for Cubical Agda, it implements a cubical type theory (predicative, with univalence and higher inductive types).
+
+Isabelle is a logical framework which supports many logics but the instance of Isabelle which has the largest set of library is Isabelle/HOL which is based on a polymorphic variant of Church's simple type theory (also known as Church's Higher Order Logic), which, with hindsight, is a variant of Girard's System Fω extended with classical logic, functional extensionality, propositional extensionality and Hilbert's ε choice operator. Isabelle does not have the full expressivity of dependent types but dependencies can generally be represented in the *fibered* way, that is by sets equipped with an indexing function (as when defining a graph as a set of vertices and a set of edges with source and target functions).
+
+Lean implements a variant of the Calculus of Inductive Constructions.
+
+Mizar implements Tarski-Grothendieck's set theory.
 
 ### Can I define non-terminating programs in Coq?
 
 All programs in Coq are terminating. Especially, loops must come with an evidence of their termination.
 
 Non-terminating programs can be simulated by passing around a bound on how long the program is allowed to run before dying.
+
+Nevertheless, Coq has an "unsafe mode" which supports the definition of programs that do not come with a proof of their termination.
 
 ### How is equational reasoning working in Coq?
 
@@ -31,8 +47,12 @@ There are a few typical useful axioms that are independent from the Calculus of 
 - Unicity of equality proofs (or equivalently Streicher's axiom K): `∀ A, ∀ x y : A, ∀ p1 p2 : x = y, p1 = p2`
 - The axiom of unique choice: `∀ x, ∃! y R(x, y) → ∃ f, ∀ x R(x, f(x))`
 - The functional axiom of choice: `∀ x, ∃ y R(x, y) → ∃ f, ∀ x R(x, f(x))`
+- Definite description: `∀ A : Type, ∀ P : A → Prop, inhabited A → {x : A | (∃x, P x) → P x}`
+- Indefinite description: `∀ A : Type, ∀ P : A → Prop, inhabited A → {x : A | (∃!x, P x) → P x}`
+- Extensionality of propositions: `∀ P Q : Prop, (P ↔ Q) → P = Q`
 - Extensionality of predicates: `∀ P Q : A → Prop, (∀ x, P(x) ↔ Q(x)) → P = Q`
 - Extensionality of functions: `∀ f g : A → B, (∀ x, f(x) = g(x)) → f = g`
+- Univalence (also known as extensionality of types): `∀ A B : Type, (A ≃ B) ≃ (A = B)` (requires to call Coq with the option `-indices-matter`)
 
 Here is a visual summary of the relative strength of these axioms, most proofs can be found in directory `Logic` of the standard library. (Statements in boldface are the most "interesting" ones for Coq.) The justification of their validity relies on the interpretability in set theory.
 
