@@ -42,6 +42,7 @@ Registered participants
 - Enrico Tassi (full week)
 - Pierre Roux (full week)
 - Hugo Herbelin (full week)
+- Nicolas Tabareau (full week)
 
 Topics
 ------
