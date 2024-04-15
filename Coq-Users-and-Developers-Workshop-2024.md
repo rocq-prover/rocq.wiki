@@ -38,6 +38,7 @@ Registered participants
 
 **IMPORTANT:** The CUDW is free, but for organization purposes please register yourself in alphabetical order in the list below, with intended arrival and departure dates.
 
+- Gaëtan Gilbert (full week)
 - Hugo Herbelin (full week)
 - Assia Mahboubi (full week)
 - Pierre-Marie Pédrot (full week)
