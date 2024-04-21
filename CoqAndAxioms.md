@@ -1,7 +1,7 @@
 This page lists the key axioms that one may consider using in their Coq development.
 
-Proof irrelevance / Axiom K
-===========================
+Proof irrelevance
+=================
 
 Proof irrelevance asserts that two proofs of a same proposition are equal.
 
@@ -10,16 +10,46 @@ Axiom proof_irrelevance :
   forall (P : Prop) (p q : P), p = q.
 ```
 
-Streicher's axiom K is a restricted form of proof irrelevance which only applies to proofs of propositions of the form \[x = x\]. It is stated as follows.
+Proof irrelevance is useful for proving equalities between values of types of the form `{x | P x}`. Proof irrelevance is derivable from propositional extensionality.
+
+Axiom K / Uniqueness of Identity Proofs
+=======================================
+
+Streicher's axiom K is stated as follows.
 
 ```coq
 Axiom streicher_K : forall (A : Type) (x : A) (P : x = x -> Prop),
   P (refl_equal x) -> forall (p : x = x), P p.
 ```
 
-The axiom K is needed for performing non-trivial inversions on definitions involving dependent types. Proof irrelevance is needed for proving equalities between values of types of the form `{x | P x}` (especially when P is not decidable).
+A common equivalent form to axiom K is Uniqueness of Identity Proofs (UIP).
+```coq
+Axiom UIP : forall (A : Type) (x y : A) (p1 p2 : x = y), p1 = p2.
+```
 
-Proof irrelevance is derivable from propositional extensionality.
+Another common equivalent form is Uniqueness of Reflexivity Proofs.
+```coq
+Axiom UIP_refl : forall (A : Type) (x : A) (p : x = x), p = eq_refl.
+```
+
+Yet another common equivalent form is the injectivity of dependent pairs.
+```coq
+Axiom inj_dep_pair : forall (A : Type) (P : A -> Type) (p : A) (x y : P p),
+  existT P p x = existT P p y -> x = y.
+```
+
+of which the particular case when `A := Type` and `P := fun X => X`, known as elimination of John Major's equality, is again equivalent to axiom K.
+```coq
+Axiom JMeq_eq : forall (A : Type) (x y : A),
+   JMeq A x A y -> x = y.
+```
+where `JMeq A x A y` is an explicit inductive definition, equivalent to `existT (fun X => X) A x = existT (fun X => X) A y`.
+
+The axiom K is useful for performing non-trivial inversions on definitions involving dependent types. Nevertheless, any `A` whose equality is  decidable satisfies axiom K by a theorem from Hedberg.
+
+Note 1: since Coq standard library states `x = y` by default in `Prop`, axiom K for this equality is a consequence of proof irrelevance.
+
+Note 2: axiom K is incompatible with the univalence axiom, which itself requires equality to be stated in `Type`, using the option `-indices-matter`.
 
 Functional extensionality
 =========================
