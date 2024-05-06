@@ -40,6 +40,7 @@ Registered participants
 
 - Gaëtan Gilbert (full week)
 - Hugo Herbelin (full week)
+- Janno [Jan-Oliver Kaiser] (full week)
 - Assia Mahboubi (full week)
 - Pierre-Marie Pédrot (full week)
 - Pierre Roux (full week)
