@@ -47,6 +47,7 @@ Registered participants
 - Pierre Roux (full week)
 - Nicolas Tabareau (full week)
 - Enrico Tassi (full week)
+- Kazuhiko Sakaguchi (full week)
 
 Topics
 ------
