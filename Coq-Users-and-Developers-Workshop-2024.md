@@ -59,3 +59,4 @@ in parallel groups, and synchronize regularly.
 - (Janno) Primitive projections, specifically removing compatibility constants.
    It seems like we cannot get the behavior of the kernel right as long as they still exist (https://github.com/coq/coq/issues/18977)
 - (Janno) Reviving https://github.com/coq/coq/pull/17839 with new `Constr` constructors instead of (ab)using primitives
+- (Thomas Lamiaux) Tutorials for Ltac2
