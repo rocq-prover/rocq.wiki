@@ -42,6 +42,7 @@ Registered participants
 - Hugo Herbelin (full week)
 - Janno [Jan-Oliver Kaiser] (full week)
 - Thomas Lamiaux (full week)
+- Yann Leray (full week)
 - Assia Mahboubi (full week)
 - Pierre-Marie Pédrot (full week)
 - Pierre Roux (full week)
