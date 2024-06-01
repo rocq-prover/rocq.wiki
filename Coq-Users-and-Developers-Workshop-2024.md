@@ -62,5 +62,6 @@ in parallel groups, and synchronize regularly.
 - (Janno) Primitive projections, specifically removing compatibility constants.
    It seems like we cannot get the behavior of the kernel right as long as they still exist (https://github.com/coq/coq/issues/18977)
 - (Janno) Reviving https://github.com/coq/coq/pull/17839 with new `Constr` constructors instead of (ab)using primitives
-- (Thomas Lamiaux) Tutorials for Ltac2
+- (Thomas Lamiaux) [Platform docs](https://github.com/Zimmi48/platform-docs) Writing Tutorials and How (Ltac2, etc...)
+- (Thomas Lamiaux) A better set of tactics for Coq: SSReflect with a more accessible syntax?
 - (Nicolas) implementation of a sort and universe polymorphic standard library
