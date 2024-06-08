@@ -45,6 +45,7 @@ Registered participants
 - Thomas Lamiaux (full week)
 - Yann Leray (full week)
 - Assia Mahboubi (full week)
+- Kenji Maillard (full week)
 - Pierre-Marie Pédrot (full week)
 - Pierre Roux (full week)
 - Nicolas Tabareau (full week)
