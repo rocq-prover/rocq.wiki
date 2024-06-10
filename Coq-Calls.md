@@ -1,6 +1,7 @@
 Coq (quasi) weekly Developer Calls
 ----------------------------------
 
+By convention, the page for the next Coq call is created by the first person wishing to add a topic.
 If the page for the next Coq call does not exist yet, do not hesitate
 to create it by duplicating a previous one and adding your topics there.
 BEWARE: The calls are now on Tuesdays at 4pm Paris time rather than Wednesdays.
