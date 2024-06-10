@@ -10,3 +10,5 @@ Release process issue: https://github.com/coq/coq/issues/18087
 
   2024-01-24
 - 8.19.1: 2024-03-04
+- 8.19.2: 2024-06-10
+- 8.19.3: not planned
