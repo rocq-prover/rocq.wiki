@@ -51,6 +51,7 @@ Registered participants
 - Nicolas Tabareau (full week)
 - Enrico Tassi (full week)
 - Kazuhiko Sakaguchi (full week)
+- Théo Zimmermann (Tuesday afternoon-Friday)
 
 Topics
 ------
@@ -66,3 +67,4 @@ in parallel groups, and synchronize regularly.
 - (Thomas Lamiaux) [Platform docs](https://github.com/Zimmi48/platform-docs) Writing Tutorials and How (Ltac2, etc...)
 - (Thomas Lamiaux) A better set of tactics for Coq: SSReflect with a more accessible syntax?
 - (Nicolas) implementation of a sort and universe polymorphic standard library
+- (Théo) Finalizing the migration to GitHub Projects v2 for release management (deciding what features are missing, what could be done differently).
