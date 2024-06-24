@@ -46,6 +46,7 @@ Registered participants
 - Yann Leray (full week)
 - Assia Mahboubi (full week)
 - Kenji Maillard (full week)
+- Mara Malewski (full week)
 - Pierre-Marie Pédrot (full week)
 - Pierre Rousselin (Wednesday afternoon-Friday)
 - Pierre Roux (full week)
