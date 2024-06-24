@@ -52,6 +52,7 @@ Registered participants
 - Nicolas Tabareau (full week)
 - Enrico Tassi (full week)
 - Kazuhiko Sakaguchi (full week)
+- Tomas Vallejos (full week)
 - Théo Zimmermann (Tuesday afternoon-Friday)
 
 Topics
