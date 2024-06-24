@@ -47,12 +47,12 @@ Registered participants
 - Assia Mahboubi (full week)
 - Kenji Maillard (full week)
 - Pierre-Marie Pédrot (full week)
+- Pierre Rousselin (Wednesday afternoon-Friday)
 - Pierre Roux (full week)
 - Nicolas Tabareau (full week)
 - Enrico Tassi (full week)
 - Kazuhiko Sakaguchi (full week)
 - Théo Zimmermann (Tuesday afternoon-Friday)
-- Pierre Rousselin (Wednesday afternoon-Friday)
 
 Topics
 ------
