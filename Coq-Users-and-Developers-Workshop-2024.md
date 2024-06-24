@@ -52,6 +52,7 @@ Registered participants
 - Enrico Tassi (full week)
 - Kazuhiko Sakaguchi (full week)
 - Théo Zimmermann (Tuesday afternoon-Friday)
+- Pierre Rousselin (Wednesday afternoon-Friday)
 
 Topics
 ------
