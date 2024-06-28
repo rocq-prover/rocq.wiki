@@ -48,6 +48,7 @@ Registered participants
 - Kenji Maillard (full week)
 - Mara Malewski (full week)
 - Pierre-Marie Pédrot (full week)
+- Josselin Poiret (Tuesday-Friday)
 - Pierre Rousselin (Wednesday afternoon-Friday)
 - Pierre Roux (full week)
 - Nicolas Tabareau (full week)
