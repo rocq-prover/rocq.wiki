@@ -52,6 +52,7 @@ Registered participants
 - Pierre Rousselin (Wednesday afternoon-Friday)
 - Pierre Roux (full week)
 - Nicolas Tabareau (full week)
+- Éric Tanter (Mon-Tue)
 - Enrico Tassi (full week)
 - Kazuhiko Sakaguchi (full week)
 - Tomas Vallejos (full week)
