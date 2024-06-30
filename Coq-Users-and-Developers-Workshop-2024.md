@@ -40,7 +40,7 @@ Registered participants
 
 - Ouassim Ait-Moussa (2nd-5th day)
 - Gaëtan Gilbert (full week)
-- Hugo Herbelin (full week)
+- Hugo Herbelin (full week, from Monday end of afternoon)
 - Janno [Jan-Oliver Kaiser] (full week)
 - Thomas Lamiaux (full week)
 - Yann Leray (full week)
