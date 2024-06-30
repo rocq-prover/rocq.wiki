@@ -42,6 +42,7 @@ Registered participants
 - Gaëtan Gilbert (full week)
 - Hugo Herbelin (full week, from Monday end of afternoon)
 - Janno [Jan-Oliver Kaiser] (full week)
+- Christopher Lam (Tuesday-Friday)
 - Thomas Lamiaux (full week)
 - Yann Leray (full week)
 - Assia Mahboubi (full week)
