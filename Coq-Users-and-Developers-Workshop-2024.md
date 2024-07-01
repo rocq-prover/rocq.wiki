@@ -26,6 +26,11 @@ A map showing the precise location of the LS2N building can be found [here](http
 
 The meeting will take place in building 34, room ABC (ground floor) on Monday, Tuesday and Friday. On Wednesday and Thursday, it will be moved to building 11, room 3 (ground floor). Getting to room ABC is easy, people from inside can see you outside. Room 11-3 is harder to reach, try to follow an organizer and remind them to show you the room the days before. If you are stuck outside, do not hesitate to ping people on [the Zulip channel](https://coq.zulipchat.com/#narrow/stream/433315-CUDW-2024).
 
+Social Event
+------------
+
+In theory, there should be a social event on Tuesday night. Stay tuned.
+
 Program
 -------
 
