@@ -69,6 +69,13 @@ Registered participants
 - Tomas Vallejos (full week)
 - Théo Zimmermann (Tuesday afternoon-Friday)
 
+Talks
+------
+
+- Presentation of various universe / sort polymorphism mechanisms
+  and what remains to be done (Matthieu and Nicolas)
+- 
+
 Topics
 ------
 
