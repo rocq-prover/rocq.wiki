@@ -35,7 +35,8 @@ Program
 -------
 
 The schedule will run from Monday afternoon (1pm) to Friday after lunch (~ 2pm).
-The room is available the entire week (arriving early/leaving late is possible).
+The room is available the entire week (arriving early/leaving late is possible),
+from 9am to 6pm.
 
 Organization
 ------------
