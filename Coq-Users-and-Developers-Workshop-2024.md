@@ -74,7 +74,8 @@ Talks
 
 - Presentation of various universe / sort polymorphism mechanisms
   and what remains to be done (Matthieu and Nicolas)
-- 
+- Tactics: Ltac/Vanilla tactics vs Ssr tactics (Pierre Roux, probably thursday)
+- Forward reasoning in ssr (Assia)
 
 Topics
 ------
