@@ -22,6 +22,10 @@ Location
 
 The Workshop takes place at the LS2N in Nantes, from Monday July, 1st to Friday, July 5th. Travel and accommodation hints [here](https://types22.inria.fr/home/practical-information/) or [here](https://undonecs.sciencesconf.org/resource/acces) (pages from other events organized in the same place).
 
+A map showing the precise location of the LS2N building can be found [here](https://www.google.fr/maps/place/LS2N+Laboratoire+des+Sciences+du+Num%C3%A9rique+de+Nantes/@47.2367282,-1.5527688,19z).
+
+The meeting will take place in building 34, room ABC (ground floor) on Monday, Tuesday and Friday. On Wednesday and Thursday, it will be moved to building 11, room 3 (ground floor). Getting to room ABC is easy, people from inside can see you outside. Room 11-3 is harder to reach, try to follow an organizer and remind them to show you the room the days before. If you are stuck outside, do not hesitate to ping people on [the Zulip channel](https://coq.zulipchat.com/#narrow/stream/433315-CUDW-2024).
+
 Program
 -------
 
