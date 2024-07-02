@@ -77,6 +77,7 @@ Talks
   and what remains to be done (Matthieu and Nicolas)
 - Tactics: Ltac/Vanilla tactics vs Ssr tactics (Pierre Roux, probably thursday)
 - Forward reasoning in ssr (Assia)
+- Status of work on unifying Definition, Theorem, Fixpoint, CoFixpoint, Derive, and more (CEP #42, Hugo)
 
 Topics
 ------
