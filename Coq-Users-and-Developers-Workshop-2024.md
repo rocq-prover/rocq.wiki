@@ -93,7 +93,7 @@ in parallel groups, and synchronize regularly.
 - (Thomas Lamiaux) [Platform docs](https://github.com/Zimmi48/platform-docs) Writing Tutorials and How (Ltac2, etc...)
 - (Thomas Lamiaux) A better set of tactics for Coq: Reuse some part of SSReflect ?
 - (Thomas, Pierre, Théo) Discuss the [Cep about documentation](https://github.com/coq/ceps/pull/91), in partcular its integration with Coq (CI, etc...) 
-- (Nicolas, Matthieu) implementation of a sort and universe polymorphic standard library
+- (Nicolas, Matthieu) implementation of a sort and universe polymorphic standard library ([branch here](https://github.com/jpoiret/coq/tree/new-prelude))
 - (Théo) Finalizing the migration to GitHub Projects v2 for release management (deciding what features are missing, what could be done differently).
 - (Hugo) Design decisions around CEP [#42](https://github.com/coq/ceps/pull/42): syntax of `sealed` attribute, default opacity for `Theorem :=`, a language of attributes/annotations to tell whether unresolved evars are turned into goals, turned into obligations, resolved by the obligation tactic, resolved by the typeclass mechanism, resolved by an ad hoc tactic.
 - (Enrico) "Blog" post on how to add a quickfix to Coq
