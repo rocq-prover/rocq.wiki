@@ -29,7 +29,7 @@ The meeting will take place in building 34, room ABC (ground floor) on Monday, T
 Social Event
 ------------
 
-In theory, there should be a social event on Tuesday night. Stay tuned.
+There will be a social event on Tuesday night. Meet at "Les Filles du Marronnier" at 19:00 (3 Boulevard Gabriel Lauriol, Nantes).
 
 Program
 -------
