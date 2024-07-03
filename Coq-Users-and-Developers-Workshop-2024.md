@@ -74,9 +74,17 @@ Talks
 
 - Thursday 10:30: Presentation of various universe / sort polymorphism mechanisms
   and what remains to be done (Matthieu and Nicolas)
-- Tactics: Ltac/Vanilla tactics vs Ssr tactics (Pierre Roux, probably thursday)
+- Tactics: move
+- Tactics: Ltac/Vanilla tactics vs Ssr tactics (Pierre Roux, Assia, Thomas, probably thursday)
 - Forward reasoning in ssr (Assia)
 - Status of work on unifying Definition, Theorem, Fixpoint, CoFixpoint, Derive, and more (CEP #42, Hugo)
+
+
+Discussions
+------
+- 14h - 15h30 Move on from Vanilla rewrite to SSReflect rewrite (Thomas)
+- 15h45 - 17h00 Vanilla vs Ssreflect of what is basic and common, pros and cons
+
 
 Topics
 ------
