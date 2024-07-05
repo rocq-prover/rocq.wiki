@@ -85,6 +85,7 @@ Discussions
 - 14h - 15h30 Move on from Vanilla rewrite to SSReflect rewrite (Thomas)
 - 15h45 - 17h00 Vanilla vs Ssreflect of what is basic and common, pros and cons
 
+  If ever the time is ripe for instilling a new dynamics on tactics, [here](http://herbelin.xyz/tmp/newtactics.pdf) is a technical document written in 2017 which goes in the direction of providing the best of two worlds.
 
 Topics
 ------
