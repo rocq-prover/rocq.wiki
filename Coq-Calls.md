@@ -30,11 +30,11 @@ Format for the page is `YYYY-MM-DD.md`:
 - [Coq-Call-2024-07-16](Coq-Call-2024-07-16)
 
 Past calls
-
-- No Coq Call on 2024-07-02
+- No Coq Call on 2024-07-09
+- No Coq Call on 2024-07-02 (CUDW)
 - No Coq Call on 2024-06-25
-- No Coq Call on 2024-06-18
-- No Coq Call on 2024-06-11
+- No Coq Call on 2024-06-18 
+- No Coq Call on 2024-06-11 (TYPES)
 - [Coq-Call-2024-06-04](Coq-Call-2024-06-04)
 - [Coq-Call-2024-05-28](Coq-Call-2024-05-28)
 - [Coq-Call-2024-05-21](Coq-Call-2024-05-21)
