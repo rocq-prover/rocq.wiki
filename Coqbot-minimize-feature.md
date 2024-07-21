@@ -29,6 +29,6 @@ Coqbot autominimization also supports the following features (to be documented m
 - `@coqbot minimize` followed by an uploaded .v file (drag and drop or attached)
 - `@coqbot ci minimize`
 - `@coqbot ci minimize` followed by a list of `ci-*` targets
-- `@coqbot resume ci minimize` followed by a `ci-` target, followed by a file (between triple backticks) to resume minimization at this stage.
+- `@coqbot resume ci minimize` followed by a `ci-` target, followed by a file (between triple backticks, or as a url or `[description](url)` to either the `.v` file or to the `.zip` artifact from a github action (more details [here](https://github.com/coq/bot/pull/298#issuecomment-2232407912))) to resume minimization at this stage.
 - `@coqbot minimize` can take options after the `minimize`, including things like `coq:8.16` or `coq.8.16` or `coq=8.16` or `coq-8.16` or `ocaml=4.08`, etc
 - Both `@coqbot minimize <options>` and `@coqbot <options> ci minimize` and `@coqbot <options> resume ci minimize` accept options like `inline-stdlib=yes` and `extra-arg=--inline-prelude`.  Arguments to `extra-arg=` are passed along, unchanged, to [`find-bug.py`](https://github.com/JasonGross/coq-tools/blob/master/find-bug.py), though most arguments are not relevant for auto-minimization.
