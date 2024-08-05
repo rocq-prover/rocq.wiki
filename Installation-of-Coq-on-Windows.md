@@ -98,5 +98,6 @@ Here are four ways to setup a prover front-end such as CoqIDE or Emacs+[ProofGen
     * Install [Visual Studio Code](https://code.visualstudio.com/).
     * Under extensions install the VSCoq extension.
     * Under extensions install the Remote - WSL extension.
+    * In the settings of the VSCoq extension set the coq directory to the location of your Linux opam bin directory, e.g. `/home/USER/.opam/default/bin`.
     * In wsl navigate to your project folder and run `code .`
     
