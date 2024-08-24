@@ -2,7 +2,9 @@
 
 ### What can I do when `Qed.` is slow?
 
-To debug a slow `Qed`, you can do a sort-of manual binary search on the proof script to find out what tactic invocation is responsible for slowness.  To do this, add something like `Axiom admit : forall {T}, T.` before your proof and then try `all: exact admit. Unshelve. all: exact admit. Time Qed.` at various points in the proof.
+To debug a slow `Qed`, you can write `Set Debug "backtrace". Timeout 1 Qed.` to determine what component of the type checker is responsible (for example, whether the issue is universes or something else).
+
+To minimize what part of the proof is causing the issue, you can do a sort-of manual binary search on the proof script to find out what tactic invocation is responsible for slowness.  To do this, add something like `Axiom admit : forall {T}, T.` before your proof and then try `all: exact admit. Unshelve. all: exact admit. Time Qed.` at various points in the proof.
 
 A `Qed` that is much slower than the tactic script generating the proof is almost always either
 1. conversion not recorded in the proof trace (especially `simpl` / `cbn`);
