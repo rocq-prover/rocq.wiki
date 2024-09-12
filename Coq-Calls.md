@@ -27,10 +27,11 @@ List of Calls:
 
 Format for the page is `YYYY-MM-DD.md`:
 
-- [Coq-Call-2024-09-10](Coq-Call-2024-09-10)
+- [Coq-Call-2024-09-17](Coq-Call-2024-09-17)
 
 Past calls
 
+- [Coq-Call-2024-09-10](Coq-Call-2024-09-10)
 - No Coq Call on 2024-09-03
 - [Coq-Call-2024-08-27](Coq-Call-2024-08-27)
 - No Coq Calls from 2024-07-09 to 2024-08-20 (Summer break)
