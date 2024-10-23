@@ -1,4 +1,4 @@
-[The Coq Standard Library](http://coq.inria.fr/library-eng.html)
+[The Coq Standard Library](https://coq.inria.fr/distrib/current/stdlib)
 
 [ReflectionOnStandardLibrary](ReflectionOnStandardLibrary) mostly discusses organizational aspects
 
