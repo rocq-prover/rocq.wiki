@@ -28,10 +28,10 @@ List of Calls:
 Format for the page is `YYYY-MM-DD.md`:
 
 - [Coq-Call-2024-10-29](Coq-Call-2024-10-29)
-- [Coq-Call-2024-10-22](Coq-Call-2024-10-22)
 
 Past calls
 
+- [Coq-Call-2024-10-22](Coq-Call-2024-10-22)
 - No Coq Call on 2024-10-15 (Inria prospective seminar)
 - [Coq-Call-2024-10-08](Coq-Call-2024-10-08)
 - [Coq-Call-2024-10-01](Coq-Call-2024-10-01)
