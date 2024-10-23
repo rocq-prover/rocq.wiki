@@ -15,7 +15,7 @@ In progress, started 23/10/24 for stdlib
 | notation second constructor                                        | a::l             | a::l           | a::l         | a::l          |
 | notations for finite lists                                         | [a1;...;an]      | [a1;...;an]    | [a1;...;an]  | [::a1;...;an] |
 |                                                                    |                  |                |              |            |
-| **predicates**                                                     |                  |                |              |            |
+| **basic predicates**                                               |                  |                |              |            |
 | belonging as a Prop                                                | In (recursive)   |           |         |           |
 | exists on bool                                                     | existsb          |                |  anyb        |            |
 | forall on bool                                                     | forallb          |                |  allb        |            |
@@ -30,6 +30,15 @@ In progress, started 23/10/24 for stdlib
 | of smaller length, in Prop                                         | lel              |                |              |            |
 | inclusion, in Prop                                                 | Incl             |                |              |            |
 |                                                                    |                  |                |              |            |
+| **basic combinators**                                              |                  |                |              |            |
+| functoriality                                                      | map              |                |              |            |
+| functoriality with concatenation                                   | flat_map         |                |              |            |
+| functoriality through traversable                                  | --               |                |  mapT_list   |            |
+| iteration                                                          | fold_right       |                |              |            |
+| iteration (tail-recursive)                                         | fold_left        |                |              |            |
+| lifting of boolean equality                               | (Scheme)         |                |  list_eqb    |            |
+| lifting of decidable equality                             | list_eq_dec      |                |              |            |
+|                                                                    |                  |                |              |            |
 | **basic functions**                                                |                  |                |              |            |
 | head (with a default value)                                        | hd               |                |              |            |
 | head (with optional result)                                        | hd_error         |                |              |            |
@@ -43,11 +52,6 @@ In progress, started 23/10/24 for stdlib
 | reversal, tail-recursive, with accumulator                         | rev_append       |                |              |               |
 | reversal, tail-recursive                                           | rev'             |                |              |               |
 | concatenation                                                      | concat           |                |              |            |
-| functoriality                                                      | map              |                |              |            |
-| functoriality with concatenation                                   | flat_map         |                |              |            |
-| functoriality through traversable                                  | --               |                |  mapT_list   |            |
-| iteration                                                          | fold_right       |                |              |            |
-| iteration (tail-recursive)                                         | fold_left        |                |              |            |
 | power set                                                          | list_power       |                |              |            |
 | splitting lists of pairs into pairs of lists                       | split            |                |              |            |
 | combining pairs of lists into lists of pairs (dropping mismatches) | combine          |                |              |            |
@@ -57,26 +61,28 @@ In progress, started 23/10/24 for stdlib
 | constant list of a given length                                    | repeat           | replicate      |              |            |
 | overriding a sublist                                               | --               | list_inserts   |              |            |
 | resizing, padding with a default if necessary                      | --               | resize         |              |            |
-| partition according to a list of length                            |                  | reshape        |              |            |
+| partition according to a list of length                            | --               | reshape        |              |            |
 | sum of a list of natural numbers                                   | list_sum         |                |              |            |
 | max of a list of natural numbers                                   | list_max         |                |              |            |
 | interval [n;...;n+p]                                               | seq              |                |              |            |
 |                                                                    |                  |                |              |            |
-| **functions referring to a boolean predicate**                     |                  |                |              |
+| **predicates assuming a boolean equality**                         |                  |                |              |            |
+| belonging as a boolean                                             |                  |                |              |  mem_seq   |
+|                                                                    |                  |                |              |            |
+| **functions referring to a boolean predicate**                     |                  |                |              |            |
 | filtering over a boolean predicate                                 | filter           |                |              |            |
 | finding first satisfying a boolean predicate with optional result  | find             |                |              |            |
 | partition according to a predicate                                 | partition        |                |              |            |
-| equality                                                           | (Scheme)         |                |  list_eqb    |            |
 |                                                                    |                  |                |              |            |
-| **functions assuming decidability of equality**                    |                |              |               |
+| **functions assuming decidability of equality**                    |                  |              |               |
 | remove an element                                                  | remove/remove'        |           |         |           |
 | count number of occurrences                                        | count_occ/count_occ'  |           |         |           |
 | remove duplicates                                                  | nodup            |                |              |            |
-| decidable equality                                                 | list_eq_dec      |                |              |            |
 | decidable exists                                                   | Exists_dec/Forall_Exists_dec |                |              |      |
 | decidable forall                                                   | Forall_dec       |                |              |            |
+| decidable belonging                                                | in_dec           |                |              |            |
 |                                                                    |                  |                |              |            |
-| **functions assuming a ternary comparison function**               |                |              |               |
+| **functions assuming a ternary comparison function**               |                  |                |               |
 | ternary lexicographic comparison                                   | list_compare     |                |              |            |
 
 Notes:
