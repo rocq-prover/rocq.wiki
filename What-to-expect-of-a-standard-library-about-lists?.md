@@ -1,10 +1,10 @@
 This page collects various data about what to expect of a standard library about lists.
 
-### Dictionary of concepts between stdlib, std++, ext-lib, mathcomp
+### Dictionary of concepts between stdlib, std++, ext-lib, mathcomp, with comparison with ocaml
 
 In progress, started 23/10/24 for stdlib
 
-|                                                                    |   List.v         | std++          |   ext-lib    | mathcomp      |   ocaml |
+|                                                                    |   List.v         | std++          |   ext-lib    | mathcomp      |
 | ------------------------------------------------------------------ | ---------------- | -------------- | ------------ | ------------- | ------- |
 | **basics**                                                         |                  |                |              |               |
 | file name                                                          | List.v           | list.v         | List.v       | seq.v         |
