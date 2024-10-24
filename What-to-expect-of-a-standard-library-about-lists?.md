@@ -4,8 +4,8 @@ This page collects various data about what to expect of a standard library about
 
 In progress, started 23/10/24 for stdlib
 
-|                                                                    |   List.v         | std++          |   ext-lib    | mathcomp      |   
-| ------------------------------------------------------------------ | ---------------- | -------------- | ------------ | ------------- |
+|                                                                    |   List.v         | std++          |   ext-lib    | mathcomp      |   ocaml |
+| ------------------------------------------------------------------ | ---------------- | -------------- | ------------ | ------------- | ------- |
 | **basics**                                                         |                  |                |              |               |
 | file name                                                          | List.v           | list.v         | List.v       | seq.v         |
 | all refers to Datatypes.list, but possibly renamed                 | list             | list           | list         | seq           |
@@ -14,50 +14,67 @@ In progress, started 23/10/24 for stdlib
 | notation first constructor                                         | []               | []             | []           | [::]          |
 | notation second constructor                                        | a::l             | a::l           | a::l         | a::l          |
 | notations for finite lists                                         | [a1;...;an]      | [a1;...;an]    | [a1;...;an]  | [::a1;...;an] |
+| naming tradition                                                   | ocaml            | haskell        |              |            |
 |                                                                    |                  |                |              |            |
 | **basic predicates**                                               |                  |                |              |            |
-| belonging as a Prop                                                | In (recursive)   |           |         |           |
+| belonging as a Prop                                                | In (recursive)   | elem_of_list (inductive) |         |           |
 | exists on bool                                                     | existsb          |                |  anyb        |            |
 | forall on bool                                                     | forallb          |                |  allb        |            |
 | exists, inductive in Prop                                          | Exists           |                |              |            |
 | forall, inductive in Prop                                          | Forall           |                |              |            |
-| forall2 on Prop of a relation, inductive in Prop                   | Forall2          |                |              |            |
+| lifting of a relation, inductive in Prop                           | Forall2          |  list_equiv    |              |            |
 | being extended with one element, in Prop, inductive in Prop        | Add              |                |              |            |
-| having no duplicates, in Prop, inductive in Prop                   | NoDup            |                |              |            |
+| having no duplicates, in Prop, inductive in Prop                   | NoDup (dep on In) | NoDup (dep on elem_of_list) |              |    |
 | being lexicographically compared, with accumulator, inductive      | ListCompareSpec  |                |              |            |
 | forall of a relation on pairs, in Prop                             | ForallPairs      |                |              |            |
 | forall of a relation on ordered pairs, inductive in Prop           | ForallOrdPairs   |                |              |            |
 | of smaller length, in Prop                                         | lel              |                |              |            |
 | inclusion, in Prop                                                 | Incl             |                |              |            |
+| to be prefix, in Prop                                              |                  | prefix         |              |            |
+| to be suffix, in Prop                                              |                  | suffix         |              |            |
 |                                                                    |                  |                |              |            |
 | **basic combinators**                                              |                  |                |              |            |
-| functoriality                                                      | map              |                |              |            |
+| functoriality                                                      | map              | list_fmap      |              |            |
 | functoriality with concatenation                                   | flat_map         |                |              |            |
 | functoriality through traversable                                  | --               |                |  mapT_list   |            |
-| iteration                                                          | fold_right       |                |              |            |
-| iteration (tail-recursive)                                         | fold_left        |                |              |            |
-| lifting of boolean equality                               | (Scheme)         |                |  list_eqb    |            |
-| lifting of decidable equality                             | list_eq_dec      |                |              |            |
+| functoriality with filtering                                       | --               | list_omap      |  mapT_list   |            |
+| functoriality with position                                        | --               | imap           |              |            |
+| functoriality with boolean mask                                    | --               | mask           |              |            |
+| bifunctoriality with position                                      | --               | imap2          |              |            |
+| monadic functoriality                                              | --               | mapM           |              |            |
+| iteration                                                          | fold_right       | foldr          |              |            |
+| iteration (tail-recursive)                                         | fold_left        | foldl          |              |            |
+| lifting of boolean equality                                        | (Scheme)         |                |  list_eqb    |            |
+| lifting of decidable equality                                      | list_eq_dec      |                |              |            |
+| injection from option                                              |                  |  option_list   |              |            |
+| partial projection to option                                       |                  |  maybe_list_singleton |              |            |
 |                                                                    |                  |                |              |            |
 | **basic functions**                                                |                  |                |              |            |
 | head (with a default value)                                        | hd               |                |              |            |
 | head (with optional result)                                        | hd_error         |                |              |            |
-| tail (returning [] on [])                                          | tl               |                |              |            |
+| tail (returning [] on [])                                          | tl               |  tail          |              |            |
 | nth (with a default value)                                         | nth/nth_default  |           |         |           |
-| nth (with optional result)                                         | nth_error        |           |         |           |
+| nth (with optional result)                                         | nth_error        | list_lookup  |         |           |
+| applying function to element at position                           | --               | list_alter  |         |           |
+| applying function to sublist of some length at position            | --               | sublist_alter  |         |           |
+| replacing element at position                                      | --               | list_insert  |         |           |
 | last (with a default value)                                        | last             |           |         |           |
 | last (with optional result)                                        | --               | last          |         |           |
 | remove last (returning [] on [])                                   | removelast       |           |         |           |
+| remove at position                                                 | --               | list_delete    |         |           |
 | reversal                                                           | rev              |                |              |               |
 | reversal, tail-recursive, with accumulator                         | rev_append       |                |              |               |
-| reversal, tail-recursive                                           | rev'             |                |              |               |
-| concatenation                                                      | concat           |                |              |            |
+| reversal, tail-recursive                                           | rev'             | reverse        |              |               |
+| monadic bind                                                       |                  | list_bind      |              |            |
+| concatenation                                                      | concat           | list_join      |              |            |
 | power set                                                          | list_power       |                |              |            |
+| permutations                                                       |                  | permutations   |              |            |
 | splitting lists of pairs into pairs of lists                       | split            |                |              |            |
 | combining pairs of lists into lists of pairs (dropping mismatches) | combine          |                |              |            |
 | product of lists                                                   | List_prod        |                |              |            |
 | taking nth first elements                                          | firstn           |  take          | firstn       |  take      |
-| dropping nth first elements                                        | skipn            |                |              |            |
+| dropping nth first elements                                        | skipn            |  drop          |              |            |
+| taking sublist of some length from some position (in option)       |                  | sublist_lookup |              |            |
 | constant list of a given length                                    | repeat           | replicate      |              |            |
 | overriding a sublist                                               | --               | list_inserts   |              |            |
 | resizing, padding with a default if necessary                      | --               | resize         |              |            |
@@ -65,12 +82,13 @@ In progress, started 23/10/24 for stdlib
 | sum of a list of natural numbers                                   | list_sum         |                |              |            |
 | max of a list of natural numbers                                   | list_max         |                |              |            |
 | interval [n;...;n+p]                                               | seq              |                |              |            |
+| rotate left-to-right by a number                                   |                  | rotate         |              |            |
 |                                                                    |                  |                |              |            |
 | **predicates assuming a boolean equality**                         |                  |                |              |            |
 | belonging as a boolean                                             |                  |                |              |  mem_seq   |
 |                                                                    |                  |                |              |            |
 | **functions referring to a boolean predicate**                     |                  |                |              |            |
-| filtering over a boolean predicate                                 | filter           |                |              |            |
+| filtering over a boolean predicate                                 | filter           | list_filter    |              |            |
 | finding first satisfying a boolean predicate with optional result  | find             |                |              |            |
 | partition according to a predicate                                 | partition        |                |              |            |
 |                                                                    |                  |                |              |            |
@@ -84,11 +102,17 @@ In progress, started 23/10/24 for stdlib
 |                                                                    |                  |                |              |            |
 | **functions assuming a ternary comparison function**               |                  |                |               |
 | ternary lexicographic comparison                                   | list_compare     |                |              |            |
+|                                                                    |                  |                |              |            |
+| **misc**               |                  |                |               |
+|                                                                    |                  | rotate_take    |              |            |
+|                                                                    |                  | zipped_map     |              |            |
 
 Notes:
 - stdlib has `nth_ok n l a : bool` which says that `n <= length l`. Is that worth?
 - stdlib has two definitions of `nth` with a default, one going through nth with optional result; are they both as useful?
 - to be continued for std++, extlib, mathcomp
+- mathcomp encapsulates boolean equality as an "eqType"
+- std++ encapsulates decidable equality as an "EqDecision"
 
 ### A comparison of statements involving `firstn` available in stdlib, std++, ext-lib, mathcomp
 
