@@ -5,7 +5,7 @@ This page collects various data about what to expect of a standard library about
 In progress, started 23/10/24 for stdlib
 
 |                                                                    |   List.v         | std++          |   ext-lib    | mathcomp      |
-| ------------------------------------------------------------------ | ---------------- | -------------- | ------------ | ------------- | ------- |
+| ------------------------------------------------------------------ | ---------------- | -------------- | ------------ | ------------- |
 | **basics**                                                         |                  |                |              |               |
 | file name                                                          | List.v           | list.v         | List.v       | seq.v         |
 | all refers to Datatypes.list, but possibly renamed                 | list             | list           | list         | seq           |
