@@ -50,6 +50,8 @@ In progress, started 23/10/24 for stdlib
 | partial projection to option                                       |                  |  maybe_list_singleton |              |            |
 |                                                                    |                  |                |              |            |
 | **basic functions**                                                |                  |                |              |            |
+| length                                                             | length (in Init) |                |              |            |
+| append                                                             | append (in Init) |                |              |            |
 | head (with a default value)                                        | hd               |                |              |            |
 | head (with optional result)                                        | hd_error         |                |              |            |
 | tail (returning [] on [])                                          | tl               |  tail          |              |            |
