@@ -31,7 +31,7 @@ Format for the page is `YYYY-MM-DD.md`:
 
 Past calls
 
-- Coq-Call-2024-11-26: no topics
+- No Coq Call on 2024-11-26 (no topics)
 - [Coq-Call-2024-11-19](Coq-Call-2024-11-19)
 - [Coq-Call-2024-11-12](Coq-Call-2024-11-12)
 - [Coq-Call-2024-11-05](Coq-Call-2024-11-05)
@@ -40,7 +40,7 @@ Past calls
 - No Coq Call on 2024-10-15 (Inria prospective seminar)
 - [Coq-Call-2024-10-08](Coq-Call-2024-10-08)
 - [Coq-Call-2024-10-01](Coq-Call-2024-10-01)
-- No Coq Call on 2024-09-24: Galinette yearly retreat
+- No Coq Call on 2024-09-24 (Galinette yearly retreat)
 - [Coq-Call-2024-09-17](Coq-Call-2024-09-17)
 - [Coq-Call-2024-09-10](Coq-Call-2024-09-10)
 - No Coq Call on 2024-09-03
