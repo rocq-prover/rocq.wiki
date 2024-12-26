@@ -1,3 +1,5 @@
+:warning: This page has been superseded by https://rocq-prover.org/academic-users/institutions. To contribute, add or update an entry under https://github.com/coq/rocq-prover.org/tree/main/data/academic_institutions.
+
 The objective of this page is to list all the universities where Coq is taught in courses or Coq is used in courses. We need your help to complete it. Please add new links to courses you are aware of. Universities are listed by country in alphabetical order.
 
 ## Austria
