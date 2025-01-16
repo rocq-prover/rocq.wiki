@@ -7,3 +7,5 @@ Release process issue: https://github.com/coq/coq/issues/18882
 - Branch creation: 2024-06-17
 - 8.20+rc1: 2024-06-26
 - 8.20.0: 2024-09-04
+- 8.20.1: 2025-01
+- no 8.20.2
