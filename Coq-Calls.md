@@ -33,6 +33,7 @@ Past calls
 
 - No Coq Call on 2025-02-18 (Holidays)
 - No Coq Call on 2025-02-11 (Holidays)
+- No Coq Call on 2025-02-04 (no topics)
 - [Coq-Call-2025-01-28](Coq-Call-2025-01-28)
 - [Coq-Call-2025-01-21](Coq-Call-2025-01-21)
 - [Coq-Call-2025-01-14](Coq-Call-2025-01-14)
