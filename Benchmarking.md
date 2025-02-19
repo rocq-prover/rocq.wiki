@@ -95,11 +95,11 @@ see https://docs.gitlab.com/runner/register/#linux
 ~~~bash
 # opam, time and perf for the bench
 # perl and gmp for zarith
-# lua for timelog2html (NB it wants 5.1 specifically at time of writing this, see shebang)
+# zlib1g-dev for timelog2html
 # m4, autoconf and automake for hott and others
 # jq for fiat-crypto and zulip posting
 # python-is-python3 for test suite's timing table invocation
-sudo apt-get install -y curl opam time linux-perf perl libgmp-dev lua5.1 m4 automake autoconf jq python-is-python3
+sudo apt-get install -y curl opam time linux-perf perl libgmp-dev zlib1g-dev m4 automake autoconf jq python-is-python3
 
 sudo bash -c 'echo -1 > /proc/sys/kernel/perf_event_paranoid'
 sudo bash -c "echo 'kernel.perf_event_paranoid = -1' > /etc/sysctl.d/00-coq-bench.conf"
