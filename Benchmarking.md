@@ -86,6 +86,8 @@ Changes above 5% are almost certainly not noise.
 
 CPU instruction noise is in the +/-0.1% range.
 
+Max memory can be very noisy.
+
 It can also be interesting to look at the proportion of jobs with positive vs negative time differences. For instance https://gitlab.com/coq/coq/-/jobs/1919336897 has only small PDIFFs but they clearly trend negative (ie faster).
 
 Benchmarking (with "overlays")
