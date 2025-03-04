@@ -3,6 +3,6 @@ The First Rocq'n'code meeting (previously known as Coq Users and Developers Work
 Rooms
 -----
 
-Monday/Tuesday: Emmy Noether
-Wednesday/Thursday: Gilles Kahn + Sally Floyd
-Friday: Anita Borg
+- Monday/Tuesday: Emmy Noether
+- Wednesday/Thursday: Gilles Kahn + Sally Floyd
+- Friday: Anita Borg
