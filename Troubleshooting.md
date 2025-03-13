@@ -2,7 +2,7 @@
 
 ### What can I do when `Qed.` is slow?
 
-To debug a slow `Qed`, you can write `Set Debug "backtrace". Timeout 1 Qed.` to determine what component of the type checker is responsible (for example, whether the issue is universes or something else).
+To debug a slow `Qed`, you can write `Profile Qed.` or `Profile Fail Timeout 1 Qed.`.  If these do not work, you can get a "poor man's profiler" by writing `Set Debug "backtrace". Timeout 1 Qed.` to determine what component of the type checker is responsible (for example, whether the issue is universes or something else).
 
 To minimize what part of the proof is causing the issue, you can do a sort-of manual binary search on the proof script to find out what tactic invocation is responsible for slowness.  To do this, add something like `Axiom admit : forall {T}, T.` before your proof and then try `all: exact admit. Unshelve. all: exact admit. Time Qed.` at various points in the proof.
 
@@ -10,6 +10,10 @@ A `Qed` that is much slower than the tactic script generating the proof is almos
 1. conversion not recorded in the proof trace (especially `simpl` / `cbn`);
 2. an explosion of universes;
 3. the guard checker.
+
+More rarely, a slow `Qed` may be due to:
+- [implicit argument computation](https://coq.zulipchat.com/#narrow/channel/237977-Coq-users/topic/.E2.9C.94.20Specializing.20theorem.20makes.20Qed.20slow/near/504116919)
+- other causes
 
 #### Conversion not recorded in the proof trace
 
