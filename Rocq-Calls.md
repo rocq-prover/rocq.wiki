@@ -1,17 +1,17 @@
-Coq (quasi) weekly Developer Calls
-----------------------------------
+Rocq (quasi) weekly Developer Calls
+-----------------------------------
 
-By convention, the page for the next Coq call is created by the first person wishing to add a topic.
-If the page for the next Coq call does not exist yet, do not hesitate
+By convention, the page for the next Rocq call is created by the first person wishing to add a topic.
+If the page for the next Rocq call does not exist yet, do not hesitate
 to create it by duplicating a previous one and adding your topics there.
 BEWARE: The calls are now on Tuesdays at 4pm Paris time rather than Wednesdays.
 
 For last-minute details about who will be available for a call or whether a call will be postponed, see
-[Zulip](https://coq.zulipchat.com/#narrow/stream/237656-Coq-devs.20.26.20plugin.20devs/topic/Coq.20Call).
+[Zulip](https://coq.zulipchat.com/#narrow/stream/237656-Coq-devs.20.26.20plugin.20devs/topic/Rocq.20Call).
 
 ### Guidelines
 
-The general [rules for Coq meetings](Coq-Meetings-Organization) apply.
+The general [rules for Rocq meetings](Coq-Meetings-Organization) apply.
 
 - Add any topic you want the team to discuss _along with_ the name of the discussion leader *and* a time estimate for easier scheduling.
 - Topics should be set well in advance, by Monday 4pm at the latest.
