@@ -10,7 +10,7 @@
 - [Axioms that you might consider adding to Coq](CoqAndAxioms)
 
 ## Events
-- [Coq *weekly* Calls](Coq-Calls)
+- [Rocq *weekly* Calls](Rocq-Calls)
 - [Coq ~~*monthly*~~ Working Groups](Coq-Working-Groups)
 - [Coq *topic* Working Groups](Topic-Working-Groups)
 - [Coq *yearly* Users and Developers Workshops](CoqImplementorsWorkshop)
