@@ -24,4 +24,5 @@ Project proposals
 
 Add project proposals here, they will be scheduled during the week and 
 
+- Use proper identifiers rather than 0...100 for notation levels (Pierre Roux)
 - ...
