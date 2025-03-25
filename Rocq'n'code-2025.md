@@ -22,8 +22,7 @@ Add talk proposals here, they will be scheduled during the week (30min or 1h slo
 Project proposals
 -----------------
 
-Add project proposals here, to be scheduled during the week. We'll try to gather small groups working 
-on each of these.
+Add project proposals here, to be scheduled during the week. We'll gather small groups working on each of these.
 
 - Use proper identifiers rather than 0...100 for notation levels (Pierre Roux)
 - ...
