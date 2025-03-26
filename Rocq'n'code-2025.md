@@ -17,7 +17,7 @@ Add talk proposals here, they will be scheduled during the week (30min or 1h slo
 - A new, correct and complete algorithm for cumulativity checking with algebraic universes (Matthieu Sozeau) (30min).
 - A new core library based on universe & sort polymorphism (Josselin Poiret, Matthieu Sozeau, Nicolas Tabareau, ...) (1h)
 - 'Erased': a new sort for proof-relevant but computationally-irrelevant data (Johann Rosain, Matthieu Sozeau, Théo Winterhalter) (30min).
-- TBA (Emilio, 30min)
+- TBA, several ideas depending on interest (interfaces, ML APIs, etc...) (Emilio, 30-60 min)
 - ...
 
 Project proposals
@@ -27,3 +27,10 @@ Add project proposals here, to be scheduled during the week. We'll gather small 
 
 - Use proper identifiers rather than 0...100 for notation levels (Pierre Roux)
 - ...
+
+- Emilio:
+  + Dune projects
+  + coq-lsp projects
+  + jsCoq projects
+  + petanque projects
+  + Rocq projects
