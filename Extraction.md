@@ -1,4 +1,4 @@
-(Part of [[the Coq FAQ]])
+(Part of [[the Rocq FAQ]])
 
 Program extraction generates a program from a constructive proof. You can extract your programs to Objective Caml, Scheme and Haskell. The extraction function works via an untyped intermediate language CIC_box.
 [Oeuf](https://oeuf.uwplse.org/) is a Verified Coq Extraction in Coq.

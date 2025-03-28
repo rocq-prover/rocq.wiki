@@ -1,4 +1,4 @@
-(Part of [[the Coq FAQ]])
+(Part of [[the Rocq FAQ]])
 
 :warning: **Note**: this page is currently known to be outdated. Some help to update it would be welcome.
 

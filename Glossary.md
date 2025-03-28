@@ -1,4 +1,4 @@
-(Part of [[the Coq FAQ]])
+(Part of [[the Rocq FAQ]])
 
 ### Can you explain me what an evaluable constant is?
 

@@ -1,4 +1,4 @@
-(Part of [[the Coq FAQ]])
+(Part of [[the Rocq FAQ]])
 
 ### I do not want to type `forall` because it is too long, what can I do?
 

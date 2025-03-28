@@ -6,7 +6,7 @@
 - [on macOS](Installation%20of%20Coq%20on%20Mac)
 
 ## Documentation pages in this wiki
-- [The Coq FAQ](The-Coq-FAQ)
+- [The Rocq FAQ](The-Rocq-FAQ)
 - [Axioms that you might consider adding to Coq](CoqAndAxioms)
 
 ## Events

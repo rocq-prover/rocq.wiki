@@ -1,4 +1,4 @@
-(Part of [[the Coq FAQ]])
+(Part of [[the Rocq FAQ]])
 
 ### What can I do when `Qed.` is slow?
 

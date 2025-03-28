@@ -27,7 +27,7 @@ Coq official resources
 - [Zulip Chat](https://coq.zulipchat.com/)
 - [Coq-Club mailing list](https://sympa.inria.fr/sympa/info/coq-club)
 - [Bug tracker](https://github.com/coq/coq/issues)
-- [FAQ](The-Coq-FAQ)
+- [FAQ](The-Rocq-FAQ)
 - [Twitter account](https://twitter.com/CoqLang)
 
 Coq informal resources

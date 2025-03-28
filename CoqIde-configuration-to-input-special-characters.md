@@ -1,4 +1,4 @@
-(Part of [[the Coq FAQ]])
+(Part of [[the Rocq FAQ]])
 
 NOTE: CoqIDE now offers builtin support for non-ASCII characters, superseeding most of the contents of this page.
 

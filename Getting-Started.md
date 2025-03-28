@@ -1,4 +1,4 @@
-(Part of [the Coq FAQ](https://github.com/coq/coq/wiki/The-Coq-FAQ))
+(Part of [the Rocq FAQ](https://github.com/coq/coq/wiki/The-Rocq-FAQ))
 
 
 ### I just want to try out Coq without having to install anything at first. Is that possible?
