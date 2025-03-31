@@ -19,6 +19,7 @@ Add talk proposals here, they will be scheduled during the week (30min or 1h slo
 - 'Erased': a new sort for proof-relevant but computationally-irrelevant data (Johann Rosain, Matthieu Sozeau, Théo Winterhalter) (30min).
 - TBA, several ideas depending on interest (interfaces, ML APIs, etc...) (Emilio, 30-60 min)
 - Rocq state system explanation (summary, libobject, proof state, etc) (Gaëtan, IDK)
+- HConstr: context-aware hashconsing (Gaëtan, 30min or possibly less?)
 - ...
 
 Project proposals
