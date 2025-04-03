@@ -36,3 +36,8 @@ Add project proposals here, to be scheduled during the week. We'll gather small 
   + jsCoq projects
   + petanque projects
   + Rocq projects
+
+Attendees (Mandatory to get in!)
+--------- 
+
+- Matthieu Sozeau
