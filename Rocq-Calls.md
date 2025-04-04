@@ -27,10 +27,11 @@ List of Calls:
 
 Format for the page is `YYYY-MM-DD.md`:
 
-- [Rocq-Call-2025-03-25](Rocq-Call-2025-03-25)
+- [Rocq-Call-2025-04-08](Rocq-Call-2025-04-08)
 
 Past calls
 
+- [Rocq-Call-2025-03-25](Rocq-Call-2025-03-25)
 - No Rocq Call on 2025-03-18
 - [Coq-Call-2025-03-11](Coq-Call-2025-03-11)
 - [Coq-Call-2025-03-04](Coq-Call-2025-03-04)
