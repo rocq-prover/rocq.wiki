@@ -28,8 +28,11 @@ Project proposals
 Add project proposals here, to be scheduled during the week. We'll gather small groups working on each of these.
 
 - Use proper identifiers rather than 0...100 for notation levels (Pierre Roux)
-- port equations tactics from ltac1 to ltac2
+
+Ltac2:
+- port equations tactics from ltac1 to ltac2 (Thomas Lamiaux)
 - port ring tactic from ltac1 to ltac2
+- write some (much need) docs for ltac2 at the same time (Thomas Lamiaux)
 - ...
 
 - Emilio:
@@ -42,4 +45,6 @@ Add project proposals here, to be scheduled during the week. We'll gather small 
 Attendees (Mandatory to get in!)
 --------- 
 
+- Thomas Lamiaux
+- Niyousha Najmaei
 - Matthieu Sozeau
