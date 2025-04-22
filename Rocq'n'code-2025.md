@@ -29,11 +29,11 @@ Add project proposals here, to be scheduled during the week. We'll gather small 
 
 - Use proper identifiers rather than 0...100 for notation levels (Pierre Roux)
 
-Ltac2:
-- port equations tactics from ltac1 to ltac2 (Thomas Lamiaux)
-- port ring tactic from ltac1 to ltac2
-- write some (much need) docs for ltac2 at the same time (Thomas Lamiaux)
-- ...
+- Ltac2:
+  + port equations tactics from ltac1 to ltac2 (Thomas Lamiaux)
+  + port ring tactic from ltac1 to ltac2
+  + write some (much need) docs for ltac2 at the same time (Thomas Lamiaux)
+  + ...
 
 - Emilio:
   + Dune projects
