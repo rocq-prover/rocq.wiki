@@ -48,3 +48,4 @@ Attendees (Mandatory to get in!)
 - Thomas Lamiaux
 - Niyousha Najmaei
 - Matthieu Sozeau
+- Pierre Rousselin
