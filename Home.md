@@ -78,7 +78,7 @@ Coq community
 
 Coq Users and Developers Workshops
 
-- [2025 Rocq'n'code Workshop](Rocq'n'code-2025)
+- [2025 Rocq'n'share Workshop](Rocq'n'share-2025)
 - [Previous Implementors Workshops](CoqImplementorsWorkshop)
 
 Pointers to existing projects involving Coq.
