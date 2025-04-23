@@ -48,6 +48,7 @@ Attendees (Mandatory to get in!)
 --------- 
 
 - Thomas Lamiaux
+- Ambroise Lafont (maybe)
 - Niyousha Najmaei
 - Matthieu Sozeau
 - Pierre Rousselin
