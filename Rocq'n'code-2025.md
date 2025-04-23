@@ -42,6 +42,8 @@ Add project proposals here, to be scheduled during the week. We'll gather small 
   + petanque projects
   + Rocq projects
 
+- Migrate Nix Toolbox to flakes and to Rocq Prover organization. Write guides for the Rocq website. (Théo and Cyril)
+
 Attendees (Mandatory to get in!)
 --------- 
 
@@ -49,3 +51,4 @@ Attendees (Mandatory to get in!)
 - Niyousha Najmaei
 - Matthieu Sozeau
 - Pierre Rousselin
+- Théo Zimmermann
