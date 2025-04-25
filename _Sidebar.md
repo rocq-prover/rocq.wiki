@@ -1,6 +1,6 @@
-[Home](https://github.com/coq/coq/wiki)
+[Home](https://github.com/rocq-prover/rocq/wiki)
 
-## Installation of Coq
+## Installation of Rocq
 - [on Linux](Installation%20of%20Coq%20on%20Linux)
 - [on Windows](Installation%20of%20Coq%20on%20Windows)
 - [on macOS](Installation%20of%20Coq%20on%20Mac)
@@ -11,9 +11,9 @@
 
 ## Events
 - [Rocq *weekly* Calls](Rocq-Calls)
-- [Coq ~~*monthly*~~ Working Groups](Coq-Working-Groups)
-- [Coq *topic* Working Groups](Topic-Working-Groups)
-- [Coq *yearly* Users and Developers Workshops](CoqImplementorsWorkshop)
+<!-- - [Rocq ~~*monthly*~~ Working Groups](Coq-Working-Groups) -->
+- [Rocq *topic* Working Groups](Topic-Working-Groups)
+- [Rocq *yearly* Users and Developers Workshops](ImplementorsWorkshop)
 - [Release Plan](Release-Plan)
 
 <!-- newlines are nice for git diff -->
