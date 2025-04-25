@@ -11,7 +11,7 @@
 
 ## Events
 - [Rocq *weekly* Calls](Rocq-Calls)
-<!-- - [Rocq ~~*monthly*~~ Working Groups](Coq-Working-Groups) -->
+- [Rocq ~~*monthly*~~ Working Groups](Coq-Working-Groups)
 - [Rocq *topic* Working Groups](Topic-Working-Groups)
 - [Rocq *yearly* Users and Developers Workshops](ImplementorsWorkshop)
 - [Release Plan](Release-Plan)
