@@ -1,10 +1,10 @@
-The First Rocq'n'share meeting (previously known as Coq Users and Developers Workshop) will take place at Inria Paris from Tuesday June 24th to Friday the 27th. 
+The first **Rocq'n'share** meeting (previously known as Coq Users and Developers Workshop) will take place at Inria Paris from Tuesday June 24th to Friday the 27th. 
 
-On Monday the 23rd there will be a [workshop in honor of Georges Gonthier](https://mathcomp-schools.gitlabpages.inria.fr/workshop-in-honor-of-georges-gonthier/) at Inria Paris.
+Note, on Monday the 23rd there will be an independently organized [workshop in honor of Georges Gonthier](https://mathcomp-schools.gitlabpages.inria.fr/workshop-in-honor-of-georges-gonthier/) at Inria Paris.
 
-Rocq'n'share is a meeting place for developers of the Rocq Prover and of its extensions: libraries, plugins, verification frameworks, compilers, decision procedures... 
+Rocq'n'share is a meeting place for developers of The Rocq Prover and of its extensions: tactic languages, metaprogramming languages, libraries, plugins, verification frameworks, compilers, decision procedures... 
 
-The goal of the meeting is to disseminate knowledge on the implementation of the Rocq Prover and its extension frameworks, discuss design decisions and hack together on specific projects. 
+The goal of the meeting is to disseminate knowledge on the implementation of Rocq and its extension frameworks, discuss design decisions, improve documentations (tutorials, how-tos, ...)  and hack together on specific projects. 
 
 The program will be a mix of scientific/technical talks in the mornings and small group design/programming sessions in the afternoons. The *deadline* for talk proposals is *June 1st*.
 
