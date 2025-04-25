@@ -2,12 +2,64 @@ The First Rocq'n'share meeting (previously known as Coq Users and Developers Wor
 
 Rocq'n'share is a meeting place for developers of the Rocq Prover and of its extensions: libraries, plugins, verification frameworks, compilers, decision procedures... The goal of the meeting is to disseminate knowledge on the implementation of the Rocq Prover and its extension frameworks, discuss design decisions and hack together on specific projects. The program will be a mix of scientific/technical talks in the mornings and small group design/programming sessions in the afternoons. The deadline for talk proposals is June 1st.
 
-Rooms
------
+Registration
+------------
+
+Registration is free but mandatory. To register, simply add your name to the list of participants at the end of this page to be able to enter the building during the workshop. You will be asked for your ID to enter the building.
+
+Practical information
+---------------------
+
+### Location: Inria Paris
+
+The workshop will take place at Inria, 48 rue Barrault, Paris, France ([directions](https://iris-project.org/workshop-2025/#directions); [map](https://www.google.com/maps/place/INRIA+RESEARCH+CENTER+OF+PARIS/@48.8416197,2.3833681,18z/data=!3m1!4b1!4m5!3m4!1s0x47e67213bb24285d:0x53ca84aca45b585e!8m2!3d48.8416179!4d2.3844624?hl=en-US)).
+
+We will use different rooms depending on each day:
+
+#### Rooms
 
 - Monday/Tuesday: Emmy Noether
 - Wednesday/Thursday: Gilles Kahn + Sally Floyd
 - Friday: Anita Borg
+
+
+### Directions to Inria
+
+From Charles de Gaulle airport (CDG) or from Gare du Nord, take RER line B (headed South) until Denfert-Rochereau or Cité Universitaire.
+From Denfert-Rochereau, either walk 20 minutes to Inria ([itinerary](https://maps.app.goo.gl/cJkgZg5Gk3yQbWG96)) or take metro line 6 (headed East, towards Nation) to Corvisart.
+From Cité Universitaire, walk 12 minutes to Inria ([itinerary](https://maps.app.goo.gl/NzRQFyYZCPw97Kxx7)). As you exit the station, immediately enter Parc Montsouris, and cross the park, walking North-East.
+From Corvisart, walk 7 minutes to Inria ([itinerary](https://maps.app.goo.gl/2CmCxbybHk7YFzP16)).
+From Orly airport (ORY), take metro line 14 until Olympiades.
+From Olympiades, take [bus number 62](https://www.ratp.fr/plans-lignes/busratp/62) (headed West, towards Porte de Saint-Cloud) to Vergniaud. Once you exit the bus, turn the corner into rue Barrault ([itinerary](https://maps.app.goo.gl/x9RvZrgJw8ydBWNn7)).
+Traveling to Paris
+Buy mainline train tickets from the French railway company, [SNCF](https://www.sncf-connect.com/), from [trainline](https://www.thetrainline.com/fr), or through your usual travel agency.
+Or fly to Paris Charles de Gaulle airport (CDG) or Paris Orly airport (ORY).
+
+### Food
+
+Lunches are not provided but there are many places around where you can find food near Inria
+(data replicated from the [Iris workshop 2025](https://iris-project.org/workshop-2025/) page, insider info)
+
+Pastry, bread, and sandwiches:
+
+[Laurent Duchêne](https://www.laurentduchene.com/boutiques/), a high-end pastry shop, is only 5 minutes away, and well worth a visit, if only to buy a great croissant au chocolat or chausson aux pommes.
+[Délice de Paris 13](https://maps.app.goo.gl/BVh37XUGeyNaF7be7), 5 minutes away, is a typical boulangerie.
+[Lorette](http://boulangerie-lorette.fr/catalogue-gourmand/), 10 minutes away, has organic bread and good pastry.
+Drinks:
+
+[Café Circus](https://maps.app.goo.gl/fkz4vrjvxzgTDR7b9), 2 minutes away, is a typical Parisian café (coffee, tea, drinks).
+[La Folie en Tête](https://lafolieentete.wixsite.com/lesite), 3 minutes away, is a nearby bar (drinks).
+[Biérocratie](https://www.bierocratie.com/), a beer cellar, sells a wide selection of beers (some chilled) (closed Monday).
+Restaurants:
+
+[Café Circus](https://maps.app.goo.gl/fkz4vrjvxzgTDR7b9), a typical Parisian bar, serves lunch and dinner and offers a good quality/price ratio.
+[Fabbrezza](https://maps.app.goo.gl/f8wS3h3a1pBXKVXF7) makes good pizza.
+[La Bonne Heure](https://maps.app.goo.gl/YPycgbF7okozgE1t7) is a tiny vegan/vegetarian place (making a reservation is highly recommended).
+[Les Cailloux](https://maps.app.goo.gl/2Xys5fBJBGPyGm8dA) is an unsophisticated trattoria.
+[Chez Gladines](https://maps.app.goo.gl/JYBahwc6aRBchbxX7) and [Auberge Etchegorry](https://maps.app.goo.gl/srG7THPwmsj5DnKc6) serve hefty French Sud-Ouest cuisine.
+[Lancetta](https://maps.app.goo.gl/pX1VALreMES6V3N77) is a true Italian place; somewhat high-end and expensive.
+[Chez Nathalie](https://maps.app.goo.gl/y5QCygsr7hb1fDpKA) serves French cuisine; somewhat high-end and expensive.
+[Marso & Co](https://maps.app.goo.gl/dmYBnpWsUTyRBLTC8) serves French cuisine; leans on the chic and expensive side.Lunches will ha
 
 Talk proposals
 --------------
