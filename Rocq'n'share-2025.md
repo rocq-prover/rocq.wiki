@@ -175,6 +175,7 @@ Attendees (Mandatory to get in!)
 - Pierre Rousselin
 - Théo Zimmermann
 - Cyril Cohen (maybe)
+- Théo Winterhalter
 
 Organizers
 ----------
