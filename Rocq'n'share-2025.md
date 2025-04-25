@@ -6,9 +6,13 @@ Note, on Monday the 23rd there will be an independently organized [workshop in h
 
 The goal of the meeting is to disseminate knowledge on the implementation of Rocq and its extension frameworks, discuss design decisions, improve documentations (tutorials, how-tos, ...)  and hack together on specific projects. 
 
-The program will be a mix of scientific/technical talks in the mornings and small group design/programming sessions in the afternoons. The **deadlines** are:
+The program will be a mix of scientific/technical talks in the mornings and small group design/programming sessions in the afternoons. We will be able to stream (parts of) the meeting for those unable to attend.
+
+The **deadlines** are:
   - registration: **June 17th**
   - talk proposals: **June 20th**
+
+If you have any question, contact us on Zulip at [#Rocq users > Rocq'n'share](https://rocq-prover.zulipchat.com/#narrow/channel/237977-Rocq-users/topic/Rocq'n'share/with/514381545)
 
 **Summary**
 - [Registration](#registration)
