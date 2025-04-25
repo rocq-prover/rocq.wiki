@@ -10,7 +10,6 @@ The program will be a mix of scientific/technical talks in the mornings and smal
   - registration: **June 17th**
   - talk proposals: **June 20th**
 
-
 **Summary**
 - [Registration](#registration)
 - [Practical Information](#practical-information)
@@ -21,6 +20,7 @@ The program will be a mix of scientific/technical talks in the mornings and smal
 - [Project Proposals](#project-proposals)
 - [Schedule](#schedule)
 - [Attendees (mandatory to get in!)](#attendees-mandatory-to-get-in)
+- [Organizers](#organizers)
 
 Registration
 ------------
@@ -171,3 +171,9 @@ Attendees (Mandatory to get in!)
 - Pierre Rousselin
 - Théo Zimmermann
 - Cyril Cohen (maybe)
+
+Organizers
+----------
+
+- Matthieu Sozeau
+- Yannick Forster
