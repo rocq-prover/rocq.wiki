@@ -20,6 +20,7 @@ Add talk proposals here, they will be scheduled during the week (30min or 1h slo
 - TBA, several ideas depending on interest (interfaces, ML APIs, etc...) (Emilio, 30-60 min)
 - Rocq state system explanation (summary, libobject, proof state, etc) (Gaëtan, IDK)
 - HConstr: context-aware hashconsing (Gaëtan, 30min or possibly less?)
+- Proposing a roadmap for the standard library (Cyril, remotely or in presence, 30min)
 - ...
 
 Project proposals
@@ -53,3 +54,4 @@ Attendees (Mandatory to get in!)
 - Matthieu Sozeau
 - Pierre Rousselin
 - Théo Zimmermann
+- Cyril Cohen (maybe)
