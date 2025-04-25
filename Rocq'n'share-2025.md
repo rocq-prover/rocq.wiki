@@ -6,13 +6,9 @@ Note, on Monday the 23rd there will be an independently organized [workshop in h
 
 The goal of the meeting is to disseminate knowledge on the implementation of Rocq and its extension frameworks, discuss design decisions, improve documentations (tutorials, how-tos, ...)  and hack together on specific projects. 
 
-The program will be a mix of scientific/technical talks in the mornings and small group design/programming sessions in the afternoons. We will be able to stream (parts of) the meeting for those unable to attend.
-
-The **deadlines** are:
+The program will be a mix of scientific/technical talks in the mornings and small group design/programming sessions in the afternoons. The **deadlines** are:
   - registration: **June 17th**
   - talk proposals: **June 20th**
-
-If you have any question, contact us on Zulip at [#Rocq users > Rocq'n'share](https://rocq-prover.zulipchat.com/#narrow/channel/237977-Rocq-users/topic/Rocq'n'share/with/514381545)
 
 **Summary**
 - [Registration](#registration)
@@ -34,11 +30,11 @@ Registration is free but mandatory. To register, simply add your name to the [li
 Practical information
 ---------------------
 
-(data replicated from the [Iris workshop 2025](https://iris-project.org/workshop-2025/) page, insider info)
+(Courtesy of the [Iris workshop 2025](https://iris-project.org/workshop-2025/) organizers)
 
 ### Location: Inria Paris
 
-The workshop will take place at Inria, 48 rue Barrault, Paris, France ([directions](https://iris-project.org/workshop-2025/#directions); [map](https://www.google.com/maps/place/INRIA+RESEARCH+CENTER+OF+PARIS/@48.8416197,2.3833681,18z/data=!3m1!4b1!4m5!3m4!1s0x47e67213bb24285d:0x53ca84aca45b585e!8m2!3d48.8416179!4d2.3844624?hl=en-US)).
+The workshop will take place at Inria, 48 rue Barrault, Paris, France ([directions](#directions-to-inria); [map](https://www.google.com/maps/place/INRIA+RESEARCH+CENTER+OF+PARIS/@48.8416197,2.3833681,18z/data=!3m1!4b1!4m5!3m4!1s0x47e67213bb24285d:0x53ca84aca45b585e!8m2!3d48.8416179!4d2.3844624?hl=en-US)).
 
 We will use different rooms depending on each day:
 
@@ -175,7 +171,6 @@ Attendees (Mandatory to get in!)
 - Pierre Rousselin
 - Théo Zimmermann
 - Cyril Cohen (maybe)
-- Théo Winterhalter
 
 Organizers
 ----------
