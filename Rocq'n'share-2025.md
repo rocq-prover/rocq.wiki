@@ -12,7 +12,7 @@ Registration is free but mandatory. To register, simply add your name to the lis
 Practical information
 ---------------------
 
-Data replicated from the [Iris workshop 2025](https://iris-project.org/workshop-2025/) page, insider info!
+(data replicated from the [Iris workshop 2025](https://iris-project.org/workshop-2025/) page, insider info)
 
 ### Location: Inria Paris
 
@@ -72,6 +72,38 @@ Lunches are not provided but there are many places around where you can find foo
   - [Lancetta](https://maps.app.goo.gl/pX1VALreMES6V3N77) is a true Italian place; somewhat high-end and expensive.
   - [Chez Nathalie](https://maps.app.goo.gl/y5QCygsr7hb1fDpKA) serves French cuisine; somewhat high-end and expensive.
   - [Marso & Co](https://maps.app.goo.gl/dmYBnpWsUTyRBLTC8) serves French cuisine; leans on the chic and expensive side. Lunches will ha
+
+### Accommodation
+
+Here are some suggestions for accommodation. The number of stars is the hotel's [official rating](https://www.service-public.fr/particuliers/vosdroits/F2050?lang=en) and is also an indication of its price range. The hotel's distance to Inria is indicated in minutes on foot.
+
+The following hotels are closest to Inria Paris:
+
+  - [Ibis Styles Paris Place d'Italie Butte-aux-Cailles](https://all.accor.com/hotel/A4A6/index.fr.shtml) (***) (3 minutes)
+  - [Hôtel Saint-Charles](https://www.hotel-saint-charles.com/) (***) (4 minutes)
+  - [Hôtel B55](https://www.hotelb55.com/fr/) (****) (6 minutes)
+  - [Hôtel Verlaine](https://hotel-verlaine.com/) (**) (7 minutes)
+  - [Ibis Paris Italie Tolbiac 13ème](https://all.accor.com/hotel/0923/index.fr.shtml) (***) (7 minutes)
+  - [FIAP Paris](https://www.fiap.paris/en/fiap-youth/youth-accommodations/) (10 minutes) (not a hotel; it is a conference center) offers 
+  affordable accommodation.
+
+The following hotels are a bit further away:
+
+  - [Hôtel Mercure Paris Place d'Italie](https://all.accor.com/hotel/1191/index.fr.shtml) (****) (10 minutes)
+  - [Hôtel du Roussillon](https://www.hotelduroussillonparis.com/) (*) (11 minutes)
+  - [Amiral Hotel](https://www.amiralhotel.com/index.html) (****) (13 minutes)
+  - [Hôtel Rosalie](https://www.hotel-rosalie.com/en/) (****) (14 minutes)
+  - [Paris Marriott Rive Gauche Hotel](https://www.marriott.com/fr/hotels/parst-paris-marriott-rive-gauche-hotel-and-conference-center/overview/) (****) (14 minutes)
+  - [Hôtel Aladin](https://www.hotelaladin-paris.com/) (**) (15 minutes)
+  - [Hôtel Marguerite](https://www.hotelmargueriteparis.com/) (***) (16 minutes) (9 minutes through bus line 62)
+  - [Hôtel Henriette](https://www.hotelhenriette.com/) (***) (18 minutes)
+  - [Hôtel Max](https://www.hotel-max.fr/) (***) (20 minutes) (8 minutes through bus line 62)
+  - [Hôtel du Midi](https://www.midi-hotel-paris.com/en/) (***) (25 minutes) (16 minutes through métro line 6)
+
+Bed and breakfast:
+
+  - [Chambre d'hôte de Paris](http://www.chambredhotedeparis.com/) (3 minutes)
+  - [La Villa Paris](https://la-villa-paris.com/) (7 minutes)
 
 Talk proposals
 --------------
