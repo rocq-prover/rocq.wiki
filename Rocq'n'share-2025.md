@@ -172,6 +172,7 @@ Attendees (Mandatory to get in!)
 - Théo Zimmermann
 - Cyril Cohen (maybe)
 - Mathis Bouverot-Dupuis
+- Théo Winterhalter
 
 Organizers
 ----------
