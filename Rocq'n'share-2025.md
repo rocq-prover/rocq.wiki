@@ -164,15 +164,17 @@ Add project proposals here, to be scheduled during the week. We'll gather small 
 Attendees (Mandatory to get in!)
 --------- 
 
-- Thomas Lamiaux
+- Mathis Bouverot-Dupuis
+- Cyril Cohen (maybe)
 - Ambroise Lafont (maybe)
+- Thomas Lamiaux
+- Assia Mahboubi (Tuesday only)
 - Niyousha Najmaei
 - Matthieu Sozeau
 - Pierre Rousselin
-- Théo Zimmermann
-- Cyril Cohen (maybe)
-- Mathis Bouverot-Dupuis
 - Théo Winterhalter
+- Théo Zimmermann
+
 
 Organizers
 ----------
