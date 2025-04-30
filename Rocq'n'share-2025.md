@@ -170,8 +170,8 @@ Attendees (Mandatory to get in!)
 - Thomas Lamiaux
 - Assia Mahboubi (Tuesday only)
 - Niyousha Najmaei
-- Matthieu Sozeau
 - Pierre Rousselin
+- Matthieu Sozeau
 - Théo Winterhalter
 - Théo Zimmermann
 
