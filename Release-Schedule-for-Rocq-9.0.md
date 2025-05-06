@@ -6,4 +6,4 @@ Release process issue: https://github.com/coq/coq/issues/19974
 
 - Branch creation: 2025-01-14
 - 9.0+rc1: 2025-01-24
-- 9.0: 2025-03-12
+- 9.0.0: 2025-03-12
