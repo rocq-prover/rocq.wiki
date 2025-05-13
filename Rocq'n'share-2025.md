@@ -178,6 +178,7 @@ Attendees (Mandatory to get in!)
 - Théo Zimmermann
 - Clément Pit-Claudel
 - Yves Bertot
+- Quentin Corradi
 
 Organizers
 ----------
