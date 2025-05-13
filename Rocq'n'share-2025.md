@@ -161,6 +161,8 @@ Add project proposals here, to be scheduled during the week. We'll gather small 
 
 - Porting developments to the new algebraic universes + sort polymorphism + elimination constraints prelude (Matthieu).
 
+- Making Equations more attractive to newcomers with an OCaml background (Yves)
+
 Attendees (Mandatory to get in!)
 --------- 
 
