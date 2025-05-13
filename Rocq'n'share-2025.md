@@ -180,6 +180,7 @@ Attendees (Mandatory to get in!)
 - Yves Bertot
 - Quentin Corradi
 - Emilio J. Gallego Arias
+- Dario Halilovic
 
 Organizers
 ----------
