@@ -179,6 +179,7 @@ Attendees (Mandatory to get in!)
 - Clément Pit-Claudel
 - Yves Bertot
 - Quentin Corradi
+- Emilio J. Gallego Arias
 
 Organizers
 ----------
