@@ -175,7 +175,7 @@ Attendees (Mandatory to get in!)
 - Théo Winterhalter
 - Théo Zimmermann
 - Clément Pit-Claudel
-
+- Yves Bertot
 
 Organizers
 ----------
