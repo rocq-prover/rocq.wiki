@@ -182,6 +182,7 @@ Attendees (Mandatory to get in!)
 - Matthieu Sozeau
 - Théo Winterhalter
 - Théo Zimmermann
+- Kacper Korban
 
 Organizers
 ----------
