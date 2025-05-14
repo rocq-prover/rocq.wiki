@@ -166,21 +166,22 @@ Add project proposals here, to be scheduled during the week. We'll gather small 
 Attendees (Mandatory to get in!)
 --------- 
 
+- Yves Bertot
 - Mathis Bouverot-Dupuis
-- Cyril Cohen (maybe)
+- Cyril Cohen
+- Quentin Corradi
+- Emilio J. Gallego Arias
+- Dario Halilovic
 - Ambroise Lafont (maybe)
 - Thomas Lamiaux
 - Assia Mahboubi (Tuesday only)
 - Niyousha Najmaei
+- Clément Pit-Claudel
 - Pierre Rousselin
+- Pierre Roux
 - Matthieu Sozeau
 - Théo Winterhalter
 - Théo Zimmermann
-- Clément Pit-Claudel
-- Yves Bertot
-- Quentin Corradi
-- Emilio J. Gallego Arias
-- Dario Halilovic
 
 Organizers
 ----------
