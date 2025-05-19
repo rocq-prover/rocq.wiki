@@ -183,6 +183,7 @@ Attendees (Mandatory to get in!)
 - Théo Winterhalter
 - Théo Zimmermann
 - Kacper Korban
+- Wassim Ait-Moussa
 
 Organizers
 ----------
