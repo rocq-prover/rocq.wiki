@@ -180,6 +180,7 @@ Attendees (Mandatory to get in!)
 - Pierre Rousselin
 - Pierre Roux
 - Matthieu Sozeau
+- Tomas Vallejos
 - Théo Winterhalter
 - Théo Zimmermann
 - Kacper Korban
