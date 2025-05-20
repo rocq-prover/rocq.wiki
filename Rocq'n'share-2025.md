@@ -184,6 +184,7 @@ Attendees (Mandatory to get in!)
 - Théo Zimmermann
 - Kacper Korban
 - Wassim Ait-Moussa
+- Enrico Tassi
 
 Organizers
 ----------
