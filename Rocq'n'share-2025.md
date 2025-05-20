@@ -185,6 +185,8 @@ Attendees (Mandatory to get in!)
 - Kacper Korban
 - Wassim Ait-Moussa
 - Enrico Tassi
+- Romain Tetley
+- Sylvain Borgogno
 
 Organizers
 ----------
