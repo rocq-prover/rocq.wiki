@@ -159,8 +159,8 @@ Extending the first-order unification heuristic into a Libal-Miller functions-as
 This example is a simplification of a [realistic example](files/monoid.v). It is similar to the one in the previous section but using functions-as-constructors extended pattern-unification rather than basic pattern-unification:
 
 ```coq
-Check fun x (a : S x = 0) (b : S (S x) = 0) => rew a in b.
-(* Problem is "(?P[x:=x] (S x)) ≡ (S (S x) = 0)" *)
+Check let P := _ in fun x (a : S x = 0) (b : S (S x) = 0) => rew [P] a in b.
+(* Problem is "(?P[] (S x)) ≡ (S (S x) = 0)" *)
 ```
 
 See also
