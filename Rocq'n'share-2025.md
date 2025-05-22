@@ -68,6 +68,8 @@ Or fly to Paris Charles de Gaulle airport (CDG) or Paris Orly airport (ORY).
 
 Lunches are not provided but there are many places around where you can find food near Inria
 
+<details><summary>Links (click to expand)</summary><p>
+
 - Pastry, bread, and sandwiches:
 
   - [Laurent Duchêne](https://www.laurentduchene.com/boutiques/), a high-end pastry shop, is only 5 minutes away, and well worth a visit, if only to buy a great croissant au chocolat or chausson aux pommes.
@@ -91,9 +93,13 @@ Lunches are not provided but there are many places around where you can find foo
   - [Chez Nathalie](https://maps.app.goo.gl/y5QCygsr7hb1fDpKA) serves French cuisine; somewhat high-end and expensive.
   - [Marso & Co](https://maps.app.goo.gl/dmYBnpWsUTyRBLTC8) serves French cuisine; leans on the chic and expensive side. Lunches will ha
 
+</p></details>
+
 ### Accommodation
 
 Here are some suggestions for accommodation. The number of stars is the hotel's [official rating](https://www.service-public.fr/particuliers/vosdroits/F2050?lang=en) and is also an indication of its price range. The hotel's distance to Inria is indicated in minutes on foot.
+
+<details><summary>Other editors (click to expand)</summary><p>
 
 The following hotels are closest to Inria Paris:
 
@@ -122,6 +128,8 @@ Bed and breakfast:
 
   - [Chambre d'hôte de Paris](http://www.chambredhotedeparis.com/) (3 minutes)
   - [La Villa Paris](https://la-villa-paris.com/) (7 minutes)
+
+</p></details>
 
 Talk proposals
 --------------
