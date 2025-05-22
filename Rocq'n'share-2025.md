@@ -99,7 +99,7 @@ Lunches are not provided but there are many places around where you can find foo
 
 Here are some suggestions for accommodation. The number of stars is the hotel's [official rating](https://www.service-public.fr/particuliers/vosdroits/F2050?lang=en) and is also an indication of its price range. The hotel's distance to Inria is indicated in minutes on foot.
 
-<details><summary>Other editors (click to expand)</summary><p>
+<details><summary>Links (click to expand)</summary><p>
 
 The following hotels are closest to Inria Paris:
 
