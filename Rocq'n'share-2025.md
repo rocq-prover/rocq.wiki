@@ -164,6 +164,11 @@ Add project proposals here, to be scheduled during the week. We'll gather small 
 
 - Making Equations more attractive to newcomers with an OCaml background (Yves)
 
+- Revive namespaces blueprint and make a prototype implementation (Enrico)
+
+- Devcontainers template in rocq-community (Enrico)
+  - Docker images for the platform (atop the ones for the docker action)
+
 Attendees (Mandatory to get in!)
 --------- 
 
