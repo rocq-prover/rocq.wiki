@@ -203,6 +203,7 @@ Attendees (Mandatory to get in!)
 - Romain Tetley
 - Sylvain Borgogno
 - Josselin Poiret
+- Quentin Vermande
 
 Organizers
 ----------
