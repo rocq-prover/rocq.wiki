@@ -206,6 +206,7 @@ Attendees (Mandatory to get in!)
 - Sylvain Borgogno
 - Josselin Poiret
 - Quentin Vermande
+- Jim Portegies
 
 Organizers
 ----------
