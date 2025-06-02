@@ -210,6 +210,7 @@ Attendees (Mandatory to get in!)
 - Pierre Corbineau (to be confirmed)
 - Basile Gros (to be confirmed)
 - Jan-Oliver Kaiser
+- Gregory Malecha
 
 Organizers
 ----------
