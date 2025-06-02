@@ -209,6 +209,7 @@ Attendees (Mandatory to get in!)
 - Jim Portegies
 - Pierre Corbineau (to be confirmed)
 - Basile Gros (to be confirmed)
+- Jan-Oliver Kaiser
 
 Organizers
 ----------
