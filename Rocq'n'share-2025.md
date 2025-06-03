@@ -144,6 +144,7 @@ Add talk proposals here, they will be scheduled during the week (30min or 1h slo
 - HConstr: context-aware hashconsing (Gaëtan, 30min or possibly less?)
 - Proposing a roadmap for the standard library (Cyril, remotely or in presence, 30min)
   - HB primer (Enrico Tassi, if there is interest among the participants)
+- Single step reduction for rewrite and debug convenience (Quentin Corradi).
 - ...
 
 Project proposals
