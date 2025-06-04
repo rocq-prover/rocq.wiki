@@ -213,6 +213,7 @@ Attendees (Mandatory to get in!)
 - Basile Gros (to be confirmed)
 - Jan-Oliver Kaiser
 - Gregory Malecha
+- Abdelghani Alidra
 
 Organizers
 ----------
