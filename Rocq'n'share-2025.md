@@ -182,7 +182,7 @@ Add project proposals here, to be scheduled during the week. We'll gather small 
 - Squash bugs in Equation's pattern matching compiler and improve some error messages (Mathis Bouverot)
 
 Attendees (Mandatory to get in!)
---------- 
+--------- tgo
 
 - Yves Bertot
 - Mathis Bouverot-Dupuis
@@ -214,6 +214,7 @@ Attendees (Mandatory to get in!)
 - Jan-Oliver Kaiser
 - Gregory Malecha
 - Abdelghani Alidra
+- Andres Erbsen
 
 Organizers
 ----------
