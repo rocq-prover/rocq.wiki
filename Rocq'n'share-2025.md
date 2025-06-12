@@ -181,6 +181,10 @@ Add project proposals here, to be scheduled during the week. We'll gather small 
 
 - Squash bugs in Equation's pattern matching compiler and improve some error messages (Mathis Bouverot)
 
+- LLM4Docq, a collaborative platform for semi-automated annotation of MathComp, with two goals:
+  + A plugin to retrieve premises in natural language, both for mathcomp users and models (e.g. Crrrocq).
+  + Train a model for auto-formalization (docstring + current source code -> formal statement), and for annotation (formal statement + current source code -> docstring).
+
 Attendees (Mandatory to get in!)
 --------- tgo
 
@@ -215,6 +219,7 @@ Attendees (Mandatory to get in!)
 - Gregory Malecha
 - Abdelghani Alidra
 - Andres Erbsen
+- Théo Stoskopf
 
 Organizers
 ----------
