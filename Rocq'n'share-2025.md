@@ -185,6 +185,9 @@ Add project proposals here, to be scheduled during the week. We'll gather small 
   + A plugin to retrieve premises in natural language, both for mathcomp users and models (e.g. [Crrrocq](https://github.com/LLM4Rocq/crrrocq)).
   + Train a model for auto-formalization (docstring + current source code -> formal statement), and for annotation (formal statement + current source code -> docstring).
 
+- MetaRocq:
+  + Discussion/Fix universe level problems that arise when using MetaRocq as a metaprogramming language (see for example issue #1108).
+
 Attendees (Mandatory to get in!)
 --------- tgo
 
