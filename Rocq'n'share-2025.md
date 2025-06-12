@@ -220,6 +220,7 @@ Attendees (Mandatory to get in!)
 - Abdelghani Alidra
 - Andres Erbsen
 - Théo Stoskopf
+- Alain Girault (jeudi)
 
 Organizers
 ----------
