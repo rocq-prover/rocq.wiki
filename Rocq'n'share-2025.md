@@ -213,8 +213,8 @@ Attendees (Mandatory to get in!)
 - Josselin Poiret
 - Quentin Vermande
 - Jim Portegies
-- Pierre Corbineau (to be confirmed)
-- Basile Gros (to be confirmed)
+- Pierre Corbineau
+- Basile Gros
 - Jan-Oliver Kaiser
 - Gregory Malecha
 - Abdelghani Alidra
