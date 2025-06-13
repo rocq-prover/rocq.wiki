@@ -213,7 +213,6 @@ Attendees (Mandatory to get in!)
 - Enrico Tassi
 - Romain Tetley
 - Sylvain Borgogno
-- Josselin Poiret
 - Quentin Vermande
 - Jim Portegies
 - Pierre Corbineau
