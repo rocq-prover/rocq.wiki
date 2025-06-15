@@ -189,6 +189,8 @@ Add project proposals here, to be scheduled during the week. We'll gather small 
 - MetaRocq:
   + Discussion/Fix universe level problems that arise when using MetaRocq as a metaprogramming language (see for example issue #1108).
 
+- Dump every lia problem on the CI in smtlib format (Andres)
+
 Attendees (Mandatory to get in!)
 --------- tgo
 
