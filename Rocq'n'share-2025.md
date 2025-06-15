@@ -201,6 +201,7 @@ Attendees (Mandatory to get in!)
 - Ambroise Lafont (maybe)
 - Thomas Lamiaux
 - Assia Mahboubi (Tuesday only)
+- Kenji Maillard
 - Niyousha Najmaei
 - Clément Pit-Claudel
 - Pierre Rousselin
