@@ -146,7 +146,8 @@ Add talk proposals here, they will be scheduled during the week (30min or 1h slo
   - HB primer (Enrico Tassi, if there is interest among the participants)
 - Single step reduction for rewrite and debug convenience (Quentin Corradi).
 - Automatically generated goal names (Dario Halilovic) (30min)
-- Software-engineering ideas for Rocq theories: stronger Opaque, reduction to first-order values, unification modulo projections and aliases (Andres Erbsen, 20min flexible)
+- Proof-engine performance potential (Andres Erbsen) (15min)
+- Software-engineering ideas for Rocq theories: stronger Opaque, reduction to first-order values, unification modulo projections and aliases (Andres Erbsen) (10min)
 - ...
 
 Project proposals
