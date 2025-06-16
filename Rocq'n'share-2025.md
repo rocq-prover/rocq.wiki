@@ -229,6 +229,7 @@ Attendees (Mandatory to get in!)
 - Théo Stoskopf
 - Alain Girault (jeudi)
 - Thiago Felicissimo
+- Pierre-Marie Pédrot
 
 Organizers
 ----------
