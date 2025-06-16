@@ -230,6 +230,7 @@ Attendees (Mandatory to get in!)
 - Alain Girault (jeudi)
 - Thiago Felicissimo
 - Pierre-Marie Pédrot
+- Pim Otte
 
 Organizers
 ----------
