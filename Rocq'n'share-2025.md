@@ -40,10 +40,11 @@ We will use different rooms depending on each day:
 
 #### Rooms
 
-- Monday/Tuesday: Emmy Noether
-- Wednesday/Thursday: Gilles Kahn + Sally Floyd
-- Friday: Anita Borg
+- Tuesday: Emmy Noether (30p)
+- Wednesday/Thursday: Gilles Kahn (20p) + Sally Floyd (12p)
+- Friday: Anita Borg (38p).
 
+We also have the Robin Milner room available for the week (19p)
 
 ### Directions to Inria
 
