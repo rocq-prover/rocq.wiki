@@ -228,6 +228,7 @@ Attendees (Mandatory to get in!)
 - Andres Erbsen
 - Théo Stoskopf
 - Alain Girault (jeudi)
+- Thiago Felicissimo
 
 Organizers
 ----------
