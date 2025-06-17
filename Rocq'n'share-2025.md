@@ -231,6 +231,7 @@ Attendees (Mandatory to get in!)
 - Thiago Felicissimo
 - Pierre-Marie Pédrot
 - Pim Otte
+- Ali Caglayan
 
 Organizers
 ----------
