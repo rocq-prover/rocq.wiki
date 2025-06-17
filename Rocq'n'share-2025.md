@@ -7,7 +7,7 @@ Note, on Monday the 23rd there will be an independently organized [workshop in h
 The goal of the meeting is to disseminate knowledge on the implementation of Rocq and its extension frameworks, discuss design decisions, improve documentations (tutorials, how-tos, ...)  and hack together on specific projects. 
 
 The program will be a mix of scientific/technical talks in the mornings and small group design/programming sessions in the afternoons. The **deadlines** are:
-  - registration: **June 17th**
+  - registration: passed, we are now at full capacity.
   - talk proposals: **June 20th**
 
 **Summary**
