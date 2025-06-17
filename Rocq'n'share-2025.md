@@ -232,6 +232,7 @@ Attendees (Mandatory to get in!)
 - Pierre-Marie Pédrot
 - Pim Otte
 - Ali Caglayan
+- Vojtěch Štěpančík
 
 Organizers
 ----------
