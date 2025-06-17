@@ -193,7 +193,7 @@ Add project proposals here, to be scheduled during the week. We'll gather small 
 - Dump every lia query on the CI in smtlib format (Andres)
 
 Attendees (Mandatory to get in!)
---------- tgo
+--------- 
 
 - Yves Bertot
 - Mathis Bouverot-Dupuis
