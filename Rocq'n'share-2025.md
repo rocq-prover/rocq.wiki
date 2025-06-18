@@ -201,44 +201,47 @@ Add project proposals here, to be scheduled during the week. We'll gather small 
 Attendees (Mandatory to get in!)
 --------- 
 
+- Wassim Ait-Moussa
+- Abdelghani Alidra
 - Yves Bertot
+- Sylvain Borgogno
 - Mathis Bouverot-Dupuis
+- Ali Caglayan
 - Cyril Cohen
+- Pierre Corbineau
 - Quentin Corradi
+- Andres Erbsen
+- Thiago Felicissimo
+- Yannick Forster (Tuesday only)
 - Emilio J. Gallego Arias
+- Alain Girault (Thursday only)
+- Basile Gros
 - Dario Halilovic
+- Jan-Oliver Kaiser
+- Kacper Korban
 - Ambroise Lafont (maybe)
 - Thomas Lamiaux
 - Assia Mahboubi (Tuesday only)
 - Kenji Maillard
+- Gregory Malecha
 - Niyousha Najmaei
+- Pim Otte
+- Pierre-Marie Pédrot
 - Clément Pit-Claudel
+- Jim Portegies
 - Pierre Rousselin
 - Pierre Roux
 - Matthieu Sozeau
-- Tomas Vallejos
-- Théo Winterhalter
-- Théo Zimmermann
-- Kacper Korban
-- Wassim Ait-Moussa
+- Vojtěch Štěpančík
+- Théo Stoskopf
 - Enrico Tassi
 - Romain Tetley
-- Sylvain Borgogno
+- Tomas Vallejos
 - Quentin Vermande
-- Jim Portegies
-- Pierre Corbineau
-- Basile Gros
-- Jan-Oliver Kaiser
-- Gregory Malecha
-- Abdelghani Alidra
-- Andres Erbsen
-- Théo Stoskopf
-- Alain Girault (jeudi)
-- Thiago Felicissimo
-- Pierre-Marie Pédrot
-- Pim Otte
-- Ali Caglayan
-- Vojtěch Štěpančík
+- Théo Winterhalter
+- Li-Yao Xia
+- Théo Zimmermann
+
 
 Organizers
 ----------
