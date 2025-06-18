@@ -132,6 +132,11 @@ Bed and breakfast:
 
 </p></details>
 
+Schedule
+--------
+
+[Schedule (Tentative)](https://github.com/user-attachments/files/20791198/schedule.pdf)
+
 Talk proposals
 --------------
 
@@ -148,7 +153,6 @@ Add talk proposals here, they will be scheduled during the week (15, 30min or 1h
 - Automatically generated goal names (Dario Halilovic) (30min)
 - Proof-engine performance potential (Andres Erbsen) (15min)
 - Software-engineering ideas for Rocq theories: stronger Opaque, reduction to first-order values, unification modulo projections and aliases (Andres Erbsen) (10min)
-- ...
 
 Project proposals
 -----------------
