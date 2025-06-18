@@ -10,6 +10,8 @@ The program will be a mix of scientific/technical talks in the mornings and smal
   - registration: passed, we are now at full capacity.
   - talk proposals: **June 20th**
 
+Join the [Zulip channel](https://rocq-prover.zulipchat.com/#narrow/channel/510573-Rocq'n'share-2025) for the latest news
+
 **Summary**
 - [Registration](#registration)
 - [Practical Information](#practical-information)
