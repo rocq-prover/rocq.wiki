@@ -155,6 +155,7 @@ Add talk proposals here, they will be scheduled during the week (15, 30min or 1h
 - Automatically generated goal names (Dario Halilovic) (30min)
 - Proof-engine performance potential (Andres Erbsen) (15min)
 - Software-engineering ideas for Rocq theories: stronger Opaque, reduction to first-order values, unification modulo projections and aliases (Andres Erbsen) (10min)
+- Waterproof: An educational tool built on top of Rocq (Pim Otte, Jim Portegies if scheduled Tuesday/Wednesday) (30min)
 
 Project proposals
 -----------------
