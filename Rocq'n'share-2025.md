@@ -178,6 +178,7 @@ Add project proposals here, to be scheduled during the week. We'll gather small 
     + rocq universe
   * coq-lsp:
     + multi-threading support
+    + lazy proof checking
     + syntax coloring
     + completion
     + side panel
