@@ -189,6 +189,8 @@ Add project proposals here, to be scheduled during the week. We'll gather small 
     + boxLayout
   * petanque:
     + datasets
+    + mcp support
+    + LSP server / pytanque / async requests
   * jsCoq 2:
     + porting to Rocq 9.0
     + editor improvements
