@@ -192,6 +192,7 @@ Add project proposals here, to be scheduled during the week. We'll gather small 
   * jsCoq 2:
     + porting to Rocq 9.0
     + editor improvements
+    + improve maintenance
   * General dev infra:
     + improvements to overlay system
     + improvements to CI setup
