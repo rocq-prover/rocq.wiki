@@ -230,6 +230,7 @@ Attendees (Mandatory to get in!)
 - Kenji Maillard
 - Gregory Malecha
 - Niyousha Najmaei
+- Julien Narboux
 - Pim Otte
 - Pierre-Marie Pédrot
 - Clément Pit-Claudel
