@@ -240,6 +240,7 @@ Attendees (Mandatory to get in!)
 - Matthieu Sozeau
 - Vojtěch Štěpančík
 - Théo Stoskopf
+- Nicolas Tabareau (Tuesday and Thursday)
 - Enrico Tassi
 - Romain Tetley
 - Tomas Vallejos
