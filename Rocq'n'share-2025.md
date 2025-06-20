@@ -171,11 +171,30 @@ Add project proposals here, to be scheduled during the week. We'll gather small 
   + ...
 
 - Emilio:
-  + Dune projects
-  + coq-lsp projects
-  + jsCoq projects
-  + petanque projects
-  + Rocq projects
+  * Dune:
+    + several minor items / bug triaging
+    + `(lang rocq ...)` support
+    + transitive package dependencies
+    + rocq universe
+  * coq-lsp:
+    + multi-threading support
+    + syntax coloring
+    + completion
+    + side panel
+    + better search
+    + vscode.dev
+    + infoview work
+    + newProfile visualization
+    + goal display for `tac1; tac2.`
+    + boxLayout
+  * petanque:
+    + datasets
+  * jsCoq 2:
+    + porting to Rocq 9.0
+    + editor improvements
+  * General dev infra:
+    + improvements to overlay system
+    + improvements to CI setup
 
 - Migrate Nix Toolbox to flakes and to Rocq Prover organization. Write guides for the Rocq website. (Théo and Cyril)
 
