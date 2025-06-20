@@ -187,6 +187,7 @@ Add project proposals here, to be scheduled during the week. We'll gather small 
     + newProfile visualization
     + goal display for `tac1; tac2.`
     + boxLayout
+    + stabilization of memprof limits patches / interruption testing
   * petanque:
     + datasets
     + mcp support
