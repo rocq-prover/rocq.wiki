@@ -188,6 +188,7 @@ Add project proposals here, to be scheduled during the week. We'll gather small 
     + goal display for `tac1; tac2.`
     + boxLayout
     + stabilization of memprof limits patches / interruption testing
+    + several codeActions (insert goals at point)
   * petanque:
     + datasets
     + mcp support
