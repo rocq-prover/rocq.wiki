@@ -231,6 +231,8 @@ Add project proposals here, to be scheduled during the week. We'll gather small 
   - Waterproof in the browser (connected with JsCoq projects)
   - Formalizing [Infinite Descent](https://infinitedescent.xyz/) exercises
 
+- Port and fix this [code](https://github.com/thomas-lamiaux/generating_recursors) to Ocaml and Rocq to support nestes inductive type
+
 Attendees (Mandatory to get in!)
 --------- 
 
