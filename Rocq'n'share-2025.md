@@ -165,10 +165,15 @@ Add project proposals here, to be scheduled during the week. We'll gather small 
 - Use proper identifiers rather than 0...100 for notation levels (Pierre Roux)
 
 - Ltac2:
-  + port equations tactics from ltac1 to ltac2 (Thomas Lamiaux)
   + port ring tactic from ltac1 to ltac2
   + write some (much need) docs for ltac2 at the same time (Thomas Lamiaux)
   + ...
+
+- Equations
+  + port equations tactics from ltac1 to ltac2 (Thomas Lamiaux)
+  + Making Equations more attractive to newcomers with an OCaml background (Yves)
+  + Squash bugs in Equation's pattern matching compiler and improve some error messages (Mathis Bouverot)
+  + Improve handling of with clause (probably needs ltac2)
 
 - Emilio:
   * Dune:
@@ -206,8 +211,6 @@ Add project proposals here, to be scheduled during the week. We'll gather small 
 
 - Porting developments to the new algebraic universes + sort polymorphism + elimination constraints prelude (Matthieu).
 
-- Making Equations more attractive to newcomers with an OCaml background (Yves)
-
 - Revive namespaces blueprint and make a prototype implementation (Enrico)
 
 - Devcontainers template in rocq-community (Enrico)
@@ -215,8 +218,6 @@ Add project proposals here, to be scheduled during the week. We'll gather small 
 
 - Making math-comp maintenance less painful (Enrico)
   - https://github.com/rocq-prover/rocq/pull/20707 (overlays, test to "revert" old patches to check they are not needed anymore)
-
-- Squash bugs in Equation's pattern matching compiler and improve some error messages (Mathis Bouverot)
 
 - LLM4Docq, a collaborative platform for semi-automated annotation of MathComp, with two goals:
   + A plugin to retrieve premises in natural language, both for mathcomp users and models (e.g. [Crrrocq](https://github.com/LLM4Rocq/crrrocq)).
@@ -231,7 +232,7 @@ Add project proposals here, to be scheduled during the week. We'll gather small 
   - Waterproof in the browser (connected with JsCoq projects)
   - Formalizing [Infinite Descent](https://infinitedescent.xyz/) exercises
 
-- Port and fix this [code](https://github.com/thomas-lamiaux/generating_recursors) to Ocaml and Rocq to support nestes inductive type
+- Port and fix this [code](https://github.com/thomas-lamiaux/generating_recursors) to Ocaml and Rocq to generate recursors for nestes inductive types
 
 Attendees (Mandatory to get in!)
 --------- 
