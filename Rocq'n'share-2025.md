@@ -213,6 +213,9 @@ Add project proposals here, to be scheduled during the week. We'll gather small 
 - Devcontainers template in rocq-community (Enrico)
   - Docker images for the platform (atop the ones for the docker action)
 
+- Making math-comp maintenance less painful (Enrico)
+  - https://github.com/rocq-prover/rocq/pull/20707 (overlays, test to "revert" old patches to check they are not needed anymore)
+
 - Squash bugs in Equation's pattern matching compiler and improve some error messages (Mathis Bouverot)
 
 - LLM4Docq, a collaborative platform for semi-automated annotation of MathComp, with two goals:
