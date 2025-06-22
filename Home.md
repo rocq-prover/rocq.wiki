@@ -1,24 +1,24 @@
-[Coq](https://coq.inria.fr/) is a proof assistant based on the calculus of constructions. It is used to formalize proofs in a variety of fields, including mathematics and programming languages. Cocorico is the Coq wiki.
+The [Rocq prover](https://rocq-prover.org/), formerly known as Coq, is a proof assistant based on the calculus of constructions. It is used to formalize proofs in a variety of fields, including mathematics and programming languages.
 
 :warning: **Note**: this wiki has been converted in October 2017 from
 an earlier wiki based on MoinMoin. [Some help on this Wiki](HelpOnGithubWiki).
 [More about this migration](WikiMigration).
 
-Coq installation
+Rocq installation
 ================
 
-You need to install Coq and an appropriate IDE. Currently supported IDE's are CoqIDE (recommended for beginners), Proof General (major mode for Emacs users), Visual Studio with the [VSCoq](https://marketplace.visualstudio.com/items?itemName=maximedenes.vscoq) extension, and [Coqtail](https://github.com/whonore/Coqtail) for Vim.
+You need to install Rocq and an appropriate IDE. Currently supported IDE's are RocqIDE (recommended for beginners), Proof General (major mode for Emacs users), Visual Studio with the [VSRocq](https://marketplace.visualstudio.com/items?itemName=maximedenes.vscoq) extension, and [Coqtail](https://github.com/whonore/Coqtail) for Vim.
 
-For most users, it is easiest to install the [Coq platform](https://github.com/coq/platform) which comes with a broad selection of stable packages tested for interoperability. 
-- Installation of the Coq system:
-  - [Installation of Coq on Linux](Installation%20of%20Coq%20on%20Linux)
-  - [Installation of Coq on Windows](Installation%20of%20Coq%20on%20Windows)
-  - [Installation of Coq on Mac](Installation%20of%20Coq%20on%20Mac)
-- [Configuration of CoqIDE](Configuration%20of%20CoqIDE)
+For most users, it is easiest to install the [Rocq platform](https://github.com/coq/platform) which comes with a broad selection of stable packages tested for interoperability. 
+- Installation of the Rocq system:
+  - [Installation of Rocq on Linux](Installation%20of%20Coq%20on%20Linux)
+  - [Installation of Rocq on Windows](Installation%20of%20Coq%20on%20Windows)
+  - [Installation of Rocq on Mac](Installation%20of%20Coq%20on%20Mac)
+- [Configuration of RocqIDE](Configuration%20of%20CoqIDE)
 - [Configuration of Proof General](Configuration%20of%20Proof%20General) (to be completed)
 - [Configuration of coq-lsp for VScode](Configuration-of-Coq-LSP)
 
-Coq official resources
+Rocq official resources
 ======================
 
 - [Reference Manual](https://coq.inria.fr/distrib/current/refman/)
@@ -30,14 +30,14 @@ Coq official resources
 - [FAQ](The-Rocq-FAQ)
 - [Twitter account](https://twitter.com/CoqLang)
 
-Coq informal resources
+Rocq informal resources
 ======================
 
-- IRC channel: `irc://irc.libera.chat/#coq`
+- IRC channel: `irc://irc.libera.chat/#rocq`
 - [Sub-reddit](https://www.reddit.com/r/Coq/)
 - [Stack Overflow tag](https://stackoverflow.com/questions/tagged/coq)
 
-Coq books and tutorials
+Rocq books and tutorials
 =======================
 
 - [Software Foundations](https://softwarefoundations.cis.upenn.edu)
@@ -55,7 +55,7 @@ Coq books and tutorials
 - [Teaching Coq and teaching with Coq](CoqInTheClassroom)
 - [Hydras & Co.](https://github.com/coq-community/hydra-battles), accompanying textbook [here](https://coq-community.org/hydra-battles/doc/hydras.pdf).
 
-Coq development
+Rocq development
 ===============
 
 - [The Contributing Guide](https://github.com/coq/coq/blob/master/CONTRIBUTING.md#contributing-to-coq)
@@ -73,50 +73,50 @@ Coq development
 - [Setting up your development environment](DevelSetup)
 - [State of the continuous integration infrastructure](State-of-the-continuous-integration-infrastructure)
 
-Coq community
+Rocq community
 =============
 
-Coq Users and Developers Workshops
+Rocq Users and Developers Workshops
 
 - [2025 Rocq'n'share Workshop](Rocq'n'share-2025)
 - [Previous Implementors Workshops](CoqImplementorsWorkshop)
 
-Pointers to existing projects involving Coq.
+Pointers to existing projects involving Rocq.
 
-- [Formal programming language research in Coq](List%20of%20Coq%20PL%20Projects)
-- [Formal mathematics in Coq](List%20of%20Coq%20Math%20Projects)
+- [Formal programming language research in Rocq](List%20of%20Coq%20PL%20Projects)
+- [Formal mathematics in Rocq](List%20of%20Coq%20Math%20Projects)
 - [Published works](Published-Works)
 
-Coq libraries
+Rocq libraries
 =============
 
-A non-exhaustive list of Coq libraries that are being used by other people than the developers.
-- [Coq Platform](https://github.com/coq/platform) - A Coq installation for Windows, Linux, and MacOS together with a large family of libraries chosen for stability and tested for interoperability. For Coq 8.16 the precise list is [here](https://github.com/coq/platform/blob/main/doc/PackageTable~8.16~2022.09.csv)
-- [Coq Community](https://github.com/coq-community/) - a repository containing numerous and diverse Coq packages collectively maintained by the Coq community.
+A non-exhaustive list of Rocq libraries that are being used by other people than the developers.
+- [Rocq Platform](https://github.com/coq/platform) - A Coq installation for Windows, Linux, and MacOS together with a large family of libraries chosen for stability and tested for interoperability. For Rocq 8.16 the precise list is [here](https://github.com/coq/platform/blob/main/doc/PackageTable~8.16~2022.09.csv)
+- [Rocq Community](https://github.com/coq-community/) - a repository containing numerous and diverse Rocq packages collectively maintained by the Rocq community.
 - [Mathematical Components](http://math-comp.github.io/math-comp/): formalization of mathematical theories, focusing in particular on group theory.
 - [Flocq](http://flocq.gforge.inria.fr): formalization of floating-point computations.
-- [TLC](http://www.chargueraud.org/softs/tlc/): a non-constructive alternative to Coq's standard library.
-- [ExtLib](https://github.com/coq-ext-lib/coq-ext-lib): a collection of theories and plugins that may be useful in other Coq developments.
-- [CoLoR](http://color.inria.fr): a library on rewriting theory, lambda-calculus and termination, with sub-libraries on common data structures extending the Coq standard library (especially on vectors)
-- [Coq-std++](https://gitlab.mpi-sws.org/iris/stdpp): an extended "Standard Library" for Coq
+- [TLC](http://www.chargueraud.org/softs/tlc/): a non-constructive alternative to Rocq's standard library.
+- [ExtLib](https://github.com/coq-ext-lib/coq-ext-lib): a collection of theories and plugins that may be useful in other Rocq developments.
+- [CoLoR](http://color.inria.fr): a library on rewriting theory, lambda-calculus and termination, with sub-libraries on common data structures extending the Rocq standard library (especially on vectors)
+- [Coq-std++](https://gitlab.mpi-sws.org/iris/stdpp): an extended "Standard Library" for Rocq
 - [Alternative “Standard” Libraries](https://github.com/coq/stdlib2/wiki/Other-%22standard%22-libraries): list and descriptions of alternative standard libraries
 
 (to be completed)
 
-Coq plugins and tools
+Rocq plugins and tools
 =====================
 
-- [Plugins and tools for Coq](Tools)
+- [Plugins and tools for Rocq](Tools)
 
 (section to be updated)
 
-Coq's logic
+Rocq's logic
 ===========
 
-- [Axioms that you might consider adding to Coq](CoqAndAxioms)
-- [Papers about Coq's theoretical foundations](TheoryBehindCoq)
+- [Axioms that you might consider adding to Rocq](CoqAndAxioms)
+- [Papers about Rocq's theoretical foundations](TheoryBehindCoq)
 
-Coq Wiki
+Rocq Wiki
 ========
 
 - [Some help on this Wiki](HelpOnGithubWiki).
