@@ -6,13 +6,12 @@ Note, on Monday the 23rd there will be an independently organized [workshop in h
 
 The goal of the meeting is to disseminate knowledge on the implementation of Rocq and its extension frameworks, discuss design decisions, improve documentations (tutorials, how-tos, ...)  and hack together on specific projects. 
 
-The program will be a mix of scientific/technical talks in the mornings and small group design/programming sessions in the afternoons. The **deadlines** are:
-  - registration: passed, we are now at full capacity.
-  - talk proposals: **June 20th**
+The program will be a mix of scientific/technical talks in the mornings and small group design/programming sessions in the afternoons.
 
-Join the [Zulip channel](https://rocq-prover.zulipchat.com/#narrow/channel/510573-Rocq'n'share-2025) for the latest news
+Have a look at the [schedule](https://github.com/user-attachments/files/20871547/schedule.pdf) and join the [Zulip channel](https://rocq-prover.zulipchat.com/#narrow/channel/510573-Rocq'n'share-2025) for the latest news!
 
 **Summary**
+
 - [Registration](#registration)
 - [Practical Information](#practical-information)
   - [Location](#location)
@@ -133,11 +132,6 @@ Bed and breakfast:
   - [La Villa Paris](https://la-villa-paris.com/) (7 minutes)
 
 </p></details>
-
-Schedule
---------
-
-[Schedule (Tentative)](https://github.com/user-attachments/files/20791198/schedule.pdf)
 
 Talk proposals
 --------------
