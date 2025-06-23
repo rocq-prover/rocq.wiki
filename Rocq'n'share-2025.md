@@ -234,6 +234,8 @@ Add project proposals here, to be scheduled during the week. We'll gather small 
 
 - Port and fix this [code](https://github.com/thomas-lamiaux/generating_recursors) to Ocaml and Rocq to generate recursors for nestes inductive types
 
+- bikeshed syntax for abstract tactic block https://github.com/rocq-prover/rocq/pull/19023
+
 Attendees (Mandatory to get in!)
 --------- 
 
