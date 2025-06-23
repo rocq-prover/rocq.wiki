@@ -1,60 +1,61 @@
 
-The information below are valid for developing in Coq 8.10 (2018)
+The information below are valid for developing in Rocq 9.1 (2025)
 
-Developing Coq: A tutorial
+Developing Rocq: A tutorial
 ==========================
 
-Getting Coq sources
+Getting Rocq sources
 -------------------
 
-Coq sources are hosted on [GitHub](https://github.com/coq/coq). The recommended way is to get them is:
+Rocq sources are hosted on [GitHub](https://github.com/rocq-prover/rocq). The recommended way is to get them is:
 
-`git clone https://github.com/coq/coq`
+`git clone https://github.com/rocq-prover/rocq`
 
-Compiling Coq sources
+Compiling Rocq sources
 ---------------------
 
-Follow the instructions from the file INSTALL of the Coq archive
+Follow the instructions from the file INSTALL of the Rocq archive
 
 Basic developer setup
 ---------------------
 
-Development process might be faster by working locally and not installing Coq in the path. To do so run
+Before running `dune build` commands to build `.vo` files you need to run `make dunestrap`.
 
-`./configure -local`
-
-The `-local` option means that you will not need to install coq to `/usr/local` but instead that you will run Coq directly from the `bin` subdirectory.
-
-In fact, the recommended way of running configure for hacking Coq is `./configure -profile devel` (which includes `-local` among other developer settings). An alternative way of building Coq is by using dune (run `make -f Makefile.dune` to learn about available targets).
+Alternatively you can stick to the `make check` and `make world`
+targets which will handle `dunestrap` automatically and never call dune directly yourself.
 
 Directory structure
 -------------------
 
-The Coq archive contains the following subdirectories:
+The Rocq archive contains the following subdirectories:
 
-- `bin` where binaries are created
+- `dev` miscellaneous tools and information for developers (notably including CI scripts)
 
-- `dev` miscellaneous information for developers
+- `doc` the Rocq documentation and User's reference manual sources
 
-- `doc` the Coq documentation and User's reference manual sources
+- `man` Rocq man pages
 
-- `man` Coq man pages
+- `tools` sources of `rocq doc`, `rocq dep`, `rocq tex`, `rocq makefile`, etc.
 
-- `tools` sources of `coqdoc`, `coqdep`, `coq-tex`, `coq_makefile`, etc.
-
-- `theories` the Coq standard library
+- `theories` the Rocq Corelib library and Ltac2 library
 
 - `plugins` sources of plugins (extraction, firstorder, ...)
 
-- `test-suite` the Coq test suite
+- `test-suite` the Rocq test suite
 
-The sources of Coq reside in the following directories
+The sources of Rocq reside in the following directories
 
 - `config` OCaml files created by the configure script
 
+- `clib` general purpose data structures
+
 - `lib` utilities, general-purpose data structures, ...
 
-- `kernel` the Coq kernel, which implements the type-checker of the Calculus of Inductive Constructions
+- `perf` performance counter code (for CPU instruction counting)
+
+- `boot` path bootstrapping (eg finding the corelib), cf [system configuration](https://rocq-prover.org/doc/master/refman/practical-tools/coq-commands.html#system-configuration) in the refman
+
+- `kernel` the Rocq kernel, which implements the type-checker of the Calculus of Inductive Constructions
 
 - `library` global names, infrastructure for backtracking, reading/writing vo files, ...
 
@@ -68,6 +69,8 @@ The sources of Coq reside in the following directories
 
 - `interp` syntax interpretation layer: notations, implicit arguments, globalization of names, ...
 
+- `gramlib` parsing engine (fork of camlp5)
+
 - `parsing` parsers
 
 - `printing` printers
@@ -76,18 +79,25 @@ The sources of Coq reside in the following directories
 
 - `vernac` vernacular commands
 
+- `sysinit` initialization (setting up custom GC params, handling command line args, ...)
+
 - `toplevel` interactive loop, treatment of options, ...
 
-- `ide` source of the CoqIDE graphical interface
+- `topbin` main executables
 
-.mlp files
+- `ide` source of the RocqIDE graphical interface (and coqide-server ie the XML protocol)
+
+- `checker` source of `rocqchk`
+
+- `coqpp` source of `rocq preprocess-mlg`
+
+.mlg files
 ----------
 
-The Coq source contains the usual OCaml `.ml` and `.mli` files but it
-also contains `.mlg` files that need to be preprocessed by coqpp, and
-`.mlp` files preprocessed by camlp5 (the later will probably be
-removed between 8.9 and 8.10, they're only used for processing the
-deprecated `.ml4` files in external plugins).
+The Rocq source contains the usual OCaml `.ml` and `.mli` files but it
+also contains `.mlg` files that need to be preprocessed by `rocq preprocess-mlg`.
+
+See `dev/doc/parsing.md` for more info.
 
 Main developer targets
 ----------------------
@@ -96,35 +106,24 @@ A complete compilation is done by `make world`. It takes about 10 minutes with o
 
 When developing, you may use partial targets such as:
 
-- `states` builds the initial state, this is required to run Coq.
+- `states` builds the initial state, this is required to run Rocq.
+  Since the stdlib moved to a separate repo this is not much smaller
+  than `world`, so you may as well build `world` instead.
 
-- `byte` builds `bin/coqtop.byte` and plugins in byte code; this is the fastest target when debugging the OCaml code.
+- `rocqide` builds RocqIDE.
 
-- `bin/coqtop pluginsopt` to compile Coq to native code.
+- `check` (equivalent to `dune build @check`) typechecks OCaml files.
 
-- `coqide` builds CoqIDE and the initial state but no standard library.
+- `refman-html` and `refman-pdf` build the refman (both need sphinx,
+  PDF version needs latex, see `dev/ci/docker` for packages installed
+  in CI).
 
-- `coqbinaries` compiles `bin/coqtop`, `bin/coqc`, `bin/coqchk` but neither `bin/coqide` nor the library
-
-Dependencies
-------------
-
-The compiling process require preprocessing, which requires some compiling, this is why the following sequence should better be respected when adding new files to Coq:
-
--   `make clean` for binary compatibility
--   `make world` to rebuild (or simply `make`)
-
-Another way to clean the archive from all non-registered files is to use `git clean -fxd`.
-
-Adding a new file
------------------
-
-Files to be linked are registered in files named `directory/directory.mllib` (e.g. `pretyping/pretyping.mllib`). The files must be given in an order compatible with the linking dependency order.
 
 Simple debugging with `Drop`
 --------------------------
 
-Now run `bin/coqtop.byte` and type `Drop.`. This will drop to the OCaml toplevel. Then type:
+After `make world`, run `dune exec -- rocq top-with-drop` and type
+`Drop.`. This will drop to the OCaml toplevel. Then type:
 
 ```
 #use "include";;
@@ -137,4 +136,4 @@ The last `go()` restarts the Coq parser. You can type any Coq command and observ
 Debugging with ocamldebug
 -------------------------
 
-Look at file `dev/doc/debugging.txt` in the archive.
+https://github.com/rocq-prover/rocq/wiki/OCamldebug
