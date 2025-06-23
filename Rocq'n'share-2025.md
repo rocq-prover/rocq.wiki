@@ -253,6 +253,7 @@ Attendees (Mandatory to get in!)
 - Yannick Forster (Tuesday only)
 - Emilio J. Gallego Arias
 - Alain Girault (Thursday only)
+- Georges Gonthier
 - Basile Gros
 - Dario Halilovic
 - Jan-Oliver Kaiser
