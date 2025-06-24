@@ -8,7 +8,7 @@ The goal of the meeting is to disseminate knowledge on the implementation of Roc
 
 The program will be a mix of scientific/technical talks in the mornings and small group design/programming sessions in the afternoons.
 
-Have a look at the [schedule.pdf](https://github.com/user-attachments/files/20885744/schedule.pdf)
+Have a look at the [schedule](https://github.com/user-attachments/files/20885744/schedule.pdf)
 and join the [Zulip channel](https://rocq-prover.zulipchat.com/#narrow/channel/510573-Rocq'n'share-2025) for the latest news!
 
 **Summary**
