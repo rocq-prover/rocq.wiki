@@ -20,7 +20,7 @@ and join the [Zulip channel](https://rocq-prover.zulipchat.com/#narrow/channel/5
   - [Accomodation](#accomodation)
 - [Talk Proposals](#talk-proposals)
 - [Project Proposals](#project-proposals)
-- [Schedule](#schedule)
+- [Schedule](https://github.com/user-attachments/files/20885744/schedule.pdf)
 - [Attendees (mandatory to get in!)](#attendees-mandatory-to-get-in)
 - [Organizers](#organizers)
 
