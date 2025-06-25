@@ -144,7 +144,7 @@ Add talk proposals here, they will be scheduled during the week (15, 30min or 1h
 - TBA, several ideas depending on interest (interfaces, ML APIs, etc...) (Emilio, 30-60 min)
 - Rocq state system explanation (summary, libobject, proof state, etc) (Gaëtan, IDK)
 - HConstr: context-aware hashconsing (Gaëtan, 30min or possibly less?)
-- Proposing a roadmap for the standard library (Cyril, remotely or in presence, 30min)
+- Proposing a roadmap for the standard library (Cyril, remotely or in presence, 1h) http://cyrilcohen.fr/StdlibRoadmap2025.pdf 
   - HB primer (Enrico Tassi, if there is interest among the participants)
 - Single step reduction for rewrite and debug convenience (Quentin Corradi).
 - Automatically generated goal names (Dario Halilovic) (30min)
