@@ -1,3 +1,5 @@
+![2025-06-27-rocq-n-share](https://github.com/user-attachments/assets/d6972327-d60c-4c1c-a54f-3d3fb34f16c8)
+
 The first **Rocq'n'share** meeting (previously known as Coq Users and Developers Workshop) will take place at Inria Paris from Tuesday June 24th to Friday the 27th. 
 
 Note, on Monday the 23rd there will be an independently organized [workshop in honor of Georges Gonthier](https://mathcomp-schools.gitlabpages.inria.fr/workshop-in-honor-of-georges-gonthier/) at Inria Paris.
