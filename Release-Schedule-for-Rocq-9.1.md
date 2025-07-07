@@ -1,6 +1,6 @@
-RM for 9.0: Gaëtan Gilbert
+RM for 9.1: Gaëtan Gilbert
 
-Release process issue: TODO
+Release process issue: https://github.com/rocq-prover/rocq/issues/20742
 
 ## Tentative schedule
 
