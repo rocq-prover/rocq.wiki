@@ -27,10 +27,11 @@ List of Calls:
 
 Format for the page is `YYYY-MM-DD.md`:
 
-- [Rocq-Call-2025-07-22](Rocq-Call-2025-07-22)
+Summer break until August 19th or 26th.
 
 Past calls
 
+- [Rocq-Call-2025-07-22](Rocq-Call-2025-07-22)
 - [Rocq-Call-2025-07-15](Rocq-Call-2025-07-15)
 - 2025-07-08: no call (no topics)
 - [Rocq-Call-2025-07-01](Rocq-Call-2025-07-01)
