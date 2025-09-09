@@ -17,7 +17,7 @@ This page will gather some tips and tricks about Discourse.
 
 ### Receiving new messages by e-mail
 
-You can activate mailing list mode globally in [your preferences](https://discourse.rocq-prover.org/my/preferences/emails). You can then mute some specific categories and unsubscribe from threads you are not interested in.
+You can activate mailing list mode globally in [your preferences](https://discourse.rocq-prover.org/my/preferences/emails). You can then mute some specific categories or tags and unsubscribe from threads you are not interested in.
 
 If you only want to receive e-mails for new messages in a selection of categories, and receive e-mail notifications for other categories only when you are mentioned or replied to, then you can "watch" these categories. Your e-mail preferences can be tweaked to receive e-mails even when you are active on the website.
 
@@ -30,6 +30,8 @@ To create a new topic by e-mail, write to one of these addresses (depending on t
 - rocq+plugin-development@discoursemail.com
 - rocq+rocq-development@discoursemail.com
 - rocq+announcements@discoursemail.com
+- rocq+jobs@discoursemail.com
+- rocq+cfp@discoursemail.com
 - rocq+miscellaneous@discoursemail.com
 
 And for the language-specific categories:
