@@ -25,6 +25,8 @@ https://rendez-vous.renater.fr/rocq-call (see also the top of the page for the g
 List of Calls:
 --------------
 
+- [Rocq-Call-2025-09-09](Rocq-Call-2025-09-09)
+
 Format for the page is `YYYY-MM-DD.md`:
 
 Summer break until August 19th or 26th.
