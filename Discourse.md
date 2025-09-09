@@ -46,3 +46,7 @@ And for the language-specific categories:
 ## Posting in other languages than English
 
 We welcome new posts in other languages than English. For a selection of non-English languages for which we have moderators (see https://discourse.rocq-prover.org/about), we have created specific categories (Chinese, Spanish, French, German, Russian), but even if your language is not among those, you can use the main categories and open your post there. If we get enough people involved, we will create a category.
+
+## Zulip relays
+
+All new topics posted on Discourse are relayed to Zulip by a bot (in the appropriate channel). Usually, only the first post of the topic is relayed, but in the specific case of CFPs (posted to the CFP sub-category or with the #cfp tag in the Announcements category), all subsequent messages to the topic are relayed as well. The relays work just as well when posting via email.
