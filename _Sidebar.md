@@ -13,7 +13,7 @@
 - [Rocq *weekly* Calls](Rocq-Calls)
 - [Rocq ~~*monthly*~~ Working Groups](Coq-Working-Groups)
 - [Rocq *topic* Working Groups](Topic-Working-Groups)
-- [Rocq *yearly* Users and Developers Workshops](ImplementorsWorkshop)
+- [Rocq *yearly* Users and Developers Workshops](Users-and-Developers-Workshops)
 - [Release Plan](Release-Plan)
 
 <!-- newlines are nice for git diff -->
