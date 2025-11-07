@@ -106,7 +106,7 @@ Axiom eq_dep_eq :
     eq_dep U P u p1 u p2 -> p1 = p2.
 ```
 
-In the general case, axiom _K_ is an independent statement of the Calculus of Inductive Constructions. However, it is true on decidable domains (see file [Eqdep_dec.v](https://coq.inria.fr/stdlib/Coq.Logic.Eqdep_dec.html)). It is also trivially a consequence of proof-irrelevance (see [below](#what-is-proof-irrelevance)) hence of classical logic.
+In the general case, axiom _K_ is an independent statement of the Calculus of Inductive Constructions. However, it is true on decidable domains (see file [Eqdep_dec.v](https://rocq-prover.org/stdlib/Stdlib.Logic.Eqdep_dec.html)). It is also trivially a consequence of proof-irrelevance (see [below](#what-is-proof-irrelevance)) hence of classical logic.
 
 ### What is proof-irrelevance?
 
@@ -118,7 +118,7 @@ A specificity of the Calculus of Inductive Constructions is to permit statements
 
 Proof-irrelevance (in `Prop`) can be assumed without contradiction in Coq. It expresses that only provability matters, whatever the exact form of the proof is. This is in harmony with the common purely logical interpretation of `Prop`. Contrastingly, proof-irrelevance is inconsistent in `Set` since there are types in `Set`, such as the type of booleans, that are provably more than 2 elements.
 
-Proof-irrelevance (in `Prop`) is a consequence of classical logic (see proofs in file [Classical.v](https://coq.inria.fr/stdlib/Coq.Logic.Classical.html) and [Berardi.v](https://coq.inria.fr/stdlib/Coq.Logic.Berardi.html)). Proof-irrelevance is also a consequence of propositional extensionality (i.e. `(A ↔ B) → A = B`, see the proof in file [ClassicalFacts.v](https://coq.inria.fr/stdlib/Coq.Logic.ClassicalFacts.html)).
+Proof-irrelevance (in `Prop`) is a consequence of classical logic (see proofs in file [Classical.v](https://rocq-prover.org/stdlib/Stdlib.Logic.Classical.html) and [Berardi.v](https://rocq-prover.org/stdlib/Stdlib.Logic.Berardi.html)). Proof-irrelevance is also a consequence of propositional extensionality (i.e. `(A ↔ B) → A = B`, see the proof in file [ClassicalFacts.v](https://rocq-prover.org/stdlib/Stdlib.Logic.ClassicalFacts.html)).
 
 Proof-irrelevance directly implies Streicher's axiom _K_.
 
@@ -164,13 +164,13 @@ There are also "simple enough" propositions for which you can prove the equality
 
 ### I have two proofs of an equality statement. Can I prove they are equal?
 
-Yes, if equality is decidable on the domain considered (which is the case for `nat`, `bool`, etc): see Coq file [Eqdep_dec.v](https://coq.inria.fr/library/Coq.Logic.Eqdep_dec.html)). No otherwise, unless assuming Streicher's axiom _K_ (see [4]) or a more general assumption such as proof-irrelevance (see [above]((#what-is-proof-irrelevance)) or classical logic.
+Yes, if equality is decidable on the domain considered (which is the case for `nat`, `bool`, etc): see Coq file [Eqdep_dec.v](https://rocq-prover.org/stdlib/Stdlib.Logic.Eqdep_dec.html). No otherwise, unless assuming Streicher's axiom _K_ (see [4]) or a more general assumption such as proof-irrelevance (see [above](#what-is-proof-irrelevance)) or classical logic.
 
-All of these statements can be found in file [Eqdep.v](https://coq.inria.fr/stdlib/Coq.Logic.Eqdep.html).
+All of these statements can be found in file [Eqdep.v](https://rocq-prover.org/stdlib/Stdlib.Logic.Eqdep.html).
 
 ### Can I prove that the second components of equal dependent pairs are equal?
 
-The answer is the same as for proofs of equality statements. It is provable if equality on the domain of the first component is decidable (look at `inj_right_pair` from file [Eqdep_dec.v](https://coq.inria.fr/stdlib/Coq.Logic.Eqdep_dec.html)), but not provable in the general case. However, it is consistent (with the Calculus of Constructions) to assume it is true. The file [Eqdep.v](https://coq.inria.fr/stdlib/Coq.Logic.Eqdep.html) actually provides an axiom (equivalent to Streicher's axiom _K_) which entails the result (look at `inj_pair2` in [Eqdep.v](https://coq.inria.fr/stdlib/Coq.Logic.Eqdep.html)).
+The answer is the same as for proofs of equality statements. It is provable if equality on the domain of the first component is decidable (look at `inj_right_pair` from file [Eqdep_dec.v](https://rocq-prover.org/stdlib/Stdlib.Logic.Eqdep_dec.html)), but not provable in the general case. However, it is consistent (with the Calculus of Constructions) to assume it is true. The file [Eqdep.v](https://rocq-prover.org/stdlib/Stdlib.Logic.Eqdep.html) actually provides an axiom (equivalent to Streicher's axiom _K_) which entails the result (look at `inj_pair2` in [Eqdep.v](https://rocq-prover.org/stdlib/Stdlib.Logic.Eqdep.html)).
 
 ## Impredicativity
 
