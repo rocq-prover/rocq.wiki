@@ -27,10 +27,11 @@ List of Calls:
 
 Format for the page is `YYYY-MM-DD.md`:
 
-- [Rocq-Call-2025-11-04](Rocq-Call-2025-11-04)
 
 Past calls
 
+- 2025-11-11: no call (WW1 end day)
+- [Rocq-Call-2025-11-04](Rocq-Call-2025-11-04)
 - 2025-10-28: no call (no topics)
 - 2025-10-21: no call (no topics)
 - 2025-10-14: no call (no topics)
