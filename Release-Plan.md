@@ -1,5 +1,6 @@
 Please see the specific wiki page for each Rocq release:
 
+- [Release Schedule for Rocq 9.2](Release-Schedule-for-Rocq-9.2)
 - [Release Schedule for Rocq 9.1](Release-Schedule-for-Rocq-9.1)
 - [Release Schedule for Rocq 9.0](Release-Schedule-for-Rocq-9.0)
 - [Release Schedule for Coq 8.20](Release-Schedule-for-Coq-8.20)
