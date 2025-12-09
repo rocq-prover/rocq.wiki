@@ -31,6 +31,8 @@ Format for the page is `YYYY-MM-DD.md`:
 
 Past calls
 
+- 2025-12-09: no call (no topics)
+- 2025-12-02: no call (no topics)
 - 2025-11-25: no call (no topics)
 - [Rocq-Call-2025-11-18](Rocq-Call-2025-11-18)
 - 2025-11-11: no call (WW1 end day)
