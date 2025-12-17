@@ -1,7 +1,7 @@
 RM for 9.2: Nicolas Tabareau
 
-Release process issue: TBA
+Release process issue: (https://github.com/rocq-prover/rocq/issues/21430)
 
-- Branch creation: TBA
-- 9.2+rc1: TBA
-- 9.2.0: TBA
+- Branch creation: 2026-01-09
+- 9.2+rc1: 2026-01-30
+- 9.2.0: 2026-03-06
