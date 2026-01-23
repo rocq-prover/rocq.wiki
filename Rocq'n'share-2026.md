@@ -25,7 +25,7 @@ Join the [Zulip channel](https://rocq-prover.zulipchat.com/#narrow/channel/55996
 Registration
 ------------
 
-Registration is free but mandatory. To register, simply add your name to the [list of participants](#attendees-mandatory-to-get-in) at the end of this page.
+TBA
 
 Practical information
 ---------------------
@@ -61,6 +61,9 @@ Project proposals
 
 Attendees
 --------- 
+
+- Clément Pit-Claudel
+- Matthieu Sozeau
 
 Organizers
 ----------
