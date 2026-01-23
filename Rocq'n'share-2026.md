@@ -50,14 +50,10 @@ TBA
 
 TBA
 
-Talk proposals
---------------
+Schedule
+--------
 
-Add talk proposals here, they will be scheduled during the week (15, 30min or 1h slots)
-
-
-Project proposals
------------------
+TBA
 
 Attendees
 --------- 
