@@ -29,7 +29,7 @@ Format for the page is `YYYY-MM-DD.md`:
 
 - [Rocq-Call-2026-01-27](Rocq-Call-2026-01-27)
 
-- next call (create the page when adding first topic)
+//- next call (create the page when adding first topic)
 
 Past calls
 
