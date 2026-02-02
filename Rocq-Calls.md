@@ -3,7 +3,7 @@ Rocq (quasi) weekly Developer Calls
 
 By convention, the page for the next Rocq call is created by the first person wishing to add a topic.
 If the page for the next Rocq call does not exist yet, do not hesitate
-to create it starting from the [template](Rocq-Call-YEAR-MONTH-DAY) and adding your topics there.
+to create it starting from the [template](Rocq-Call-YEAR-MM-DD) and adding your topics there.
 BEWARE: The calls are now on Tuesdays at 4pm Paris time rather than Wednesdays.
 
 For last-minute details about who will be available for a call or whether a call will be postponed, see
