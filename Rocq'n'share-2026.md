@@ -7,3 +7,9 @@ The second **Rocq'n'share** meeting will take place at EPFL in Lausanne, Switzer
 - [**Main event website**](https://proofs.swiss/rocq-n-share/2026)
 - [Registration](https://framaforms.org/rocqnshare-2026-registration-1769966293) (free but required!)
 - [Zulip channel](https://rocq-prover.zulipchat.com/#narrow/channel/559968-Rocq'n'share-2026)
+
+### Sponsors
+
+<img width="351" height="102" alt="image" src="https://github.com/user-attachments/assets/508f8625-3925-4562-85fa-c38cbfcb529d" />
+
+This event is financially supported by the [Swiss Informatics Foundation](https://informatics-foundation.ch/) — _Informatik Stiftung Schweiz_.
