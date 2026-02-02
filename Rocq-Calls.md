@@ -3,7 +3,7 @@ Rocq (quasi) weekly Developer Calls
 
 By convention, the page for the next Rocq call is created by the first person wishing to add a topic.
 If the page for the next Rocq call does not exist yet, do not hesitate
-to create it by duplicating a previous one and adding your topics there.
+to create it starting from the [template](Rocq-Call-YEAR-MONTH-DAY) and adding your topics there.
 BEWARE: The calls are now on Tuesdays at 4pm Paris time rather than Wednesdays.
 
 For last-minute details about who will be available for a call or whether a call will be postponed, see
@@ -25,14 +25,15 @@ https://rendez-vous.renater.fr/rocq-call (see also the top of the page for the g
 List of Calls:
 --------------
 
-Format for the page is `YYYY-MM-DD.md`:
+Format for the page is `Rocq-Call-YYYY-MM-DD.md` ([template](Rocq-Call-YEAR-MM-DD)):
 
-- [Rocq-Call-2026-01-27](Rocq-Call-2026-01-27)
+- [Rocq-Call-2026-02-03](Rocq-Call-2026-02-03)
 
 <!-- - next call (create the page when adding first topic) -->
 
 Past calls
 
+- [Rocq-Call-2026-01-27](Rocq-Call-2026-01-27)
 - [Rocq-Call-2026-01-20](Rocq-Call-2026-01-20)
 - 2026-01-13: no call (POPL)
 - 2026-01-06: no call (no topics)
