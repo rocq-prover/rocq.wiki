@@ -1,68 +1,9 @@
 The second **Rocq'n'share** meeting will take place at EPFL in Lausanne, Switzerland from Monday June 29th to Friday July 3rd 2026. 
 
-**Rocq'n'share** is a meeting place for developers of The Rocq Prover and of its extensions: tactic languages, metaprogramming languages, libraries, plugins, verification frameworks, compilers, decision procedures... 
+**Rocq'n'share** is a meeting place for developers of The Rocq Prover and of its extensions: tactic languages, metaprogramming languages, libraries, plugins, verification frameworks, compilers, decision procedures, etc.  The goal of the meeting is to disseminate knowledge on the implementation of Rocq and its extension frameworks, discuss design decisions, improve documentation, and hack together on specific projects. 
 
-The goal of the meeting is to disseminate knowledge on the implementation of Rocq and its extension frameworks, discuss design decisions, improve documentations (tutorials, how-tos, ...)  and hack together on specific projects. 
+### Useful links
 
-The program will be a mix of scientific/technical talks in the mornings and small group design/programming sessions in the afternoons.
-
-<!-- Have a look at the schedule (TBA) -->
-Join the [Zulip channel](https://rocq-prover.zulipchat.com/#narrow/channel/559968-Rocq'n'share-2026)!
-
-**Summary**
-
-- [Registration](#registration)
-- [Practical Information](#practical-information)
-  - [Location](#location)
-  - [Food](#food)
-  - [Accomodation](#accomodation)
-- [Talk Proposals](#talk-proposals)
-- [Project Proposals](#project-proposals)
-- [Schedule](https://github.com/user-attachments/files/20885744/schedule.pdf)
-- [Attendees (mandatory to get in!)](#attendees-mandatory-to-get-in)
-- [Organizers](#organizers)
-
-Registration
-------------
-
-TBA
-
-Practical information
----------------------
-
-### Location: EPFL
-
-TBA
-
-#### Rooms
-
-TBA
-
-### Directions to EPFL
-
-TBA
-
-### Food
-
-TBA
-
-### Accommodation
-
-TBA
-
-Schedule
---------
-
-TBA
-
-Attendees
---------- 
-
-- Clément Pit-Claudel
-- Matthieu Sozeau
-
-Organizers
-----------
-
-- Clément Pit-Claudel
-- Matthieu Sozeau
+- [**Main event website**](https://proofs.swiss/rocq-n-share/2026)
+- [Registration](https://framaforms.org/rocqnshare-2026-registration-1769966293) (free but required!)
+- [Zulip channel](https://rocq-prover.zulipchat.com/#narrow/channel/559968-Rocq'n'share-2026)
