@@ -19,7 +19,7 @@ The general [rules for Rocq meetings](Coq-Meetings-Organization) apply.
 
 ### Joining the call
 
-https://rendez-vous.renater.fr/rocq-call (see also the top of the page for the given Rocq call)
+https://rendez-vous.renater.fr/rocq-call (see also the top of the page for the given Rocq call; to switch language to English click on the gear icon, click on the gear icon, and use the bottom dropdown)
 
 
 List of Calls:
