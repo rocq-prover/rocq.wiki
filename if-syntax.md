@@ -36,6 +36,13 @@ Following https://github.com/rocq-prover/rocq/wiki/Rocq-Call-2026-03-17 it was a
   * cons:
     * longer
 
+* `if <term> match <pattern> then <term> else <term>`
+  * one of the syntax considered for the C++ standard (the other one uses context-sensitive keywords `is` and `as`)
+  * pros:
+    * no new keyword
+  * cons
+    * Rocq already allows `match` in argument position (contrarily to OCaml where it is a syntax error), so this is slightly ambiguous
+
 # Negative case (bindings in second branch)
 
 * `if <term> isn't <pattern> then <term> else <term>`
