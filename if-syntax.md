@@ -70,3 +70,11 @@ Following https://github.com/rocq-prover/rocq/wiki/Rocq-Call-2026-03-17 it was a
     * indentation would be nice when used in sequence or with a large second branch
   * cons:
     * let currently indicates an irrefutable pattern, not a switch
+
+* `if <term> is <pattern> else <term> then <term>`
+  * pros:
+    * short
+    * symmetric to `if <term> is <pattern> then <term> else <term>`
+  * cons:
+    * bindings in second branch may not be obvious
+    * same other cons as `if <term> is <pattern> then <term> else <term>`
