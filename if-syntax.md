@@ -29,6 +29,7 @@ Following https://github.com/rocq-prover/rocq/wiki/Rocq-Call-2026-03-17 it was a
     * let currently indicates an irrefutable pattern, not a switch
     * longer
     * `<term>` and `pattern>` in reversed order with respect to the unsugared match construct
+    * common prefix with eg `if let x := tt in true then ... else ...` (which is currently accepted)
 
 * `match <term> with <pattern> then <term> else <term>`
   * pros:
