@@ -4,6 +4,7 @@ Following https://github.com/rocq-prover/rocq/wiki/Rocq-Call-2026-03-17 it was a
 
 * `if <term> is <pattern> then <term> else <term>`
   * already used in MathComp ecosystem
+  * one of the syntax considered for the C++ standard (c.f., https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2024/p2392r3.pdf , with context sensitive keyword `is` )
   * pros:
     * short
     * reads like a sentence
@@ -43,6 +44,8 @@ Following https://github.com/rocq-prover/rocq/wiki/Rocq-Call-2026-03-17 it was a
     * no new keyword
   * cons
     * Rocq already allows `match` in argument position (contrarily to OCaml where it is a syntax error), so this is slightly ambiguous
+    * longer
+    * may feel a bit strange to reuse the `match` keyword with the role of the `with` keyword in match-with construct
 
 # Negative case (bindings in second branch)
 
