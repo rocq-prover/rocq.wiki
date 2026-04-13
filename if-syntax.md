@@ -13,7 +13,7 @@ Following https://github.com/rocq-prover/rocq/wiki/Rocq-Call-2026-03-17 it was a
     * `<term>` and `<pattern>` in same order as `match <term> with <pattern>`
   * cons:
     * requires making `is` a keyword (but CI https://github.com/rocq-prover/rocq/pull/21609 seems to indicate no dramatic effect, except for UniMath that is using `is` extensively as a variable name)
-    * similar to syntaxes for pointers in other languages (but pointer equality is not exposed in Rocq)
+    * directly confusable for syntaxes for pointers in other languages (but pointer equality is not exposed in Rocq)
     * pattern (with bindings) deferred until after <term> (which may be large)
 
 * `if <term> .is. <pattern> then <term> else <term>` (or other variants like `if <term> \is <pattern>...`)
@@ -36,6 +36,15 @@ Following https://github.com/rocq-prover/rocq/wiki/Rocq-Call-2026-03-17 it was a
     * longer (starts with two keywords)
     * `<term>` and `pattern>` in reversed order with respect to the unsugared match construct
     * common prefix with eg `if let x := tt in true then ... else ...` (which is currently accepted)
+
+* `if <pattern> := <term> then <term> else <term>`
+  * pros:
+    * short
+    * no new keyword
+    * bindings before terms and cases
+  * cons:
+    * `<term>` and `pattern>` in reversed order with respect to the unsugared match construct
+    * the grammar may be unexpected to those not familiar with it
 
 * `match <term> with <pattern> then <term> else <term>`
   * pros:
