@@ -11,6 +11,7 @@ Following https://github.com/rocq-prover/rocq/wiki/Rocq-Call-2026-03-17 it was a
     * short
     * reads like a sentence
     * `<term>` and `<pattern>` in same order as `match <term> with <pattern>`
+    * extensible to multiple matches by repeating "<term> is <pattern>" with some separator
   * cons:
     * requires making `is` a keyword (but CI https://github.com/rocq-prover/rocq/pull/21609 seems to indicate no dramatic effect, except for UniMath that is using `is` extensively as a variable name)
     * directly confusable for a pointer-equality test a la Python (but pointer equality is not exposed in Rocq)
@@ -20,6 +21,7 @@ Following https://github.com/rocq-prover/rocq/wiki/Rocq-Call-2026-03-17 it was a
   * used in Ada
   * pros:
     * `<term>` and `<pattern>` in same order as `match <term> with <pattern>`
+    * extensible to multiple matches by repeating "<term> .is. <pattern>" with some separator
   * cons:
     * longer
     * breaks reading
@@ -31,6 +33,8 @@ Following https://github.com/rocq-prover/rocq/wiki/Rocq-Call-2026-03-17 it was a
   * pros:
     * no new keyword
     * bindings before terms and cases
+    * Was chosen for Rust after a [373-answer survey](https://github.com/rust-lang/rfcs/blob/master/text/2497-if-let-chains.md#a-survey---data) found it twice as liked and three times less disliked than `is`
+    * extensible to multiple matches by repeating "let <pattern> := <term>" with some separator ("&&" in Rust, chosen over ",")
   * cons:
     * let currently indicates an irrefutable pattern, not a switch
     * longer (starts with two keywords)
@@ -41,14 +45,17 @@ Following https://github.com/rocq-prover/rocq/wiki/Rocq-Call-2026-03-17 it was a
   * pros:
     * short
     * no new keyword
+    * starts with just one keyword
     * bindings before terms and cases
   * cons:
+    * "<pattern>" being a pattern is not obvious, especially extending to multiple matches with a simple separator
     * `<term>` and `pattern>` in reversed order with respect to the unsugared match construct
     * the grammar may be unexpected to those not familiar with it
 
 * `match <term> with <pattern> then <term> else <term>`
   * pros:
     * no new keyword
+    * straightforwardly extensible to multiple matches following current conventions (comma-separated terms followed by comma-separated patterns)
   * cons:
     * longer keywords
     * bindings deferred until after potentially large term
@@ -57,9 +64,11 @@ Following https://github.com/rocq-prover/rocq/wiki/Rocq-Call-2026-03-17 it was a
   * one of the syntax considered for the C++ standard (the other one uses context-sensitive keywords `is` and `as`)
   * pros:
     * no new keyword
+    * potentially extensible to multiple matches by repeating "<term> match <pattern>"
   * cons
     * Rocq already allows `match` in argument position (contrarily to OCaml where it is a syntax error), so this is slightly ambiguous
     * longer
+    * pattern with bindings deferred until after term (which may be large)
     * may feel a bit strange to reuse the `match` keyword with the role of the `with` keyword in match-with construct
 
 # Negative case (bindings in second branch)
