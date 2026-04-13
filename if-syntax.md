@@ -14,8 +14,11 @@ Following https://github.com/rocq-prover/rocq/wiki/Rocq-Call-2026-03-17 it was a
     * extensible to multiple matches by repeating "<term> is <pattern>" with some separator
   * cons:
     * requires making `is` a keyword (but CI https://github.com/rocq-prover/rocq/pull/21609 seems to indicate no dramatic effect, except for UniMath that is using `is` extensively as a variable name)
+    * even when `is`is a keyword, it may not be clear to readers that it is a binding keyword
     * directly confusable for a pointer-equality test a la Python (but pointer equality is not exposed in Rocq)
+    * directly confusable for equality comparison
     * pattern (with bindings) deferred until after <term> (which may be large)
+    * see also [Rust discussion](https://github.com/rust-lang/rfcs/pull/2497/changes#diff-dcf2b6c25fb55c58c131e0bbcfb7d092d672961657659f7334cf97b12ef325b8R2033) ultimately rejecting this option
 
 * `if <term> .is. <pattern> then <term> else <term>` (or other variants like `if <term> \is <pattern>...`)
   * used in Ada
