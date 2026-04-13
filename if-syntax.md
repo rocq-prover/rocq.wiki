@@ -14,7 +14,8 @@ Following https://github.com/rocq-prover/rocq/wiki/Rocq-Call-2026-03-17 it was a
     * extensible to multiple matches by repeating "<term> is <pattern>" with some separator
   * cons:
     * requires making `is` a keyword (but CI https://github.com/rocq-prover/rocq/pull/21609 seems to indicate no dramatic effect, except for UniMath that is using `is` extensively as a variable name)
-    * even when `is`is a keyword, it may not be clear to readers that it is a binding keyword
+    * even when `is` is a keyword, it may not be clear to readers that it is a binding keyword
+    * even when `is` is known to be a binding keyword, it is not clear from syntax which side has the binders ("is" reads like a symmetric relation)
     * directly confusable for a pointer-equality test a la Python (but pointer equality is not exposed in Rocq)
     * directly confusable for equality comparison
     * pattern (with bindings) deferred until after <term> (which may be large)
