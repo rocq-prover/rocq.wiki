@@ -1,6 +1,8 @@
-Following https://github.com/rocq-prover/rocq/wiki/Rocq-Call-2026-03-17 it was agreed that the current `if <term : inductive_with_two_constructos> then term else term` syntactic sugar for match should be deprecated (except for (things coercible to) bool). We thus first need a replacement. Please list offers below, with perceived pros and cons, and historical use if any. Please try to keep the "positive" and "negative" offers in the same order when there is a correspondance
+Following https://github.com/rocq-prover/rocq/wiki/Rocq-Call-2026-03-17 it was agreed that the current `if <term : inductive_with_two_constructos> then term else term` syntactic sugar for match should be deprecated (except for (things coercible to) bool). Potential replacements are gathered here. Please list offers below, with perceived pros and cons, and historical use if any. Please try to keep the "positive" and "negative" offers in the same order when there is a correspondance
 
 # Positive case (bindings in first branch)
+
+* No replacement, just deprecate `if <term : inductive_with_two_constructors>` in favor of existing `match`
 
 * `if <term> is <pattern> then <term> else <term>`
   * already used in MathComp ecosystem
@@ -11,7 +13,8 @@ Following https://github.com/rocq-prover/rocq/wiki/Rocq-Call-2026-03-17 it was a
     * `<term>` and `<pattern>` in same order as `match <term> with <pattern>`
   * cons:
     * requires making `is` a keyword (but CI https://github.com/rocq-prover/rocq/pull/21609 seems to indicate no dramatic effect, except for UniMath that is using `is` extensively as a variable name)
-    * similar to syntaxes for pointers in other languages (but no pointers in Rocq)
+    * similar to syntaxes for pointers in other languages (but pointer equality is not exposed in Rocq)
+    * pattern (with bindings) deferred until after <term> (which may be large)
 
 * `if <term> .is. <pattern> then <term> else <term>` (or other variants like `if <term> \is <pattern>...`)
   * used in Ada
@@ -21,14 +24,16 @@ Following https://github.com/rocq-prover/rocq/wiki/Rocq-Call-2026-03-17 it was a
     * longer
     * breaks reading
     * requires making `.is.` a keyword (but maybe absolutely nobody uses it yet?)
+    * pattern (with bindings) deferred until after <term> (which may be large)
 
 * `if let <pattern> := <term> then <term> else <term>`
   * used in Rust and Lean
   * pros:
     * no new keyword
+    * bindings before terms and cases
   * cons:
     * let currently indicates an irrefutable pattern, not a switch
-    * longer
+    * longer (starts with two keywords)
     * `<term>` and `pattern>` in reversed order with respect to the unsugared match construct
     * common prefix with eg `if let x := tt in true then ... else ...` (which is currently accepted)
 
@@ -36,7 +41,8 @@ Following https://github.com/rocq-prover/rocq/wiki/Rocq-Call-2026-03-17 it was a
   * pros:
     * no new keyword
   * cons:
-    * longer
+    * longer keywords
+    * bindings deferred until after potentially large term
 
 * `if <term> match <pattern> then <term> else <term>`
   * one of the syntax considered for the C++ standard (the other one uses context-sensitive keywords `is` and `as`)
@@ -57,7 +63,9 @@ Following https://github.com/rocq-prover/rocq/wiki/Rocq-Call-2026-03-17 it was a
     * `<term>` and `<pattern>` in same order as `match <term> with <pattern>`
   * cons:
     * bindings in second branch may not be obvious
+    * bindings deferred until after term (which may be large)
     * requires making `isn't` a keyword (though CI seems to indicate nobody uses it)
+    * `isn't` would be the only keyword with `'` in it and may not be recognized as one (especially by people not used to `'` in identifiers)
 
 * `unless <term> is <pattern> then <term> else <term>`
   * pros:
@@ -66,11 +74,15 @@ Following https://github.com/rocq-prover/rocq/wiki/Rocq-Call-2026-03-17 it was a
     * `<term>` and `<pattern>` in same order as `match <term> with <pattern>`
   * cons:
     * requires making `unless` a keyword
+    * not clear from reading which branch has bindings
+    * bindings deferred until after term (which may be large)
 
 * `let <pattern> := <term> else <term> in <term>`
   * similar to Rust
   * pros:
     * indentation would be nice when used in sequence or with a large second branch
+    * bindings come before potentially large term
+    * when `in` is the end of a line, the "error-handling" part between `else` and `in` is easy to skip
   * cons:
     * let currently indicates an irrefutable pattern, not a switch
 
@@ -78,6 +90,19 @@ Following https://github.com/rocq-prover/rocq/wiki/Rocq-Call-2026-03-17 it was a
   * pros:
     * short
     * symmetric to `if <term> is <pattern> then <term> else <term>`
+    * avoids potentially surprising `'`-containing keyword compared to `isn't`
   * cons:
     * bindings in second branch may not be obvious
     * same other cons as `if <term> is <pattern> then <term> else <term>`
+
+* `let <pattern> := term | <term_else> in <term>`
+  * Similar to Lean (`;` vs `in`)
+  * Used in Bedrock2 ecosystem, though not pervasive
+  * pros:
+    * short
+    * bindings are obvious and first
+    * no new keyword
+    * when `in` is the end of a line, the "error-handling" part between `|` and `in` is easy to skip
+  * cons:
+    * `let` has been for single-case matches only so far, this proposal would change it to do multi-case matches
+  
