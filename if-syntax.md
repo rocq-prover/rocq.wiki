@@ -55,6 +55,7 @@ Following https://github.com/rocq-prover/rocq/wiki/Rocq-Call-2026-03-17 it was a
     * "<pattern>" being a pattern is not obvious, especially extending to multiple matches with a simple separator
     * `<term>` and `pattern>` in reversed order with respect to the unsugared match construct
     * the grammar may be unexpected to those not familiar with it
+    * grammar conflicts with boolean `if <term>`
 
 * `match <term> with <pattern> then <term> else <term>`
   * pros:
@@ -127,4 +128,3 @@ Following https://github.com/rocq-prover/rocq/wiki/Rocq-Call-2026-03-17 it was a
     * when `in` is the end of a line, the "error-handling" part between `|` and `in` is easy to skip
   * cons:
     * `let` has been for single-case matches only so far, this proposal would change it to do multi-case matches
-  
