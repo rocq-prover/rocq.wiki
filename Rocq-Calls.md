@@ -28,10 +28,11 @@ List of Calls:
 Format for the page is `Rocq-Call-YYYY-MM-DD.md` ([template](Rocq-Call-YEAR-MM-DD)):
 
 <!-- - next call (create the page when adding first topic) -->
-- [Rocq-Call-2026-05-12](Rocq-Call-2026-05-12)
 
 Past calls
 
+- 2026-05-19: no call (no topics)
+- [Rocq-Call-2026-05-12](Rocq-Call-2026-05-12)
 - [Rocq-Call-2026-04-28](Rocq-Call-2026-04-28)
 - [Rocq-Call-2026-04-21](Rocq-Call-2026-04-21)
 - [Rocq-Call-2026-04-14](Rocq-Call-2026-04-14)
