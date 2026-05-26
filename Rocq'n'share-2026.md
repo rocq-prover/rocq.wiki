@@ -8,6 +8,12 @@ The second **Rocq'n'share** meeting will take place at EPFL in Lausanne, Switzer
 - [Registration](https://framaforms.org/rocqnshare-2026-registration-1769966293) (free but required!)
 - [Zulip channel](https://rocq-prover.zulipchat.com/#narrow/channel/559968-Rocq'n'share-2026)
 
+### Talks and tutorials
+
+(Add yourself below if you'd like to propose a talk or tutorial)
+
+- @SkySkimmer "How to solve a Rocq bug"
+
 ### Sponsors
 
 <img width="351" height="102" alt="image" src="https://github.com/user-attachments/assets/508f8625-3925-4562-85fa-c38cbfcb529d" />
