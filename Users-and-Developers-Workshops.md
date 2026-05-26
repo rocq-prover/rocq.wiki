@@ -1,6 +1,7 @@
 List of Users and Developers Workshops:
 -------------------------------
 
+- 2026, EPFL (Lausanne) [Rocq'n'share 2026](https://github.com/rocq-prover/rocq/wiki/Rocq'n'share-2026)
 - 2025, Inria Paris (Paris) [Rocq'n'share 2025](https://github.com/rocq-prover/rocq/wiki/Rocq'n'share-2025)
 - 2024, Nantes Université (Nantes) [Coq Users and Developers Workshop 2024](Coq-Users-and-Developers-Workshop-2024)
 - 2023, Sophia-Antipolis (Nice) [Coq Users and Developers Workshop 2023](Coq-Users-and-Developers-Workshop-2023)
