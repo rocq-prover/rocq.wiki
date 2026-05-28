@@ -9,21 +9,14 @@
   important commands: print, break, run/reverse, next/previous, step/backstep
   also useful: up/down finish/start
 
-- If you want to debug code in plugins: add the plugins you're interested in to the `libraries` for `coqc_bin` in `topbin/dune` so that they're statically linked.
-  (should not be needed for OCaml 4.12+ but untested due to previously mentioned issues)
-
-- compile Coq: `dune build coq-core.install theories/Init/Prelude.vo`.
-
-- get files in `_build/install`: `dune build` until it says something (after that you can interrupt).
-  You only need to do this once, files in `_build/install` are symlinked so will pick up new builds
-  Alternatively just `dune build` until it finishes (but takes more time)
+- compile Rocq: `dune build rocq-runtime.install rocq-core.install`.
 
 # Run
 
 Either
 
 - run `dune exec -- dev/dune-dbg coqc /tmp/foo.v` (or other arguments instead of `/tmp/foo.v`)
-  Alternatives to `coqc` are `checker` `coqide` and `coqtop` (see `dev/dune-dbg.in`)
+  Alternatives to `coqc` are `checker` `coqide` and `coqtop` (see `dev/dune-dbg.in`, NB dune-dbg still uses "coq" instead of "rocq")
 
 or
 
@@ -31,6 +24,27 @@ or
   (needed because Tuareg's `ocamldebug` adds `-emacs -cd $PWD` in the command so we would run `dune -emacs -cd $PWD exec -- dev/dune-dbg coqc /tmp/foo.v`, which doesn't work)
 
 Then import printers using `source dune_db` (or `dune_db_408` or `dune_db_409` depending on OCaml version).
+
+# 3rd party plugins
+
+With the example of Elpi compiled with `make ci-elpi`:
+
+- `dune build dev/dune-dbg`
+- `make ci-elpi`
+- `dune exec --no-build  -- dev/dune-dbg -I $PWD/_build_ci/elpi coqc test.v` (in emacs, `coqdev-ocamldebug` prompts for the command so you can modify it accordingly) (-I goes between `dune-dbg` and `coqc`)
+where `test.v` contains eg
+~~~coq
+From elpi.apps Require Import NES.
+
+NES.Begin This.Is.A.Long.Namespace.
+~~~
+- usual ocamldebug commands (setting breakpoints in elpi code won't work until it has been dynlinked)
+
+Notes:
+- if you forget `--no-build` or run any `dune build`, coq-elpi will be evicted from _build (not _build_ci/elpi/_build) so do `make ci-elpi` again
+- add `-I $OPAM_SWITCH_PREFIX/.opam-switch/sources/elpi.$elpi_version` to the dune-dbg call (or do `directory` while in ocamldebug) if you want to step in elpi (as opposed to rocq-elpi) code (IDK why it can't use the sources installed at the findlib location $OPAM_SWITCH_PREFIX/lib/elpi)
+- Maybe it would also make sense to automatically add `-I` for every directory in _build_ci?
+- it would be nice to not need --no-build, but I don't know how to achieve that.
 
 # Enjoy
 
