@@ -78,6 +78,7 @@ Rocq community
 
 Rocq Users and Developers Workshops
 
+- [2026 Rocq'n'share Workshop](Rocq'n'share-2026)
 - [2025 Rocq'n'share Workshop](Rocq'n'share-2025)
 - [Previous Implementors Workshops](CoqImplementorsWorkshop)
 
