@@ -13,6 +13,7 @@ The second **Rocq'n'share** meeting will take place at EPFL in Lausanne, Switzer
 (Add yourself below if you'd like to propose a talk or tutorial)
 
 - [@SkySkimmer](https://github.com/users/SkySkimmer) "How to solve a Rocq bug"
+- Dario Halilovic: "Camltac: OCaml as a Tactic Language"
 
 ### Sponsors
 
