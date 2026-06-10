@@ -7,7 +7,7 @@ to create it starting from the [template](Rocq-Call-YEAR-MM-DD) and adding your 
 BEWARE: The calls are now on Tuesdays at 4pm Paris time rather than Wednesdays.
 
 For last-minute details about who will be available for a call or whether a call will be postponed, see
-[Zulip](https://coq.zulipchat.com/#narrow/stream/237656-Coq-devs.20.26.20plugin.20devs/topic/Rocq.20Call).
+[Zulip](https://rocq-prover.zulipchat.com/#narrow/channel/237656-Rocq-devs-.26-plugin-devs/topic/rocq.20call)
 
 ### Guidelines
 
