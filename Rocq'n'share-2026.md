@@ -15,6 +15,10 @@ The second **Rocq'n'share** meeting will take place at EPFL in Lausanne, Switzer
 - [@SkySkimmer](https://github.com/users/SkySkimmer) "How to solve a Rocq bug"
 - Dario Halilovic: "Camltac: OCaml as a Tactic Language"
 
+### projects
+
+- port platform docs to alectryon?
+
 ### Sponsors
 
 <img width="351" height="102" alt="image" src="https://github.com/user-attachments/assets/508f8625-3925-4562-85fa-c38cbfcb529d" />
