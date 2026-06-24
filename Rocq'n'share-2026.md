@@ -14,6 +14,7 @@ The second **Rocq'n'share** meeting will take place at EPFL in Lausanne, Switzer
 
 - [@SkySkimmer](https://github.com/users/SkySkimmer) "How to solve a Rocq bug"
 - Dario Halilovic: "Camltac: OCaml as a Tactic Language"
+- Matthieu Sozeau: “Algebraic Universes and Variances: design and status update”
 
 ### projects
 
