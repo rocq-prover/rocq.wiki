@@ -18,9 +18,9 @@ The second **Rocq'n'share** meeting will take place at EPFL in Lausanne, Switzer
 
 ### Projects
 
+- Porting platform docs to Alectryon
 - Improving LSP support
 - Adding support for graphical notations / widgets
-- Porting platform docs to Alectryon
 
 ### Discussion / focus groups
 
