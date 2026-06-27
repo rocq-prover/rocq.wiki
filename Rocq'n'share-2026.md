@@ -16,9 +16,16 @@ The second **Rocq'n'share** meeting will take place at EPFL in Lausanne, Switzer
 - Dario Halilovic: "Camltac: OCaml as a Tactic Language"
 - Matthieu Sozeau: “Algebraic Universes and Variances: design and status update”
 
-### projects
+### Projects
 
-- port platform docs to alectryon?
+- Improving LSP support
+- Adding support for graphical notations / widgets
+- Porting platform docs to Alectryon
+
+### Discussion / focus groups
+
+- Interop across tactic languages
+- Fine-grained control over reduction (single-step reduction, customizable reduction strategies in the kernel, ...)
 
 ### Sponsors
 
