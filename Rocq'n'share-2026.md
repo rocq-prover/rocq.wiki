@@ -2,12 +2,12 @@ The second **Rocq'n'share** meeting will take place at EPFL in Lausanne, Switzer
 
 **Rocq'n'share** is a meeting place for developers of The Rocq Prover and of its extensions: tactic languages, metaprogramming languages, libraries, plugins, verification frameworks, compilers, decision procedures, etc.  The goal of the meeting is to disseminate knowledge on the implementation of Rocq and its extension frameworks, discuss design decisions, improve documentation, and hack together on specific projects.
 
-![](https://github.com/user-attachments/assets/5d86e67c-27d1-40e3-bb70-8355e41cbcc5)
-
 ### Useful links
 
 - [**Main event website**](https://proofs.swiss/rocq-n-share/2026)
 - [Zulip channel](https://rocq-prover.zulipchat.com/#narrow/channel/559968-Rocq'n'share-2026)
+
+![](https://github.com/user-attachments/assets/5d86e67c-27d1-40e3-bb70-8355e41cbcc5)
 
 ### Sponsors
 
