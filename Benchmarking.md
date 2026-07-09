@@ -144,3 +144,17 @@ sudo gitlab-runner register \
 
 sudo gitlab-runner start
 ~~~
+
+Fedora 44 Sophia-Antipolis version (currently on ci-coq-04):
+~~~bash
+dnf install perf m4 autoconf automake gmp-devel zlib-ng-compat-devel zlib-ng-compat-static patch 
+
+curl -LJO "https://s3.dualstack.us-east-1.amazonaws.com/gitlab-runner-downloads/latest/rpm/gitlab-runner-helper-images.rpm"
+curl -LJO "https://s3.dualstack.us-east-1.amazonaws.com/gitlab-runner-downloads/latest/rpm/gitlab-runner_x86_64.rpm"
+
+dnf install -y gitlab-runner-helper-images.rpm gitlab-runner_x86_64.rpm
+
+# register runner as described on gitlab
+~~~
+(fedora 44 not yet supported by gitlab repos so I manually installed the rpms https://docs.gitlab.com/runner/install/linux-manually/#using-debrpm-package)
+This Linux version seems to have more permissive perf_event_paranoid so it didn't need touching.
