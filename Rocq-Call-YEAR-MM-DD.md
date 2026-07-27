@@ -1,4 +1,4 @@
-- 16:00 **UTC+2:00** (CET, Paris time zone offset) (if we forget to update this when daylight savings changes, 16:00 Paris time is the correct one)
+- 16:00 Paris time (currently CEST or **UTC+2:00**)
 - https://rendez-vous.renater.fr/rocq-call
 
 ## Topics
