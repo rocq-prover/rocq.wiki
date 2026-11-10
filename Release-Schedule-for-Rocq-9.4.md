@@ -1,4 +1,4 @@
-RM for 9.3: Gaëtan Gilbert
+RM for 9.4: Gaëtan Gilbert
 
 Release process issue: TODO
 
