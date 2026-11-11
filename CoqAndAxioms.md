@@ -160,10 +160,40 @@ Class Inhab (A : Type) : Prop :=
   { inhabited : exists x : A, True }.
 ```
 
+Univalence
+==========
+
+~~~coq
+Polymorphic Record IsEquiv {A B : Type} (f : A -> B) := {
+  linv : B -> A;
+  linvEq : forall a, linv (f a) = a;
+  rinv : B -> A;
+  rinvEq : forall b, f (rinv b) = b
+}.
+
+Polymorphic Record Equiv (A B : Type) := {
+  map : A -> B;
+  equiv_map : IsEquiv map
+}.
+
+Polymorphic Definition from_inverse {A B} (f : A -> B) (g : B -> A)
+    (l : forall x, g (f x) = x) (r : forall y, f (g y) = y) : Equiv A B :=
+  {| map := f; equiv_map := {| linv := g; linvEq := l; rinv := g; rinvEq := r |} |}.
+
+Polymorphic Definition idToEquiv {A B : Type} (p : A = B) : Equiv A B :=
+  match p with eq_refl => from_inverse (fun x => x) (fun x => x)
+    (fun _ => eq_refl) (fun _ => eq_refl) end.
+
+Polymorphic Axiom univalence : forall A B : Type, IsEquiv (@idToEquiv A B).
+~~~
+
+This is inconsistent with the default equality defined in Prop (https://gist.github.com/olympichek/986bb848e2338ce339053f7007aa45e0).
+Use `-indices-matter` to get a theory which does not allow equality in Prop.
+
 Summary
 =======
 
-All the axioms listed above can be derived from the three following axioms:
+All the axioms listed above except univalence can be derived from the three following axioms:
 
 - dependent functional extensionality,
 - propositional extensionality,
