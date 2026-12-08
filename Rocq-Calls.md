@@ -29,7 +29,8 @@ Format for the page is `Rocq-Call-YYYY-MM-DD.md` ([template](Rocq-Call-YEAR-MM-D
 
 <!-- - next call (create the page when adding first topic) -->
 
-- [Rocq-Call-2026-12-08](Rocq-Call-2026-12-08)
+- [Rocq-Call-2026-12-15](Rocq-Call-2026-12-15)
+- 2026-12-08: no call (no topics)
 - [Rocq-Call-2026-12-01](Rocq-Call-2026-12-01)
 - 2026-11-24: no call (no topics)
 - 2026-11-17: no call (no topics)
